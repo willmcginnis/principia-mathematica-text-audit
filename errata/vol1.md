@@ -1,27 +1,33 @@
 # Volume I (Gutenberg #78050): draft errata report, checked by a person, not yet sent
 
-**Status: the human check is complete; nothing on this page has been sent to Project Gutenberg yet.** This page
-lists all 102 entries of the earlier draft (80 in the draft report, 22 held back) and what the human check found
-for each. On 2026-10-11 one person checked every entry against the scan, blind: they were never told which
-version was the ebook's and which the proposed correction, and no machine pick or score was shown. For 49 of
-the 113 items checked (the 102 entries and the 11 additions below) they saw a crop of the page around the line
-and the two versions of the disputed span in random order, and picked the one that matches the print. For the
-other 64, where the two versions differ in a single character, they saw the printed line with that spot boxed
-by our glyph matcher and tapped what is printed there, from 10 tiles of glyphs cut from PM's own pages; both
-versions' glyphs were always among the tiles, which were in a fixed grouped order, never ranked, and the tap
-was mapped to the ebook's version, the correction or neither afterwards (see the
-[README](../README.md#human-review)). The result:
+The [107-entry report](#2-the-final-draft-report-107-entries) is ready and has not yet been sent to Project
+Gutenberg. One reviewer checked each proposed correction against the 1910 scan without being told which reading
+came from the ebook.
 
-- **96 entries** are in the revised draft report: the **76** of the earlier draft report that the check
-  confirmed, and **20** of the 22 held-back entries, which the check confirmed and which were moved in.
-- **1** is removed: the reviewer picked the ebook's text, that is, the reviewer found that the print (in the one
+The check was done on 2026-10-11. No machine pick or score was shown. For 49 of the 113 items checked (the 102
+entries of the earlier draft and the 11 additions below), the reviewer saw a crop of the page around the line and
+the two versions of the disputed span in random order, and picked the one that matches the print. For the other
+64, where the two versions differ at a single spot, the reviewer saw the printed line with that spot boxed by
+our matching software and picked what is printed there from 10 sample marks cut from PM's own pages. Both versions' marks were
+always among the 10, which were shown in a fixed grouped order, never ranked. Each pick was then converted to the
+ebook's version, the correction or neither (see the [README](../README.md#human-review)). Of the 107 entries in
+the final report, 47 were checked the first way and 60 the second. The other 2 and 4 are among the 6 items that
+are not in the report (section 3): ✱24·431 and ✱50·72 were checked the first way, and ✱25·37, ✱40·24, ✱40·61
+and ✱82·52 the second.
+
+Of the 102 entries in the earlier draft, the reviewer confirmed 96, set five aside, and removed one. Section 1
+lists all 102 (80 were in the earlier draft report and 22 were held back) and what the check found for each:
+
+- 96 entries are in the revised draft report: the 76 of the earlier draft report that the check confirmed, and
+  20 of the 22 held-back entries, which the check confirmed and which were moved in.
+- 1 is removed: the reviewer picked the ebook's text, that is, the reviewer found that the print (in the one
   scan) agrees with the ebook (draft entry 20, ✱25·37).
-- **5** are held: the reviewer could not confirm them. They are not in the revised draft report.
+- 5 are held (set aside): the reviewer could not confirm them. They are not in the revised draft report.
 
 The same check also covered the 11 draft additions on this page (✱4·42 in section 4 and the 10 candidates of
-section 5): all 11 were confirmed, and they are now merged in. The **final draft report** (section 2) has
-**107 entries**: the 96 of the revised draft report and the 11 additions, all in page order and renumbered.
-The report is a draft. Will McGinnis will send it; it has not been sent.
+section 5): all 11 were confirmed, and they are now merged in. The final draft report (section 2) has 107
+entries: the 96 of the revised draft report and the 11 additions, all in page order and renumbered. The report
+is a draft. Will McGinnis will send it; it has not been sent.
 
 What the check does and does not establish: one reviewer, and one scan. The check compared each entry with the
 same scan the models used. The University of Michigan copy we tried as a second witness turned out to be the
@@ -164,9 +170,9 @@ AI tools helped identify the candidates. I checked all 107 against the 1910 scan
 
 How to use the entries
 
-Search the HTML file (78050-h.htm, under "more files") for the context line shown, then replace old with new within it.
+Open the source of 78050-h.htm (under "more files") in a text editor. Search for the context line exactly as shown, then make the indicated replacement within that match.
 
-Most corrections are in the LaTeX in an image's data-tex attribute, copied verbatim, so "&amp;" appears as it does in the file. The image itself shows the same formula and needs the same correction.
+Most corrections are in the LaTeX in an image's data-tex attribute. Context lines are copied verbatim from the file, so "&amp;" appears as it does there. The image itself shows the same formula and needs the same correction.
 
 Entry 2 is the exception: it corrects the bold proposition number just before the image.
 
@@ -176,7 +182,7 @@ How the entries were checked
 
 The scan is the 1910 first edition on Wikimedia Commons ("Russell, Whitehead - Principia Mathematica, vol. I, 1910.djvu"; djvu page = printed page + 22).
 
-For 47 entries I was shown a crop of the page and the two versions, unlabelled, in random order, and picked the one that is printed. For the other 60, I was shown the printed line with one spot boxed and picked what is printed there from ten sample marks cut from other pages of the book. Both versions' marks were always among the ten, with "No mark here" offered where one version has nothing at that spot.
+For 47 entries I was shown a crop of the page and the two versions, unlabelled, in random order, and picked the one that is printed. For the other 60, where the two versions differ at a single spot, I was shown the printed line with that spot boxed and picked what is printed there from ten sample marks cut from other pages of the book. The choices covered both readings. When one reading left the spot blank, I could choose "No mark here."
 
 I left out places where the ebook differs from the 1910 print because it applied the published errata, which include the Errata page of Vol. I and the "Additional Errata to Volume I" in Vol. II (1912).
 
@@ -672,11 +678,8 @@ Status: held: the reviewer could not confirm it
 The Lean replay of ✱1–✱5 (see the [README](../README.md#lean-formalization)) independently re-found this
 candidate. It is not new: the full-page pass had already found it, and it is one of the 215 Vol I body rows
 (first filed there under ✱2·11, because the labelling script takes the last proposition cited before a row;
-the label was corrected by hand, and other labels may be wrong too). It is listed here because it never
-reached the draft report. It is not counted as a further candidate and is not one of the 102 entries above.
-It has been drafted as an addition to the draft report and was checked with the report entries: the human
-check confirmed it (2026-10-11). It is merged into the final draft report as entry 9 (section 2), where its
-entry in Gutenberg's errata format is.
+the label was corrected by hand, and other labels may be wrong too). The earlier 102-entry draft omitted
+this citation. The human check confirmed it on 2026-10-11, and it is entry 9 in section 2.
 
 - **✱4·42, p. 124, images/1032.svg** (scan image: DjVu page 146 of the Commons Vol I scan). *Dem.*, line (2).
   - **Print (1910):** `⊢ . ✱3·26 .   ⊃ ⊢ : p . q ∨ ∼q . ⊃ . p   (2)`. Line (2) cites ✱3·26.
