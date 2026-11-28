@@ -68,13 +68,12 @@ procedure, the withdrawn items and the sample design, in [docs/HUMAN_REVIEW.md](
 
 | Volume | Population the sample covers | Items scored | Precision | 95% interval | Expected real differences |
 |---|---|---|---|---|---|
-| Vol I | the 215 body rows and 53 Introduction rows (268); not the report entries, which were checked one by one | 31 | **93%** | 78–98% | about 249 of 268 (209–263) |
+| Vol I | The 215 body rows and 53 Introduction rows (268). Report entries also received an individual check. | 31 | **93%** | 78–98% | about 249 of 268 (209–263) |
 | Vol II | the 147 spans kept after both artefact splits; not the 2 follow-up spans kept on 2026-10-08 (after the draw) or the 7 errata-page items | 32 | **94%** | 80–98% | about 138 of 147 (117–144) |
 | Vol III | the 161 rows kept by the artefact review; 2 of them, of a kind with no scored item, are not covered | 23 | **91%** | 72–98% | about 145 of 159 (115–155) |
 | All three | 574 rows | 86 | **93%** | 85–97% | |
 
-Rows outside the sample, and the candidates outside the sample's populations (for example the Vol I tier-2
-rows), are still awaiting human check.
+Candidates covered by neither the sample nor the individual report checks are still awaiting human check.
 
 ## Lean formalization
 

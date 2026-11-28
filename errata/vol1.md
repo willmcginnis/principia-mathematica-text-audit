@@ -6,14 +6,14 @@ came from the ebook.
 
 The check was done on 2026-10-11. No machine pick or score was shown. For 49 of the 113 items checked (the 102
 entries of the earlier draft and the 11 additions below), the reviewer saw a crop of the page around the line and
-the two versions of the disputed span in random order, and picked the one that matches the print. For the other
-64, where the two versions differ at a single spot, the reviewer saw the printed line with that spot boxed by
-our matching software and picked what is printed there from 10 sample marks cut from PM's own pages. Both versions' marks were
-always among the 10, which were shown in a fixed grouped order, never ranked. Each pick was then converted to the
-ebook's version, the correction or neither (see the [README](../README.md#human-review)). Of the 107 entries in
-the final report, 47 were checked the first way and 60 the second. The other 2 and 4 are among the 6 items that
-are not in the report (section 3): ✱24·431 and ✱50·72 were checked the first way, and ✱25·37, ✱40·24, ✱40·61
-and ✱82·52 the second.
+the two versions of the disputed span in random order, and could pick either one or answer "Both look the same",
+"Neither" or "Can't tell". For the other 64, where the two versions differ at a single spot, the reviewer saw the
+printed line with that spot boxed by our matching software and picked what is printed there from 10 sample marks
+cut from PM's own pages. The ten sample marks appeared in a fixed order. When one reading left the spot blank, the
+reviewer could choose "No mark here." Each pick was then converted to the ebook's version, the correction or
+neither (see the [README](../README.md#human-review)). Of the 107 entries in the final report, 47 were checked the
+first way and 60 the second. The other 2 and 4 are among the 6 items that are not in the report (section 3):
+✱24·431 and ✱50·72 were checked the first way, and ✱25·37, ✱40·24, ✱40·61 and ✱82·52 the second.
 
 Of the 102 entries in the earlier draft, the reviewer confirmed 96, set five aside, and removed one. Section 1
 lists all 102 (80 were in the earlier draft report and 22 were held back) and what the check found for each:
@@ -182,7 +182,9 @@ How the entries were checked
 
 The scan is the 1910 first edition on Wikimedia Commons ("Russell, Whitehead - Principia Mathematica, vol. I, 1910.djvu"; djvu page = printed page + 22).
 
-For 47 entries I was shown a crop of the page and the two versions, unlabelled, in random order, and picked the one that is printed. For the other 60, where the two versions differ at a single spot, I was shown the printed line with that spot boxed and picked what is printed there from ten sample marks cut from other pages of the book. The choices covered both readings. When one reading left the spot blank, I could choose "No mark here."
+For 47 entries I was shown a crop of the page and the two versions, unlabelled, in random order, and picked the one that is printed.
+
+For the other 60, where the two versions differ at a single spot, I was shown the printed line with that spot boxed and picked what is printed there from ten sample marks cut from other pages of the book. The choices covered both readings. When one reading left the spot blank, I could choose "No mark here."
 
 I left out places where the ebook differs from the 1910 print because it applied the published errata, which include the Errata page of Vol. I and the "Additional Errata to Volume I" in Vol. II (1912).
 
