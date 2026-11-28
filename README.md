@@ -22,7 +22,7 @@ maintain the texts. This repository tracks what has been found so far.
 
 | Volume | Digital text | Candidates | Checked by a person | Sent upstream | List |
 |---|---|---|---|---|---|
-| **I** (1910) | Gutenberg #78050 | revised draft report of 96 entries, plus 11 confirmed additions not yet merged; other candidates counted in [docs/STATUS.md](docs/STATUS.md) | all 102 entries of the earlier draft and the 11 additions, one by one (2026-10-11): 96 confirmed, 1 removed, 5 held. Body and Introduction rows: sample only, precision 93% (78–98%); the other rows are awaiting human check | not sent | [errata/vol1.md](errata/vol1.md) |
+| **I** (1910) | Gutenberg #78050 | final draft report of 107 entries (the 96 of the revised draft report and the 11 confirmed additions, merged); other candidates counted in [docs/STATUS.md](docs/STATUS.md) | all 102 entries of the earlier draft and the 11 additions, one by one (2026-10-11): of the 102, 96 confirmed, 1 removed, 5 held; all 11 additions confirmed. Body and Introduction rows: sample only, precision 93% (78–98%); the other rows are awaiting human check | not sent | [errata/vol1.md](errata/vol1.md) |
 | **II** (1912) | Gutenberg #78255 | 156 candidates; 3 published errata that appear not to have been applied | sample only, precision 94% (80–98%); the other rows are awaiting human check, and the 3 errata await human confirmation | not reported | [errata/vol2.md](errata/vol2.md) |
 | **III** (1913) | DP, in progress | 161 candidates on 111 DP pages | sample only, precision 91% (72–98%); the other rows are awaiting human check | not yet; will go to DP through their process | counts only (DP text unpublished) |
 
@@ -31,7 +31,7 @@ The full status, stage by stage and with every count and caveat, is in [docs/STA
 ## Where to find things
 
 - **Errata lists:** [errata/vol1.md](errata/vol1.md) (every Vol I report entry with its human-check status, the
-  revised draft report and the confirmed additions) and [errata/vol2.md](errata/vol2.md) (Vol II candidates,
+  final draft report of 107 entries and the confirmed additions) and [errata/vol2.md](errata/vol2.md) (Vol II candidates,
   unapplied published errata and set-aside rows).
 - **The human check:** [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md) (procedure, results, withdrawn items, sample design).
 - **Detailed status:** [docs/STATUS.md](docs/STATUS.md). **Terms:** [docs/GLOSSARY.md](docs/GLOSSARY.md).
@@ -93,7 +93,7 @@ What it contributed to this audit:
   [errata/vol1.md](errata/vol1.md), confirmed by the human check; not sent).
 - **✱4·42 (p. 124).** The replay independently re-found the citation `⊢ . ✱3·26 .` that the print has on *Dem.*
   line (2) and the ebook omits. It is already one of the 215 Vol I body rows, so it is not counted again. The
-  human check confirmed it (2026-10-11); it is not yet merged into the report
+  human check confirmed it (2026-10-11); it is entry 9 of the final draft report, not sent
   ([errata/vol1.md §4](errata/vol1.md#4-found-by-the-lean-replay--confirmed-by-the-human-check)).
 
 Apparent slips in the 1910 print itself, which the ebook follows, are noted in the Lean repository's
@@ -141,7 +141,7 @@ docs/STATUS.md        the detailed status, volume by volume
 docs/HUMAN_REVIEW.md  the human check: procedure, results, withdrawn items, sample design
 docs/GLOSSARY.md      terms used on these pages
 docs/RELATED_WORK.md  related work and credits
-errata/vol1.md        Vol I: all 102 drafted entries with their human-check status, the revised draft report (96 entries), the 6 not in it, and the 11 confirmed additions (1 body row re-found by the Lean replay, 10 new candidates); not sent
+errata/vol1.md        Vol I: all 102 drafted entries with their human-check status, the final draft report (107 entries: the 96 of the revised draft report and the 11 confirmed additions, merged), the 6 not in it, and the 11 additions (1 body row re-found by the Lean replay, 10 new candidates); not sent
 errata/vol2.md        Vol II: unapplied published errata, the 156 candidates, and the 73 set-aside rows; sample-checked, rows awaiting human check
 scripts/              the code for the Vol I and Vol II pipeline (see scripts/README.md for what is missing)
 ```
