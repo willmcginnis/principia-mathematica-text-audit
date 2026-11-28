@@ -3,6 +3,7 @@
 Newest first. Entries up to 2026-10-12 were moved here from the README; their text is unchanged, so their
 links and section names refer to the README as it was then. Earlier numbers are as of their date.
 
+- 2026-11-28: links to the Lean repository's docs moved to its new main, 63a1f8a (FIDELITY names the source of the corrections at ✱23·81, ✱25·37 and ✱25·412: the "Additional Errata to Volume I" printed in Vol II).
 - 2026-11-28: Vol I: the report's introduction says more plainly how to apply an entry and how the single-spot entries were checked; no entry changed. errata/vol1.md opens with the report's status in plain words and says how the 47 and 60 entries of the report relate to the 49 and 64 items checked; the ✱4·42 note says it is entry 9. README and docs/STATUS.md say that the body and Introduction precision comes from a sample and that report entries were also checked individually. Not sent.
 - 2026-11-28: Vol I: the 11 confirmed additions are merged into the report. Section 2 of errata/vol1.md is now the final draft report, 107 entries (the 96 of the revised draft report and the 11 additions, in page order and renumbered), with a Final report column in section 1; its introduction is shorter. README and docs/STATUS.md say so. Not sent.
 - 2026-10-18: links to the Lean repository's docs moved to its new main, d8ae7df (FIDELITY notes that the second edition prints ✱22·84–✱22·87 as the 1910 print does).
