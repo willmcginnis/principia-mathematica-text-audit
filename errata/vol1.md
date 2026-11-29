@@ -158,10 +158,14 @@ in the revised or final report are listed in full in section 3.
 ## 2. The final draft report (107 entries)
 
 Every entry gives a locator (proposition, printed page, image file), one context line copied verbatim from the
-ebook's HTML version, pg78050-images.html (the file the audit read), then `old ==> new`. Each context line occurs
-exactly once in that file. The entries are in page order. The text below is the final draft report as it would be
-sent, without the greeting and signature: the 96 entries of the revised draft report and the 11 additions of
-sections 4 and 5, renumbered (data/vol1/gutenberg_report_final.txt). It has not been sent.
+ebook's MathJax source file 78050-src.htm, then `old ==> new`. Project Gutenberg's errata page asks for corrections
+against the main source files under "more files", and this ebook's README-math.txt says that 78050-src.htm is kept
+for applying errata fixes (the main HTML file 78050-h.htm and its SVG images are generated from it). Each context
+line occurs exactly once in 78050-src.htm, and all but entry 70's also occur once in 78050-h.htm. The audit itself
+read the generated HTML version, pg78050-images.html, whose formula text is the same apart from `&` being written
+`&amp;` and a line break inside a formula being written as a space; sections 3 and 5 quote lines as they read there.
+The entries are in page order. The text below is the final draft report as it would be sent, without the greeting
+and signature: the 96 entries of the revised draft report and the 11 additions of sections 4 and 5, renumbered. It has not been sent.
 
 ```text
 In "Principia Mathematica, Vol. 1 (of 3)," by Alfred North Whitehead and Bertrand Russell, EBook #78050, I found the following 107 places where the ebook appears to differ from the 1910 first edition.
@@ -170,9 +174,9 @@ AI tools helped identify the candidates. I checked all 107 against the 1910 scan
 
 How to use the entries
 
-Open the source of the ebook's HTML version, pg78050-images.html (https://www.gutenberg.org/cache/epub/78050/pg78050-images.html), in a text editor. Search for the context line exactly as shown, then make the indicated replacement within that match.
+Open the ebook's source file 78050-src.htm in a text editor. It is under "more files" on the ebook's page, in the 78050-src folder, whose README-math.txt says it is kept for applying errata fixes. Search for the context line exactly as shown, then make the indicated replacement within that match.
 
-Most corrections are in the LaTeX in an image's data-tex attribute. Context lines are copied verbatim from that file. In the master file 78050-h.htm the same lines appear with "&" where this file has "&amp;" (entries 4, 5, 8, 9, 55, 91, 96 and 98), and the image tag of entry 70 has its attributes in a different order.
+Most corrections are in a formula's LaTeX, which 78050-src.htm has in the text and 78050-h.htm has in an image's data-tex attribute. Context lines are copied verbatim from 78050-src.htm. The same lines occur once in 78050-h.htm too, except entry 70's, where 78050-h.htm has the image tag between the proposition number and the formula.
 
 Entry 2 is the exception: it corrects the bold proposition number just before the image.
 
@@ -207,11 +211,11 @@ I am happy to answer questions about any entry or provide the evidence I used to
 p{\sim}({\sim}q) ==> p\supset{\sim}({\sim}q)
 
 4. *2·36, p. 110, images/847.svg
-[\text{Perm}] &amp;\vdash\colon p\ lor r.\supset.r \lor p\colon
+[\text{Perm}] &\vdash\colon p\ lor r.\supset.r \lor p\colon
 p\ lor r ==> p \lor r
 
 5. *2·36, p. 110, images/847.svg
-[Sum] &amp;\vdash\colon\ldotp p q\supset r.\supset\colon p \lor q
+[Sum] &\vdash\colon\ldotp p q\supset r.\supset\colon p \lor q
 p q\supset r ==> q\supset r
 
 6. *3·45, p. 116, images/932.svg
@@ -223,12 +227,12 @@ p . q . = {\sim} ({\sim} p \lor {\sim} q) \quad \text{Df}
 = {\sim} ( ==> = . {\sim} (
 
 8. *3·3, p. 117, images/958.svg
-&amp;\supset\colon\sim r\ldotp \supset\ldotp\sim p\ lor \sim q\colon
+&\supset\colon\sim r\ldotp \supset\ldotp\sim p\ lor \sim q\colon
 \sim p\ lor ==> \sim p \lor
 
 9. *4·42, p. 124, images/1032.svg
-[\text{*2·11}] &amp; \supset\vdash:p.\supset.p.q\lor {\sim}q &amp;\qquad \text{(1)}\\&amp; \supset\vdash:p.q\lor {\sim}q.\supset.p
-\text{(1)}\\&amp; \supset ==> \text{(1)}\\ \vdash.\text{*3·26}. &amp; \supset
+[\text{*2·11}] & \supset\vdash:p.\supset.p.q\lor {\sim}q &\qquad \text{(1)}\\& \supset\vdash:p.q\lor {\sim}q.\supset.p
+\text{(1)}\\& \supset ==> \text{(1)}\\ \vdash.\text{*3·26}. & \supset
 
 10. *9·6, p. 142, images/1238.svg
 (x).\phi x,\, {\sim}(x).\phi x\,\, (\exists x).\phi x\,\, \text{and}
@@ -413,7 +417,7 @@ p . q . = {\sim} ({\sim} p \lor {\sim} q) \quad \text{Df}
 (P\mid Q) ==> (P\Arrowvert Q)
 
 55. *43·31, p. 341, images/3730.svg
-\vdash.\text{(1).(2).*35·45}.&amp;\supset\vdash.\text{Prop}
+\vdash.\text{(1).(2).*35·45}.&\supset\vdash.\text{Prop}
 \text{(1).(2).*35·45} ==> \text{(1).(2).*35·452}
 
 56. *50·73, p. 355, images/3868.svg
@@ -474,9 +478,9 @@ sʻ\kappa\cap sʻ\lambda=\Lambda.\subset\colon\kappa\cap\lambda
 \breve{R} ==> \hat{R}
 
 70. *60·14, p. 407, images/4470.svg
-*60·14.</b> <img alt="" data-tex="\(\vdash.\exists !\text{Cl}ʻ \alpha
+*60·14.</b> \(\vdash.\exists !\text{Cl}ʻ \alpha
 \exists ! ==> \text{E}!
-(the formula's LaTeX alone occurs 2 times in the file, so the context line starts before the image, at the proposition number)
+(the start of this formula's LaTeX also begins the formula of *60·31, so the context line starts before the formula, at the bold proposition number)
 
 71. *61·14, p. 412, images/4532.svg
 \vdash.\exists !\text{Rl}ʻ P
@@ -562,7 +566,7 @@ R \rightarrow 1 : (y) \text{E}! \supset. (y) . = ==> R \in 1 \rightarrow 1 : (y)
 \text{Cls}^2 ==> \text{Cls ex}^2
 
 91. *84·13, p. 542, images/6192.svg
-\vdash:\kappa\in \text{Cls}^2\,\text{excl}.&amp;\equiv.\kappa\in
+\vdash:\kappa\in \text{Cls}^2\,\text{excl}.&\equiv.\kappa\in
 \text{Cls}^2 ==> \text{Cls ex}^2
 (change only the first "Cls²" on this proof line; the image has other occurrences of it, which are correct)
 
@@ -583,7 +587,7 @@ R \rightarrow 1 : (y) \text{E}! \supset. (y) . = ==> R \in 1 \rightarrow 1 : (y)
 \text{Cls}^2 ==> \text{Cls ex}^2
 
 96. *84·134, p. 542, images/6197.svg
-\vdash.\text{(1).(2).*84·133}.&amp;\supset\vdash\colon\colon \kappa\in \text{Cls}^2\,\text{excl}.\equiv\colon\ldotp
+\vdash.\text{(1).(2).*84·133}.&\supset\vdash\colon\colon \kappa\in \text{Cls}^2\,\text{excl}.\equiv\colon\ldotp
 \text{Cls}^2 ==> \text{Cls ex}^2
 
 97. *84·135, p. 542, images/6198.svg
@@ -591,7 +595,7 @@ R \rightarrow 1 : (y) \text{E}! \supset. (y) . = ==> R \in 1 \rightarrow 1 : (y)
 \text{Cls}^2 ==> \text{Cls ex}^2
 
 98. *84·135, p. 542, images/6199.svg
-\vdash\colon\colon \kappa\in \text{Cls}^2\,\text{excl}.&amp;\equiv\colon\ldotp \alpha,\beta\in \kappa.\exists !\alpha\cap \beta
+\vdash\colon\colon \kappa\in \text{Cls}^2\,\text{excl}.&\equiv\colon\ldotp \alpha,\beta\in \kappa.\exists !\alpha\cap \beta
 \text{Cls}^2 ==> \text{Cls ex}^2
 
 99. *84·135, p. 542, images/6199.svg
@@ -705,7 +709,7 @@ reading, then two independent model judges both picked the scan reading. That is
 body rows, which also had a second blind reading. Claude then looked at the scan crop of each one. They are not among the 102 entries above. They were
 checked with the report entries, and the human check confirmed all 10 (2026-10-11). They are merged into the
 final draft report (section 2); each one's number there is in its status line. They are
-written in the same format as sections 2 and 3, and each context line occurs exactly once in the HTML file.
+written in the same format as sections 2 and 3, and each context line occurs exactly once in pg78050-images.html.
 Six are the same pattern in ✱84: the print has "Cls ex² excl" where the ebook has "Cls² excl". The ebook's own
 ✱84·03 then reads "Cls² excl = Cls² excl − ∈ʻΛ Df", which is circular (that definition is entry 89 of the
 final draft report). N7 changes only the punctuation of a subscript, a class that machine readers often get wrong.

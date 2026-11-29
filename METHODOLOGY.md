@@ -206,30 +206,34 @@ at the default:
 Every report to Project Gutenberg uses Gutenberg's own preferred errata format
 ([gutenberg.org/help/errata.html](https://www.gutenberg.org/help/errata.html)):
 
-- Name the title, author and eBook number, and the file reported against: the file the audit read. For Vol I that is
-  the ebook's HTML version, pg78050-images.html. The master file under "more files", 78050-h.htm, has some of the
-  Vol I context lines in a slightly different form (`&` where pg78050-images.html has `&amp;`, or an image tag's
-  attributes in another order), and the Vol I report says which.
+- Name the title, author and eBook number, and the file reported against. Gutenberg asks for corrections against
+  the main source files under "more files", not the generated files. For Vol I that is the MathJax source file
+  78050-src.htm, which the ebook's README-math.txt says is kept for applying errata fixes (the main HTML file
+  78050-h.htm and its SVG images are generated from it). The audit read the generated HTML version,
+  pg78050-images.html, whose formula text is the same apart from `&` being written `&amp;` and a line break inside a
+  formula being written as a space. The Vol I report's context lines are copied from 78050-src.htm, and the report
+  says where one is not in 78050-h.htm as written.
 - For each error, give one context line copied verbatim from that file, long enough to be unique, then `old ==> new`.
 - State how the changes were checked, and against which scan. Do not paste whole paragraphs or before-and-after blocks.
 
-PM's formulas live in the HTML as LaTeX in each image's `data-tex` attribute, so for a formula the context line and the
-`old ==> new` pair are LaTeX copied from that attribute. The image file name is given as the locator.
-[`scripts/pg_errata_format.py`](scripts/pg_errata_format.py) (with `pg_errata_items.py` and `pg_errata_render.py`) builds each entry. A model proposes the minimal `old`/`new` pair; it never decides acceptance. An entry is accepted only after deterministic checks:
+PM's formulas are LaTeX: in the source file they are in the text, and in the HTML files in each image's `data-tex`
+attribute, so for a formula the context line and the `old ==> new` pair are LaTeX. The image file name is given as
+the locator.
+For the earlier draft, made against the generated HTML file the audit read, pg78050-images.html, [`scripts/pg_errata_format.py`](scripts/pg_errata_format.py) (with `pg_errata_items.py` and `pg_errata_render.py`) built each entry. A model proposed the minimal `old`/`new` pair; it never decided acceptance. An entry was accepted only after deterministic checks:
 
 - the context occurs in the Gutenberg file;
 - `old` occurs exactly once in the context;
 - the change does something;
 - the context contains no run of spaces (email collapses them).
 
-A context that occurs more than once in the file is lengthened verbatim, a whole LaTeX token at a time, within its own
-`data-tex` value until it is unique. In the earlier draft, all 102 entries passed these checks, 4 of them after a hand fix where the formatter gave no
+A context that occurred more than once in the file was lengthened verbatim, a whole LaTeX token at a time, within its own
+`data-tex` value until it was unique. In the earlier draft, all 102 entries passed these checks, 4 of them after a hand fix where the formatter gave no
 usable change. 10 contexts occurred more than once; 9 were lengthened to be unique. The tenth belongs to ✱60·14
 (draft entry 72, held back as H18): inside its own `data-tex` it could only be lengthened across a run of spaces,
-which the rule above forbids. The human check confirmed it, and it is now entry 67 of the revised draft report,
-with a context line that starts before the image, at the proposition number. That context is unique in the file
-and has no run of spaces, but it breaks the rule above (lengthen only within the entry's own `data-tex`); the
-entry carries a note saying so. After the second review, one more `old`/`new` pair (entry 48 of the earlier
+which the rule above forbids. The human check confirmed it, and it became entry 67 of the revised draft report,
+with a context line that started before the image, at the proposition number. That context was unique in the file
+and had no run of spaces, but it broke the rule above (lengthen only within the entry's own `data-tex`); the
+entry carried a note about it. After the second review, one more `old`/`new` pair (entry 48 of the earlier
 draft report, entry 58 of the revised one) was widened by hand so that it starts at a whole LaTeX token instead
 of inside `\text{Cls}`. It still occurs exactly once in its context.
 
@@ -251,6 +255,13 @@ confirmed, and 20 held-back entries that it confirmed and that were moved in. 1 
 agrees with the ebook) and 5 are held (the reviewer could not confirm them). The revised introduction says,
 entry by entry, which machine checks each one had, and that every entry was then checked by a person.
 [`errata/vol1.md`](errata/vol1.md) lists all 102 entries with their status. Nothing has been sent.
+
+The final draft report's context lines (errata/vol1.md, section 2) are in 78050-src.htm's form: formulas are in the text there, so no context
+line contains an image tag, and each occurs exactly once in that file. Entry 70 (✱60·14, draft entry 72) has a
+context line that starts at the bold proposition number before the formula, because the opening of the formula also
+begins ✱60·31's; its note says so. `pg_errata_render.py` wrote the earlier draft from pg78050-images.html: the
+"File:" line of its report template names 78050-h.htm, but its context lines, with `&` written `&amp;`, are as they
+read in pg78050-images.html. It cannot regenerate the final draft report, which a later script, not in this repository, writes.
 
 ## 6. Control group: a regression benchmark
 
