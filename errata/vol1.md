@@ -157,11 +157,11 @@ in the revised or final report are listed in full in section 3.
 
 ## 2. The final draft report (107 entries)
 
-Every entry gives a locator (proposition, printed page, image file in the Gutenberg HTML), one context line
-copied verbatim from the Gutenberg HTML file, then `old ==> new`. Each context line occurs exactly once in that
-file. The entries are in page order. The text below is the final draft report as it would be sent, without the
-greeting and signature: the 96 entries of the revised draft report and the 11 additions of sections 4 and 5,
-renumbered (data/vol1/gutenberg_report_final.txt). It has not been sent.
+Every entry gives a locator (proposition, printed page, image file), one context line copied verbatim from the
+ebook's HTML version, pg78050-images.html (the file the audit read), then `old ==> new`. Each context line occurs
+exactly once in that file. The entries are in page order. The text below is the final draft report as it would be
+sent, without the greeting and signature: the 96 entries of the revised draft report and the 11 additions of
+sections 4 and 5, renumbered (data/vol1/gutenberg_report_final.txt). It has not been sent.
 
 ```text
 In "Principia Mathematica, Vol. 1 (of 3)," by Alfred North Whitehead and Bertrand Russell, EBook #78050, I found the following 107 places where the ebook appears to differ from the 1910 first edition.
@@ -170,11 +170,13 @@ AI tools helped identify the candidates. I checked all 107 against the 1910 scan
 
 How to use the entries
 
-Open the source of 78050-h.htm (under "more files") in a text editor. Search for the context line exactly as shown, then make the indicated replacement within that match.
+Open the source of the ebook's HTML version, pg78050-images.html (https://www.gutenberg.org/cache/epub/78050/pg78050-images.html), in a text editor. Search for the context line exactly as shown, then make the indicated replacement within that match.
 
-Most corrections are in the LaTeX in an image's data-tex attribute. Context lines are copied verbatim from the file, so "&amp;" appears as it does there. The image itself shows the same formula and needs the same correction.
+Most corrections are in the LaTeX in an image's data-tex attribute. Context lines are copied verbatim from that file. In the master file 78050-h.htm the same lines appear with "&" where this file has "&amp;" (entries 4, 5, 8, 9, 55, 91, 96 and 98), and the image tag of entry 70 has its attributes in a different order.
 
 Entry 2 is the exception: it corrects the bold proposition number just before the image.
+
+For each formula correction, please check the listed SVG image and update it if it shows the same error.
 
 Each entry gives the proposition, printed page and image file, then the context line, then "old ==> new".
 
@@ -629,7 +631,7 @@ SʻR ==> S\mid R
 ʻʻCʻR\in \text{Cls}^{2}\,\text{excl}
 \text{Cls}^{2} ==> \text{Cls ex}^{2}
 
-Thank you to everyone at Distributed Proofreaders and Project Gutenberg for this transcription. It is an extraordinary piece of work, and it is making a machine check of Principia possible.
+Thank you to everyone at Distributed Proofreaders and Project Gutenberg for this transcription. It is an extraordinary piece of work, and it is helping make a machine check of Principia possible.
 ```
 
 ## 3. Not in the revised or final report (6 entries)

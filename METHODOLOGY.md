@@ -206,7 +206,10 @@ at the default:
 Every report to Project Gutenberg uses Gutenberg's own preferred errata format
 ([gutenberg.org/help/errata.html](https://www.gutenberg.org/help/errata.html)):
 
-- Name the title, author and eBook number, and the file reported against (the HTML file under "more files").
+- Name the title, author and eBook number, and the file reported against: the file the audit read. For Vol I that is
+  the ebook's HTML version, pg78050-images.html. The master file under "more files", 78050-h.htm, has some of the
+  Vol I context lines in a slightly different form (`&` where pg78050-images.html has `&amp;`, or an image tag's
+  attributes in another order), and the Vol I report says which.
 - For each error, give one context line copied verbatim from that file, long enough to be unique, then `old ==> new`.
 - State how the changes were checked, and against which scan. Do not paste whole paragraphs or before-and-after blocks.
 
