@@ -254,14 +254,15 @@ The draft report then had 80 entries. On 2026-10-11 one person checked all 102 e
 confirmed, and 20 held-back entries that it confirmed and that were moved in. 1 entry is removed (the print
 agrees with the ebook) and 5 are held (the reviewer could not confirm them). The revised introduction says,
 entry by entry, which machine checks each one had, and that every entry was then checked by a person.
-[`errata/vol1.md`](errata/vol1.md) lists all 102 entries with their status. Nothing has been sent.
+[`errata/vol1.md`](errata/vol1.md) lists all 102 entries with their status. The final report (107 entries) was sent to
+Project Gutenberg's errata address on 2026-11-28.
 
-The final draft report's context lines (errata/vol1.md, section 2) are in 78050-src.htm's form: formulas are in the text there, so no context
+The final report's context lines (errata/vol1.md, section 2) are in 78050-src.htm's form: formulas are in the text there, so no context
 line contains an image tag, and each occurs exactly once in that file. Entry 70 (✱60·14, draft entry 72) has a
 context line that starts at the bold proposition number before the formula, because the opening of the formula also
 begins ✱60·31's; its note says so. `pg_errata_render.py` wrote the earlier draft from pg78050-images.html: the
 "File:" line of its report template names 78050-h.htm, but its context lines, with `&` written `&amp;`, are as they
-read in pg78050-images.html. It cannot regenerate the final draft report, which a later script, not in this repository, writes.
+read in pg78050-images.html. It cannot regenerate the final report, which a later script, not in this repository, writes.
 
 ## 6. Control group: a regression benchmark
 

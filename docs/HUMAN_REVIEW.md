@@ -101,7 +101,7 @@ any list here yet.
 
 - **Sample:** 120 items, 40 per volume, **stratified**. Each volume contributed 32 items from the
   **pipeline-kept** stratum (both judges picked the print; for the Vol I Introduction rows, Opus only, no veto;
-  called "reported" in the data files, although nothing has been reported upstream) and 8 from the **rejected**
+  called "reported" in the data files, a pipeline label, not a report upstream) and 8 from the **rejected**
   stratum (Opus picked the digital text). Within the pipeline-kept stratum, items were allocated by kind of
   difference (insertion or omission, look-alike characters, ✱ for the centred dot, dots, other) in proportion to
   the population, with at least 3 per kind (all rows if fewer), so rare kinds are over-sampled. The draw used a
