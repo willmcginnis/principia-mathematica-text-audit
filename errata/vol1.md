@@ -188,6 +188,8 @@ report. The report's text below is left as it was sent.
 checks the file's sha256) and stops without writing if an entry does not apply exactly once.
 [`vol1-source-changes.diff`](vol1-source-changes.diff) is the result as a diff: the 107 changed lines of
 78050-src.htm (the file has CRLF line endings, and the diff keeps them on its changed lines).
+[`vol1-corrected-source/78050-src.htm`](vol1-corrected-source/78050-src.htm) is the whole file with the changes
+applied ([what it is](vol1-corrected-source/README.md)).
 
 ```text
 In "Principia Mathematica, Vol. 1 (of 3)," by Alfred North Whitehead and Bertrand Russell, EBook #78050, I found the following 107 places where the ebook appears to differ from the 1910 first edition.
