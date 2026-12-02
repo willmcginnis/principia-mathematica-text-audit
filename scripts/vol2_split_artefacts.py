@@ -9,7 +9,8 @@ Rules, applied in this order:
    next ">", leaving raw LaTeX such as "[beginalign", "[l", "upharpoonright" and stray brackets in the stream).
  2 small_capital_typography: normalize.blind() now sets the pair aside (case-only roman numerals, e.g. Vol. IV / iv).
  2b notation_representation: normalize.notation(): the same printed glyph written two ways (⇷/↦ vs ←+, ʻʻ vs ",
-   ↓_{.,} vs a combining diaeresis below, a lone combining mark on a dotted operator).
+   ↓_{.,} vs a combining diaeresis below, a lone combining mark on a dotted operator). Added after the second review
+   (scripts/README.md).
  3 page_marker_placement: whole text present on one side only, touching the page edge, and found on the adjacent page:
    - Gutenberg-only text starting at offset 0 of page p, matching (similarity >= 0.85) a window in the last len+80
      characters of blind reading 1 of page p-1 (the print has it at the foot of p-1; Gutenberg's [Pg p] marker sits early);

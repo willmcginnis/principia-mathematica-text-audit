@@ -2,8 +2,9 @@
 
 Everything here is provisional and will change as the review continues.
 
-Model output is treated as evidence, not as truth. Parameters below are those used for the runs reported here.
-Numbers are labelled **MEASURED** (we ran it)
+Model output is treated as evidence, not as truth.
+
+Parameters below are those used for the runs reported here. Numbers are labelled **MEASURED** (we ran it)
 or **DOCUMENTED** (taken from someone's documentation and not independently checked). Unless a section says
 otherwise, every count is a pipeline output. The human check of 2026-10-11 decided each Vol I report entry and
 measured precision on a blind sample ([docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md)); rows outside them are awaiting human

@@ -4,7 +4,7 @@
  A. Edit notes: a line that records when or by whom a page was edited ("added on 2026-10-04", "moved here from
     the README on 2026-10-12", "(revised 2026-10-11, ...)", "(maintainer)", "last revised"). The commit history is
     the record of who changed what and when (CONTRIBUTING.md, "Code and documents"). A date that is a fact about
-    the subject (a report sent, a check done, a measurement) is not an edit note and is not flagged.
+    the subject (a report sent, a check done, a measurement) is not an edit note; where such a line uses an edit word ("fixed on", "added on"), mark it with the marker below.
  B. Restated principles: a principle that has one home (PRINCIPLES below) stated again in another page without a
     link to that home. A paragraph counts as a restatement if it contains one of the principle's phrases, or if it
     shares 8 or more runs of 6 words with the principle's paragraph in its home.
