@@ -27,7 +27,7 @@
 - **Candidate.** A row that passed the pipeline's automatic checks. Not confirmed by a person unless its status
   says so.
 - **Awaiting human review / awaiting human check.** No person has checked this row against the scan. After the
-  2026-10-11 check, this applies to every row except the Vol I report entries, the 11 Vol I additions and the
+  human check, this applies to every row except the Vol I report entries, the 11 Vol I additions and the
   sampled items; for the sampled populations a measured precision is given instead.
 - **Deep embedding** (Lean section). PM's formulas are represented as a data type inside Lean, and every PM
   proposition counted is derived only from PM's own primitive propositions (the system also has an opt-in

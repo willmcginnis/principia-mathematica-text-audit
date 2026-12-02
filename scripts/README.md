@@ -2,22 +2,23 @@
 
 The code for the Vol I and Vol II pipeline, as it was run, with these edits for publication:
 
-- Default paths now come from environment variables instead of a home directory. `PM_WORK` (default `./work`)
+- Default paths come from environment variables instead of a home directory. `PM_WORK` (default `./work`)
   is the working directory that holds page images, model readings and intermediate JSON; `GUTFILE` is the
   Gutenberg HTML file; `DJVU` is the DjVu file; `CODEX` is the Codex CLI binary (default `codex` on `PATH`).
 - `normalize.py` is the shared normalizer and set-aside filter (`post()`, `blind()`). It is the same code the
   Vol III comparison uses, without that comparison's input handling (DP's unposted text is not published).
-- Fixed: `fullpage_compare.py`'s Gutenberg renderer (a `<` inside a formula used to swallow text),
-  and a small-capital roman-numeral class in `blind()`. `vol2_split_artefacts.py`, `fetch_vol1_pages.sh` and the
-  held-back rule in `pg_errata_render.py` are new.
-- Added after the second review: `notation()` in `normalize.py` and the
+- Corrected: `fullpage_compare.py`'s Gutenberg renderer (a `<` inside a formula made it lose text),
+  and a small-capital roman-numeral class in `blind()`.
+- Added: `vol2_split_artefacts.py`, `fetch_vol1_pages.sh` and the held-back rule in `pg_errata_render.py`.
+- Also added: `notation()` in `normalize.py` and the
   `notation_representation` rule in `vol2_split_artefacts.py`, plus one widened `old`/`new` pair and one
   page note in `pg_errata_render.py`.
 
 Not part of the pipeline: `apply_report_to_source.py` applies the Vol I final report
 (section 2 of [errata/vol1.md](../errata/vol1.md)) to a downloaded copy of Project Gutenberg's 78050-src.htm. It
 needs only that file and this repository. `doc_hygiene.py` checks the Markdown pages for notes recording when a
-page was edited and for a principle stated away from its home without a link to it
+page was edited, for dates outside the tables that may carry one, and for a principle stated away from its home
+without a link to it
 ([CONTRIBUTING.md](../CONTRIBUTING.md#code-and-documents)); `--selftest` checks the checker. The workflow in
 `.github/workflows/check.yml` runs both on every push and pull request.
 
@@ -29,7 +30,7 @@ the human-review tooling, which is still in use; and the scripts of the earlier 
 ## Known gaps: the scripts do not run end to end from this repository
 
 **Vol II follow-up step not included yet.** `vol2_split_artefacts.py` has the comparison-artefact rules (the 68
-rows) only. It does not include the follow-up step of 2026-10-08: the p. 497 row (the script's comments still
+rows) only. It does not include the follow-up step: the p. 497 row (the script's comments still
 call it "held for follow-up") and the 7 follow-up rows, including the 5 set aside as rejected by the judges
 (METHODOLOGY §4.5). The script that selected and judged those rows is not public yet. Cleaned-up versions of
 both will be published later. Until then the 73 set-aside rows and the 149 kept spans cannot be reproduced
@@ -40,7 +41,7 @@ which is not always the proposition the row belongs to. The ✱4·42 row on p. 1
 way and relabelled by hand; re-running this `body_final.py` brings back the ✱2·11 label. Other labels may be
 wrong too.
 
-**Vol I triage fix not included yet.** The 2026-10-09 fix to the inverted-D test in `body_triage.py` (the
+**Vol I triage fix not included yet.** The fix to the inverted-D test in `body_triage.py` (the
 reading must be non-empty) is not in this copy (METHODOLOGY §7). The follow-up of the 1,024 single-reading
 hunks is not public yet either.
 

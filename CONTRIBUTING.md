@@ -41,10 +41,15 @@ The scripts are under the [MIT License](LICENSE); documentation and data are rel
 [CC0 1.0](LICENSE-DOCS). By contributing, you agree that your contribution is released under the same terms.
 
 Pages state the current fact or rule. Who changed what, and when, goes in the commit message, and in
-[CHANGELOG.md](CHANGELOG.md) when a reader would notice the change, for example when a figure, claim, status or link destination changes, or a page, file or check is added, moved or removed; a page carries a date only when the date is
-itself a fact about the subject (a check done, a measurement, a report sent or answered).
-[`scripts/doc_hygiene.py`](scripts/doc_hygiene.py) checks the pages for notes recording an edit and for a
-principle stated away from its home without a link to it; it runs on every push and pull request.
+[CHANGELOG.md](CHANGELOG.md) when a reader would notice the change, for example when a figure, claim, status or link destination changes, or a page, file or check is added, moved or removed.
+No page outside CHANGELOG.md carries a date in a heading or in running text. A table cell may carry a date in the
+correspondence table on [errata/vol1.md](errata/vol1.md), in a column headed "Measured", or as a source file's
+Last-Modified date alongside its byte size and SHA-256 digest. A page range, such as "pp. 1910-12", is not a date.
+A year alone, such as an edition's year, is not a date. When a page or section moves, links to it are
+updated; nothing is kept at the old place for older links.
+[`scripts/doc_hygiene.py`](scripts/doc_hygiene.py) checks the pages for notes recording an edit, for dates outside
+those tables and for a principle stated away from its home without a link to it; it runs on every push and pull
+request.
 
 For the Lean formalization, see the
 [principia-mathematica-lean](https://github.com/willmcginnis/principia-mathematica-lean) repository.

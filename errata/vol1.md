@@ -1,11 +1,13 @@
-# Volume I (Gutenberg #78050): errata report, checked by a person, sent to Project Gutenberg on 2026-11-28
+# Volume I (Gutenberg #78050): errata report, checked by a person
 
-Will McGinnis sent the [107-entry report](#2-the-final-report-107-entries) to Project Gutenberg's errata address on
-2026-11-28; Project Gutenberg replied on 2026-12-02. One reviewer checked each proposed correction against the 1910 scan without
-being told which reading came from the ebook. A correction to entries 19, 20 and 73, found on 2026-12-02, is in
-[section 2, before the report text](#correction-of-2026-12-02-entries-19-20-and-73).
+Will McGinnis sent the [107-entry report](#2-the-final-report-107-entries) to Project Gutenberg's errata address,
+and Project Gutenberg asked for and received a corrected source file. It has not yet applied the changes to
+the ebook ([correspondence](#correspondence-with-project-gutenberg)). One reviewer checked
+each proposed correction against the 1910 scan without being told which reading came from the ebook. Entries 19,
+20 and 73 of the report are incomplete; [section 2, before the report text](#entries-19-20-and-73), says what they
+are missing.
 
-The check was done on 2026-10-11. No machine pick or score was shown. For 49 of the 113 items checked (the 102
+No machine pick or score was shown in the check. For 49 of the 113 items checked (the 102
 entries of the earlier draft and the 11 additions below), the reviewer saw a crop of the page around the line and
 the two versions of the disputed span in random order, and could pick either one or answer "Both look the same",
 "Neither" or "Can't tell". For the other 64, where the two versions differ at a single spot, the reviewer saw the
@@ -16,8 +18,8 @@ neither (see the [README](../README.md#human-review)). Of the 107 entries in the
 first way and 60 the second. The other 2 and 4 are among the 6 items that are not in the report (section 3):
 ✱24·431 and ✱50·72 were checked the first way, and ✱25·37, ✱40·24, ✱40·61 and ✱82·52 the second.
 
-Of the 102 entries in the earlier draft, the reviewer confirmed 96, set five aside, and removed one. Section 1
-lists all 102 (80 were in the earlier draft report and 22 were held back) and what the check found for each:
+Section 1 lists all 102 entries of the earlier draft (80 were in the earlier draft report and 22 were held back)
+and what the check found for each:
 
 - 96 entries are in the revised draft report: the 76 of the earlier draft report that the check confirmed, and
   20 of the 22 held-back entries, which the check confirmed and which were moved in.
@@ -27,8 +29,7 @@ lists all 102 (80 were in the earlier draft report and 22 were held back) and wh
 
 The same check also covered the 11 draft additions on this page (✱4·42 in section 4 and the 10 candidates of
 section 5): all 11 were confirmed, and they are now merged in. The final report (section 2) has 107
-entries: the 96 of the revised draft report and the 11 additions, all in page order and renumbered. Will McGinnis
-sent it to Project Gutenberg's errata address on 2026-11-28.
+entries: the 96 of the revised draft report and the 11 additions, all in page order and renumbered.
 
 What the check does and does not establish: one reviewer, and one scan. The check compared each entry with the
 same scan the models used. The University of Michigan copy we tried as a second witness turned out to be the
@@ -41,8 +42,16 @@ Further Vol I candidates from the full-page pass (Introduction and body) are not
 them was checked by a person (see the [README](../README.md#human-review)); the others are awaiting human check.
 Section 4 has ✱4·42, a body row that the Lean replay found again independently. It is one of the 215 body rows,
 not an additional candidate, and it is not one of the 102 entries. Section 5 has 10 new candidates from the
-follow-up of the body pages that had no second reading: 8 from 2026-10-09 and 2 more from 2026-10-10. They are
-not among the 102 entries either.
+follow-up of the body pages that had no second reading. They are not among the 102 entries either.
+
+## Correspondence with Project Gutenberg
+
+| Date | Direction | What |
+|---|---|---|
+| 2026-11-28 | sent | The final report (section 2), 107 entries, to Project Gutenberg's errata address. |
+| 2026-12-02 | received | Project Gutenberg's reply, asking for a copy of 78050-src.htm with the changes applied. |
+| 2026-12-02 | sent | Links to the corrected source file and the diff against the original ([`vol1-corrected-source/78050-src.htm`](vol1-corrected-source/78050-src.htm) and [`vol1-source-changes.diff`](vol1-source-changes.diff)), with the correction to [entries 19, 20 and 73](#entries-19-20-and-73); both files also attached. |
+| 2026-12-04 | received | Project Gutenberg's thanks for the corrected file, saying that applying the changes may still take a while. |
 
 ## 1. Status of all 102 entries
 
@@ -165,13 +174,13 @@ for applying errata fixes (the main HTML file 78050-h.htm and its SVG images are
 line occurs exactly once in 78050-src.htm, and all but entry 70's also occur once in 78050-h.htm. The audit itself
 read the generated HTML version, pg78050-images.html, whose formula text is the same apart from `&` being written
 `&amp;` and a line break inside a formula being written as a space; sections 3 and 5 quote lines as they read there.
-The entries are in page order. The text below is the final report as it was sent on 2026-11-28, without the greeting
+The entries are in page order. The text below is the final report as it was sent, without the greeting
 and signature: the 96 entries of the revised draft report and the 11 additions of sections 4 and 5, renumbered.
 
-### Correction of 2026-12-02: entries 19, 20 and 73
+### Entries 19, 20 and 73
 
-Found on 2026-12-02, after the report was sent, by applying all 107 entries to a copy of 78050-src.htm. Entries 19,
-20 and 73 (✱24·41, ✱24·411 and ✱64·21; images 2287.svg, 2289.svg and 4849.svg) are incomplete. In 78050-src.htm
+Entries 19, 20 and 73 (✱24·41, ✱24·411 and ✱64·21; images 2287.svg, 2289.svg and 4849.svg) are incomplete. This
+was found after the report was sent, by applying all 107 entries to a copy of 78050-src.htm. In 78050-src.htm
 the closing bracket of each of those three formulas stands just after the formula, as HTML text: the line ends
 `\beta\))</p>` or `tʻy\))</p>`, and 78050-h.htm has the bracket as text after the image. Each entry puts a
 bracket inside the formula and does not say to remove the one after it, so applied as written the page would
@@ -705,13 +714,13 @@ Draft entry 89 (earlier: draft report entry 67). *82·52, p. 529, images/6053.sv
 Status: held: the reviewer could not confirm it
 ```
 
-## 4. Found by the Lean replay — confirmed by the human check
+## 4. Found by the Lean replay, confirmed by the human check
 
 The Lean replay of ✱1–✱5 (see the [README](../README.md#lean-formalization)) independently re-found this
 candidate. It is not new: the full-page pass had already found it, and it is one of the 215 Vol I body rows
 (first filed there under ✱2·11, because the labelling script takes the last proposition cited before a row;
 the label was corrected by hand, and other labels may be wrong too). The earlier 102-entry draft omitted
-this citation. The human check confirmed it on 2026-10-11, and it is entry 9 in section 2.
+this citation. The human check confirmed it, and it is entry 9 in section 2.
 
 - **✱4·42, p. 124, images/1032.svg** (scan image: DjVu page 146 of the Commons Vol I scan). *Dem.*, line (2).
   - **Print (1910):** `⊢ . ✱3·26 .   ⊃ ⊢ : p . q ∨ ∼q . ⊃ . p   (2)`. Line (2) cites ✱3·26.
@@ -719,19 +728,19 @@ this citation. The human check confirmed it on 2026-10-11, and it is entry 9 in 
   - No published erratum touches p. 124 (neither the Vol I list nor the additional errata printed in Vols II
     and III), so this is not an applied erratum. A 1963 impression of the second edition (1925–27) prints the
     same line, with ✱3·26 (its p. 119); we read this from a scan, and it is not part of the human check.
-  - Status: confirmed by the human check (2026-10-11); final report entry 9.
+  - Status: confirmed by the human check; final report entry 9.
 
-## 5. New candidates from the body follow-up (2026-10-09/10) — confirmed by the human check
+## 5. New candidates from the body follow-up, confirmed by the human check
 
 These 10 come from the follow-up of the 1,024 single-reading hunks on 109 body pages that had no second reading
-(see the [README](../README.md) and [METHODOLOGY.md §7](../METHODOLOGY.md#7-limitations)). N1–N8 (2026-10-09)
-are from the rows that triage queued for judging. N9–N10 (2026-10-10) are from set-aside blind-spot rows of the
+(see the [README](../README.md) and [METHODOLOGY.md §7](../METHODOLOGY.md#7-limitations)). N1–N8
+are from the rows that triage queued for judging. N9–N10 are from set-aside blind-spot rows of the
 kinds the reader does write (breves, arrows and overlines; inverted commas, ! and ↓; restriction signs on
 pages where the reader writes them). Both judges ran on the 76 such rows not already in the earlier blind-spot sample and kept
 5; 3 of those 5 were already in the earlier lists. Each had one blind
 reading, then two independent model judges both picked the scan reading. That is weaker support than the 215
 body rows, which also had a second blind reading. Claude then looked at the scan crop of each one. They are not among the 102 entries above. They were
-checked with the report entries, and the human check confirmed all 10 (2026-10-11). They are merged into the
+checked with the report entries, and the human check confirmed all 10. They are merged into the
 final report (section 2); each one's number there is in its status line. They are
 written in the same format as sections 2 and 3, and each context line occurs exactly once in pg78050-images.html.
 Six are the same pattern in ✱84: the print has "Cls ex² excl" where the ebook has "Cls² excl". The ebook's own

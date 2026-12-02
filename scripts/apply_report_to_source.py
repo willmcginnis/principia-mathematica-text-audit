@@ -20,7 +20,7 @@ line endings are kept. The script runs only on the exact file named above: if th
 newer, partly corrected or cut-off copy), if the report does not have entries 1 to 107, or if any entry does not
 apply exactly once, it stops and writes nothing. The output is written to a temporary file and renamed.
 
-Entries 19, 20 and 73 need one more character removed (errata/vol1.md, "Correction of 2026-12-02"). In
+Entries 19, 20 and 73 need one more character removed (errata/vol1.md, "Entries 19, 20 and 73"). In
 78050-src.htm the closing bracket of those three formulas stands just after the formula, as HTML text, for
 example "\\beta\\))</p>". The report's replacement puts a bracket inside the formula and does not say to remove
 the one after it, so applied as written the page would show two. For those entries the script also removes the

@@ -1,11 +1,13 @@
 # Principia Mathematica text audit: errata tracker
 
-> **Work in progress.** The first human check is complete (2026-10-11): one person checked every Vol I report
+> **Work in progress.** The first human check is complete: one person checked every Vol I report
 > entry, and a stratified sample of the pipeline's candidates, against the scan, blind (one sample answer was
 > not; see below). Its results are below.
 > Rows that were not in that check are model-pipeline output, awaiting human check. The Vol I report (107
-> entries) was sent to Project Gutenberg's errata address on 2026-11-28, and Project Gutenberg replied on 2026-12-02; nothing else has
-> been reported upstream yet.
+> entries) has been sent to Project Gutenberg's errata address. Project Gutenberg asked for and received a
+> corrected source file, and has not yet applied the changes to the ebook
+> ([correspondence](errata/vol1.md#correspondence-with-project-gutenberg)). Nothing else has been reported
+> upstream yet.
 
 This project checks the digital texts of Whitehead & Russell's *Principia Mathematica* (first edition,
 1910–1913) against page images of the printed books. Project Gutenberg published Volume I (#78050) and
@@ -23,7 +25,7 @@ maintain the texts. This repository tracks what has been found so far.
 
 | Volume | Digital text | Candidates | Checked by a person | Sent upstream | List |
 |---|---|---|---|---|---|
-| **I** (1910) | Gutenberg #78050 | final report of 107 entries (the 96 of the revised draft report and the 11 confirmed additions, merged); other candidates counted in [docs/STATUS.md](docs/STATUS.md) | all 102 entries of the earlier draft and the 11 additions, one by one (2026-10-11): of the 102, 96 confirmed, 1 removed, 5 held; all 11 additions confirmed. The precision estimate for the body and Introduction comes from a sample: 93% (78–98%). Report entries, including the body row for ✱4·42, were also checked individually. Body and Introduction rows in neither check are awaiting human check | sent to Project Gutenberg's errata address on 2026-11-28; Project Gutenberg replied on 2026-12-02 | [errata/vol1.md](errata/vol1.md) |
+| **I** (1910) | Gutenberg #78050 | final report of 107 entries (the 96 of the revised draft report and the 11 confirmed additions, merged); other candidates counted in [docs/STATUS.md](docs/STATUS.md) | all 102 entries of the earlier draft and the 11 additions, one by one: of the 102, 96 confirmed, 1 removed, 5 held; all 11 additions confirmed. The precision estimate for the body and Introduction comes from a sample: 93% (78–98%). Report entries, including the body row for ✱4·42, were also checked individually. Body and Introduction rows in neither check are awaiting human check | sent to Project Gutenberg's errata address, with a corrected source file; not yet applied to the ebook | [errata/vol1.md](errata/vol1.md) |
 | **II** (1912) | Gutenberg #78255 | 156 candidates; 3 published errata that appear not to have been applied | sample only, precision 94% (80–98%); the other rows are awaiting human check, and the 3 errata await human confirmation | not reported | [errata/vol2.md](errata/vol2.md) |
 | **III** (1913) | DP, in progress | 161 candidates on 111 DP pages | sample only, precision 91% (72–98%); the other rows are awaiting human check | not yet; will go to DP through their process | counts only (DP text unpublished) |
 
@@ -32,8 +34,8 @@ The full status, stage by stage and with every count and caveat, is in [docs/STA
 ## Where to find things
 
 - **Errata lists:** [errata/vol1.md](errata/vol1.md) (every Vol I report entry with its human-check status, the
-  final report of 107 entries, sent on 2026-11-28, and the confirmed additions) and [errata/vol2.md](errata/vol2.md) (Vol II candidates,
-  unapplied published errata and set-aside rows).
+  final report of 107 entries as sent, and the confirmed additions) and [errata/vol2.md](errata/vol2.md) (Vol II candidates,
+  published errata that the ebook appears not to have applied, and rows set aside).
 - **The human check:** [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md) (procedure, results, withdrawn items, sample design).
 - **Detailed status:** [docs/STATUS.md](docs/STATUS.md). **Terms:** [docs/GLOSSARY.md](docs/GLOSSARY.md).
 - **Method and limitations:** [METHODOLOGY.md](METHODOLOGY.md); the code is in [scripts/](scripts/) (see
@@ -60,17 +62,19 @@ pipeline's development, to give a recall estimate. Details and limitations: [MET
 
 ## Human review
 
-**Complete (2026-10-11).** One person answered all 224 active items on a private review page, checking every
+**Complete.** One person answered all 224 active items on a private review page, checking every
 Vol I report entry and addition one by one and a stratified sample of the pipeline's candidates, against the
 scan. The check was blind, with one exception: one scored sample answer (✱50·72, p. 355) is not blind. The
-interval method below was chosen when the answers were scored; an earlier version of this page had promised to
-state it before any answers were scored, and that did not happen. Both are described in full, with the
+method used to calculate the intervals in the table below was chosen when the answers were scored, although
+the published sample plan had promised to state it before any answers were scored. The plan also allowed 32 more items for a volume whose result was
+"borderline" and promised to define that word before scoring; it was never defined, and no items were added on
+that ground. These points are described in full, with the
 procedure, the withdrawn items and the sample design, in [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md).
 
 | Volume | Population the sample covers | Items scored | Precision | 95% interval | Expected real differences |
 |---|---|---|---|---|---|
 | Vol I | The 215 body rows and 53 Introduction rows (268). Report entries also received an individual check. | 31 | **93%** | 78–98% | about 249 of 268 (209–263) |
-| Vol II | the 147 spans kept after both artefact splits; not the 2 follow-up spans kept on 2026-10-08 (after the draw) or the 7 errata-page items | 32 | **94%** | 80–98% | about 138 of 147 (117–144) |
+| Vol II | the 147 spans kept after both artefact splits; not the 2 follow-up spans kept after the draw or the 7 errata-page items | 32 | **94%** | 80–98% | about 138 of 147 (117–144) |
 | Vol III | the 161 rows kept by the artefact review; 2 of them, of a kind with no scored item, are not covered | 23 | **91%** | 72–98% | about 145 of 159 (115–155) |
 | All three | 574 rows | 86 | **93%** | 85–97% | |
 
@@ -89,11 +93,11 @@ What it contributed to this audit:
 
 - **✱1·4.** The author reports that Gutenberg #78050's transcription (`p ∨ q . ⊃ . p ∨ p`) is not derivable in
   the embedded proof system, on the basis of a checked countervaluation. The 1910 print has `q ∨ p` (entry 1 in
-  [errata/vol1.md](errata/vol1.md), confirmed by the human check; sent to Project Gutenberg on 2026-11-28).
+  [errata/vol1.md](errata/vol1.md), confirmed by the human check; in the report sent to Project Gutenberg).
 - **✱4·42 (p. 124).** The replay independently re-found the citation `⊢ . ✱3·26 .` that the print has on *Dem.*
   line (2) and the ebook omits. It is already one of the 215 Vol I body rows, so it is not counted again. The
-  human check confirmed it (2026-10-11); it is entry 9 of the final report, sent to Project Gutenberg on 2026-11-28
-  ([errata/vol1.md §4](errata/vol1.md#4-found-by-the-lean-replay--confirmed-by-the-human-check)).
+  human check confirmed it; it is entry 9 of the final report sent to Project Gutenberg
+  ([errata/vol1.md §4](errata/vol1.md#4-found-by-the-lean-replay-confirmed-by-the-human-check)).
 
 Apparent slips in the 1910 print itself, which the ebook follows, are noted in the Lean repository's
 [docs/FIDELITY.md](https://github.com/willmcginnis/principia-mathematica-lean/blob/63a1f8a/docs/FIDELITY.md#what-the-proofs-found-in-the-text) (✱4·32 and ✱4·43, awaiting human check;
@@ -101,7 +105,7 @@ Apparent slips in the 1910 print itself, which the ebook follows, are noted in t
 
 ## How this was made
 
-This is a human-directed project carried out with heavy AI assistance, and it says so plainly.
+This is a human-directed project carried out with heavy AI assistance.
 Will McGinnis set the goals, made the judgement calls, and reviews what goes out. The
 transcription, comparison, adjudication and most of the code were done by AI models working
 under that direction:
@@ -141,12 +145,13 @@ docs/STATUS.md        the detailed status, volume by volume
 docs/HUMAN_REVIEW.md  the human check: procedure, results, withdrawn items, sample design
 docs/GLOSSARY.md      terms used on these pages
 docs/RELATED_WORK.md  related work and credits
-errata/vol1.md        Vol I: all 102 drafted entries with their human-check status, the final report (107 entries: the 96 of the revised draft report and the 11 confirmed additions, merged), the 6 not in it, and the 11 additions (1 body row re-found by the Lean replay, 10 new candidates); the final report was sent to Project Gutenberg's errata address on 2026-11-28
+errata/README.md      what is in errata/, with links
+errata/vol1.md        Vol I: all 102 drafted entries with their human-check status, the final report (107 entries: the 96 of the revised draft report and the 11 confirmed additions, merged), the 6 not in it, and the 11 additions (1 body row re-found by the Lean replay, 10 new candidates), and the correspondence with Project Gutenberg
 errata/vol1-source-changes.diff  Vol I: diff between Project Gutenberg's original 78050-src.htm and the corrected file written by scripts/apply_report_to_source.py (107 changed lines)
 errata/vol1-corrected-source/    Vol I: Project Gutenberg's 78050-src.htm with the 107 entries applied (a snapshot made for Project Gutenberg's errata process), and a note on what it is
-errata/vol2.md        Vol II: unapplied published errata, the 156 candidates, and the 73 set-aside rows; sample-checked, rows awaiting human check
+errata/vol2.md        Vol II: published errata apparently not applied, the 156 candidates, and the 73 set-aside rows; sample-checked, rows awaiting human check
 scripts/              the code for the Vol I and Vol II pipeline (see scripts/README.md for what is missing)
-scripts/doc_hygiene.py           the documentation check: notes recording an edit, and principles stated away from their home without a link
+scripts/doc_hygiene.py           the documentation check: notes recording an edit, dates outside the tables that may carry one, and principles stated away from their home without a link
 .github/workflows/check.yml      runs the documentation check on every push and pull request
 ```
 
@@ -167,47 +172,3 @@ United States, and so is the corrected copy of one source file in
 [errata/vol1-corrected-source/](errata/vol1-corrected-source/README.md), whose note says what applies to a file
 that still carries Project Gutenberg's name.
 *Principia Mathematica* itself (1910–1913) is in the public domain in the United States.
-
-## Changelog
-
-Moved to [CHANGELOG.md](CHANGELOG.md).
-
-## Moved sections
-
-These headings are kept so that older links still work.
-
-### Status
-
-Moved to [docs/STATUS.md](docs/STATUS.md).
-
-### Volume I: 1910 print, Gutenberg #78050
-
-Moved to [docs/STATUS.md](docs/STATUS.md#volume-i-1910-print-gutenberg-78050).
-
-### Volume II: 1912 print, Gutenberg #78255
-
-Moved to [docs/STATUS.md](docs/STATUS.md#volume-ii-1912-print-gutenberg-78255).
-
-### Volume III: 1913 print, Distributed Proofreaders project in progress
-
-Moved to [docs/STATUS.md](docs/STATUS.md#volume-iii-1913-print-distributed-proofreaders-project-in-progress).
-
-### Results
-
-The human check's results are in [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md#results).
-
-### Sample design
-
-Moved to [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md#sample-design).
-
-### Glossary
-
-Moved to [docs/GLOSSARY.md](docs/GLOSSARY.md).
-
-### Lean progress
-
-Now in the Lean repository: [docs/PROGRESS.md](https://github.com/willmcginnis/principia-mathematica-lean/blob/63a1f8a/docs/PROGRESS.md).
-
-### How far each formalization got
-
-Now in the Lean repository: [docs/FORMALIZATION_COMPARISON.md](https://github.com/willmcginnis/principia-mathematica-lean/blob/63a1f8a/docs/FORMALIZATION_COMPARISON.md).

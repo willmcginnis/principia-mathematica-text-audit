@@ -47,7 +47,7 @@ def blind(a, b):
     if a == "ᗡ" and b in {"C", "Cl", "D", "1", "ℂ", "G", "Cℓ", "ℭ"}: return True
     if len(a) > 1 and a != b and a.lower() == b.lower() and set(a.lower()) <= set("ivxlc"): return True   # small-capital roman numerals (Vol. IV / iv)
     return {a, b} == {"E", "∃"}
-# Notation representation (2026-10-04 review): the same printed glyph written two ways, not a text difference.
+# Notation representation: the same printed glyph written two ways, not a text difference.
 # ⇷ (Gutenberg's leftward arrow with a stroke) is mapped to ↦ in SETASIDE, and readers write it ←+; Gutenberg's ʻʻ
 # double inverted comma arrives as '' and readers write "; Gutenberg's ↓_{.,} subscript dots vs a combining diaeresis
 # below; a lone combining mark (dotted operators: SUB strips U+0307 but not U+0308). Used by vol2_split_artefacts.py;

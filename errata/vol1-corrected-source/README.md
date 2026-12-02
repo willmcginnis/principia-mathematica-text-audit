@@ -2,7 +2,7 @@
 
 `78050-src.htm` in this folder is Project Gutenberg's MathJax source file for EBook #78050 (*Principia
 Mathematica*, Vol. 1) with the 107 entries of the [final report](../vol1.md#2-the-final-report-107-entries)
-applied, including the [correction of 2026-12-02](../vol1.md#correction-of-2026-12-02-entries-19-20-and-73) to
+applied, including the [correction](../vol1.md#entries-19-20-and-73) to
 entries 19, 20 and 73. It was made for Project Gutenberg's errata process, which asked for a copy with the changes
 applied.
 

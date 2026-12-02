@@ -2,7 +2,7 @@
 
 **Status: rows awaiting human check. Nothing on this page has been reported to Project Gutenberg.**
 No row on this page has been checked one by one by a person, and statements below about what the print has
-are the models' readings of the page image. A blind human check of a stratified sample (2026-10-11) measured
+are the models' readings of the page image. A blind human check of a stratified sample measured
 the precision of the 147 pipeline spans kept after both artefact splits at 94% (80–98%): about 138 of the 147
 (117–144) are expected to be real differences from the print (see the [README](../README.md#human-review)).
 The sample does not cover the 2 follow-up spans or the 7 errata-page items, and this page does not say which
@@ -220,7 +220,7 @@ some may be correct as they stand.
 | 146 | 761 | `ε` | `⊃` | `.*22.41]⊃.P'x=PRscQ:【ε】⊢.Prop*234.162.⊢:Ppo` |
 | 147 | 765 | `P` | `R` | `202.⊃⊢:Hp.⊃.os(P,Q)'【P】ε1∪2(1)⊢.(1).*234.24` |
 
-**Follow-up rows (judged 2026-10-08).** Comparing the 17 pages affected by the renderer fix again (section 4)
+**Follow-up rows.** Comparing the 17 pages affected by the renderer fix again (section 4)
 exposed 6 reader-agreed hunks that had never been judged, and the set-aside p. 497 row hid a seventh possible
 slip. Both judges ran on all 7. They both picked the print on these 2, which are kept and numbered after the
 others; the other 5 are in section 5. Like every row here, both await human review.
@@ -247,7 +247,7 @@ page images by Claude.
   and found again (similarity ≥ 0.85) at the end of the previous page's reading or the start of the next
   page's Gutenberg text. 48 rows meet this rule. The other 3 (pp. 3, 308, 497) were decided by Claude looking at
   the page images. The p. 497 row also contains Gutenberg's `*183-26` with a hyphen where the readers have
-  ✱183·26 with a centred dot. That separate possible slip was judged on its own on 2026-10-08 and set aside (section 5).
+  ✱183·26 with a centred dot. That separate possible slip was judged on its own and set aside (section 5).
 - **LaTeX left in the comparison stream (10 rows).** A bug in the comparator's HTML rendering let a `<`
   inside a formula swallow text up to the next `>`, leaving fragments such as `[beginalign`, `[l` and
   `upharpoonright`, or stray brackets. When the pages are compared again with the fixed renderer, these 10
@@ -255,7 +255,7 @@ page images by Claude.
   same artefact class as the two "infty" rows dropped earlier.
 - **Small-capital typography (1 row).** "Vol. IV" printed in small capitals, read as "iv"; the same case on
   p. 753 was already set aside.
-- **Notation representation (6 rows, added after the second review).** The same printed glyph is written two
+- **Notation representation (6 rows).** The same printed glyph is written two
   ways, Gutenberg's notation on one side and the readers' Unicode on the other. These are not text
   differences:
   - pp. 482, 483: Gutenberg's `\unicode{x21f7}` (⇷, a leftward arrow with a stroke), which the normalizer maps

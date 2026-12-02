@@ -1,6 +1,6 @@
 # Human review
 
-**Complete (2026-10-11).** One person answered all 224 active items on a private review page. The check was
+**Complete.** One person answered all 224 active items on a private review page. The check was
 blind, with one exception (below): the reviewer was never told which version was the digital edition and
 which the blind readers', and no machine pick or score was shown. Items were asked in one of two ways:
 
@@ -57,7 +57,7 @@ Detailed results are in the private source repository; this page gives the summa
 - **1** was DP's placeholder for ∂ written without brackets inside a subscript; the print's ∂ is encoded, so
   there is no print difference.
 
-The 9 items withdrawn on 2026-10-11 were not replaced, and answers already given to 6 of them are not used.
+The 9 items withdrawn during the check were not replaced, and answers already given to 6 of them are not used.
 
 ## Results
 
@@ -65,9 +65,10 @@ The 9 items withdrawn on 2026-10-11 were not replaced, and answers already given
 pipeline proposed. "Neither" and "garbled" count against it; "both look the same" and "can't tell" are left
 out (none occurred in this stratum). Each volume is reweighted across kinds of difference to the population it
 covers, because the sample over-represents rare kinds. The 95% interval is Wilson's at the effective (Kish)
-sample size. **This interval method was chosen when the answers were scored, not before.** The earlier version
-of this page promised to state the method, with its code, before any answers were scored; that did not happen.
-It first appears in the private commit that scored the answers (2026-10-11), after the answers were in. The
+sample size. **This interval method was chosen when the answers were scored, not before.** The sample plan,
+published before the check, promised to state the method, with its code, before any answers were scored;
+that did not happen, and the method first appears in the private commit that scored the answers, after the
+answers were in. The
 **expected real differences** (expected to be real differences from the print, in our one scan) are the rows
 the pipeline reports times precision, only for the population the sample covers; the raw candidate counts above
 are unchanged.
@@ -75,7 +76,7 @@ are unchanged.
 | Volume | Population the sample covers | Items scored | Precision | 95% interval | Expected real differences |
 |---|---|---|---|---|---|
 | Vol I | the 215 body rows and 53 Introduction rows (268); not the report entries, which were checked one by one | 31 | **93%** | 78–98% | about 249 of 268 (209–263) |
-| Vol II | the 147 spans kept after both artefact splits; not the 2 follow-up spans kept on 2026-10-08 (after the draw) or the 7 errata-page items | 32 | **94%** | 80–98% | about 138 of 147 (117–144) |
+| Vol II | the 147 spans kept after both artefact splits; not the 2 follow-up spans kept after the draw or the 7 errata-page items | 32 | **94%** | 80–98% | about 138 of 147 (117–144) |
 | Vol III | the 161 rows kept by the artefact review; 2 of them, of a kind with no scored item, are not covered | 23 | **91%** | 72–98% | about 145 of 159 (115–155) |
 | All three | 574 rows | 86 | **93%** | 85–97% | |
 
@@ -105,12 +106,12 @@ any list here yet.
   stratum (Opus picked the digital text). Within the pipeline-kept stratum, items were allocated by kind of
   difference (insertion or omission, look-alike characters, ✱ for the centred dot, dots, other) in proportion to
   the population, with at least 3 per kind (all rows if fewer), so rare kinds are over-sampled. The draw used a
-  fixed seed (20261004); the Vol II top-up used seed 20261005. Redrawing it also needs the sampling frame (the
+  fixed seed (20261004); the Vol II replacement draw used seed 20261005. Redrawing it also needs the sampling frame (the
   candidate lists in file order), the kind rule and the allocation code. These are in the private source
   repository and will be published, except for Vol III rows, which contain DP text.
 - **Vol III frame:** the sample was drawn from the 194 spans that passed both judges. After the artefact review,
   the estimate covers the 161 kept rows: of the 32 pipeline-kept items, 6 were withdrawn and 3 are on set-aside
   rows and scored outside the estimate, which leaves 23.
-- **Top-up:** the plan allowed 32 more items for a volume with a borderline result. The earlier version of this
-  page promised to define "borderline", with the interval method, before any answers were scored; it was never
-  defined. No top-up items were drawn.
+- **Top-up:** the plan allowed 32 more items for a volume with a borderline result, and promised to define
+  "borderline", with the interval method, before any answers were scored. It was never defined, and no
+  top-up items were drawn.
