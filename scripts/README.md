@@ -13,9 +13,10 @@ The code for the Vol I and Vol II pipeline, as it was run, with these edits for 
 - Added later on 2026-10-04, after the second review: `notation()` in `normalize.py` and the
   `notation_representation` rule in `vol2_split_artefacts.py`, plus one widened `old`/`new` pair and one
   page note in `pg_errata_render.py`.
-- Added on 2026-12-02: `apply_report_to_source.py` applies the Vol I final report (section 2 of
-  [errata/vol1.md](../errata/vol1.md)) to a downloaded copy of Project Gutenberg's 78050-src.htm. It needs only
-  that file and this repository, and it is not part of the pipeline.
+
+Not part of the pipeline, added on 2026-12-02: `apply_report_to_source.py` applies the Vol I final report
+(section 2 of [errata/vol1.md](../errata/vol1.md)) to a downloaded copy of Project Gutenberg's 78050-src.htm. It
+needs only that file and this repository.
 
 Not included: the Vol III scripts (they read DP's unpublished text); the control-group scoring scripts
 (they read a third-party register that has no licence, see [METHODOLOGY.md §6](../METHODOLOGY.md#6-control-group-a-regression-benchmark));

@@ -6,7 +6,7 @@ Usage: python3 scripts/apply_report_to_source.py 78050-src.htm OUT.htm [errata/v
 78050-src.htm is the MathJax source file of EBook #78050, in the ebook's 78050-src folder under "more files".
 It is not in this repository; download it from Project Gutenberg or a mirror. The copy this was run on is
 2,349,226 bytes, sha256 f9e000e6e66bcd865d03ad41bbf7cbc74618678eceb6af0fb113c3df51e0200a (Last-Modified
-2026-02-13 on the mirrors); with it, OUT.htm has sha256
+2026-02-13 on the mirror it was fetched from); with it, OUT.htm has sha256
 181e3476ceabadb18a8869c353825d796c21ced1f7db31b3b79f6f956c051997 and differs from it in 107 lines
 (errata/vol1-source-changes.diff).
 
@@ -57,11 +57,11 @@ def main():
             sys.exit(f"entry {number}: the context line occurs {text.count(context)} times, expected 1; nothing written")
         if context.count(old) != 1 or old == new:
             sys.exit(f"entry {number}: the old text does not occur exactly once in its context line; nothing written")
+        start = text.index(context)
         changed = context.replace(old, new)
-        text = text.replace(context, changed)
+        text = text[:start] + changed + text[start + len(context):]
         note = ""
         if number in BRACKET_AFTER_FORMULA:
-            start = text.index(changed)
             end = min(i for i in (text.find("\r", start), text.find("\n", start)) if i != -1)
             line = text[start:end]
             if not line.endswith(")\\))</p>"):

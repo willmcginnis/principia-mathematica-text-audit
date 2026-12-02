@@ -4,7 +4,7 @@
 > entry, and a stratified sample of the pipeline's candidates, against the scan, blind (one sample answer was
 > not; see below). Its results are below.
 > Rows that were not in that check are model-pipeline output, awaiting human check. The Vol I report (107
-> entries) was sent to Project Gutenberg's errata address on 2026-11-28 and is awaiting a reply; nothing else has
+> entries) was sent to Project Gutenberg's errata address on 2026-11-28, and Project Gutenberg replied on 2026-12-02; nothing else has
 > been reported upstream yet.
 
 This project checks the digital texts of Whitehead & Russell's *Principia Mathematica* (first edition,
@@ -23,7 +23,7 @@ maintain the texts. This repository tracks what has been found so far.
 
 | Volume | Digital text | Candidates | Checked by a person | Sent upstream | List |
 |---|---|---|---|---|---|
-| **I** (1910) | Gutenberg #78050 | final report of 107 entries (the 96 of the revised draft report and the 11 confirmed additions, merged); other candidates counted in [docs/STATUS.md](docs/STATUS.md) | all 102 entries of the earlier draft and the 11 additions, one by one (2026-10-11): of the 102, 96 confirmed, 1 removed, 5 held; all 11 additions confirmed. The precision estimate for the body and Introduction comes from a sample: 93% (78–98%). Report entries, including the body row for ✱4·42, were also checked individually. Body and Introduction rows in neither check are awaiting human check | sent to Project Gutenberg's errata address on 2026-11-28; awaiting a reply | [errata/vol1.md](errata/vol1.md) |
+| **I** (1910) | Gutenberg #78050 | final report of 107 entries (the 96 of the revised draft report and the 11 confirmed additions, merged); other candidates counted in [docs/STATUS.md](docs/STATUS.md) | all 102 entries of the earlier draft and the 11 additions, one by one (2026-10-11): of the 102, 96 confirmed, 1 removed, 5 held; all 11 additions confirmed. The precision estimate for the body and Introduction comes from a sample: 93% (78–98%). Report entries, including the body row for ✱4·42, were also checked individually. Body and Introduction rows in neither check are awaiting human check | sent to Project Gutenberg's errata address on 2026-11-28; Project Gutenberg replied on 2026-12-02 | [errata/vol1.md](errata/vol1.md) |
 | **II** (1912) | Gutenberg #78255 | 156 candidates; 3 published errata that appear not to have been applied | sample only, precision 94% (80–98%); the other rows are awaiting human check, and the 3 errata await human confirmation | not reported | [errata/vol2.md](errata/vol2.md) |
 | **III** (1913) | DP, in progress | 161 candidates on 111 DP pages | sample only, precision 91% (72–98%); the other rows are awaiting human check | not yet; will go to DP through their process | counts only (DP text unpublished) |
 
