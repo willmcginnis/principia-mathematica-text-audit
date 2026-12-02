@@ -2,7 +2,8 @@
 
 Will McGinnis sent the [107-entry report](#2-the-final-report-107-entries) to Project Gutenberg's errata address on
 2026-11-28; it is awaiting a reply. One reviewer checked each proposed correction against the 1910 scan without
-being told which reading came from the ebook.
+being told which reading came from the ebook. A correction to entries 19, 20 and 73, found on 2026-12-02, is at
+the [start of section 2](#correction-of-2026-12-02-entries-19-20-and-73).
 
 The check was done on 2026-10-11. No machine pick or score was shown. For 49 of the 113 items checked (the 102
 entries of the earlier draft and the 11 additions below), the reviewer saw a crop of the page around the line and
@@ -166,6 +167,26 @@ read the generated HTML version, pg78050-images.html, whose formula text is the 
 `&amp;` and a line break inside a formula being written as a space; sections 3 and 5 quote lines as they read there.
 The entries are in page order. The text below is the final report as it was sent on 2026-11-28, without the greeting
 and signature: the 96 entries of the revised draft report and the 11 additions of sections 4 and 5, renumbered.
+
+### Correction of 2026-12-02: entries 19, 20 and 73
+
+Found on 2026-12-02, after the report was sent, by applying all 107 entries to a copy of 78050-src.htm. Entries 19,
+20 and 73 (✱24·41, ✱24·411 and ✱64·21; images 2287.svg, 2289.svg and 4849.svg) are incomplete. In 78050-src.htm
+the closing bracket of each of those three formulas stands just after the formula, as HTML text: the line ends
+`\beta\))</p>` or `tʻy\))</p>`, and 78050-h.htm has the bracket as text after the image. Each entry puts a
+bracket inside the formula and does not say to remove the one after it, so applied as written the page would
+show two closing brackets. The complete change is: make the replacement, then delete the `)` that follows the
+formula's closing `\)`.
+
+The ebook's page already shows the right characters at these three places, so these three entries change the
+markup and the image, not what a reader sees. The source has the same split in three other proposition lines,
+✱24·431 (held, section 3), ✱64·12 and ✱64·16, and in many places in the running text; none of those is in the
+report. The report's text below is left as it was sent.
+
+[`scripts/apply_report_to_source.py`](../scripts/apply_report_to_source.py) applies the 107 entries to
+78050-src.htm with this correction, and stops without writing if an entry does not apply exactly once.
+[`vol1-source-changes.diff`](vol1-source-changes.diff) is the result as a diff: the 107 changed lines of
+78050-src.htm (the file has CRLF line endings, and so do the diff's lines).
 
 ```text
 In "Principia Mathematica, Vol. 1 (of 3)," by Alfred North Whitehead and Bertrand Russell, EBook #78050, I found the following 107 places where the ebook appears to differ from the 1910 first edition.
