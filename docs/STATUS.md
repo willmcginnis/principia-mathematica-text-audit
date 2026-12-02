@@ -49,8 +49,8 @@ added together. Terms are defined in the [glossary](GLOSSARY.md).
 
 ### Volume III: 1913 print, Distributed Proofreaders project in progress
 
-This repository gives counts only for Volume III: DP's text is not quoted or redistributed
-([METHODOLOGY §1](../METHODOLOGY.md#1-sources)).
+For Volume III, this repository gives counts, methods and page numbers. DP's text is unpublished and is neither
+quoted nor redistributed here ([METHODOLOGY §1](../METHODOLOGY.md#1-sources)).
 
 | | |
 |---|---|

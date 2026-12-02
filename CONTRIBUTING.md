@@ -31,8 +31,8 @@ behalf.
 
 ## No unposted Distributed Proofreaders text
 
-This repository gives counts only for DP's Volume III text and does not quote or redistribute it
-([METHODOLOGY §1](METHODOLOGY.md#1-sources)). Please do the same: do not paste DP's unposted text into issues or pull requests. For
+For Volume III, this repository gives counts, methods and page numbers. DP's text is unpublished and is neither
+quoted nor redistributed here ([METHODOLOGY §1](METHODOLOGY.md#1-sources)). Please do the same: do not paste DP's unposted text into issues or pull requests. For
 Vol III, the printed page and a description of the difference are enough.
 
 ## Code and documents
@@ -41,7 +41,7 @@ The scripts are under the [MIT License](LICENSE); documentation and data are rel
 [CC0 1.0](LICENSE-DOCS). By contributing, you agree that your contribution is released under the same terms.
 
 Pages state the current fact or rule. Who changed what, and when, goes in the commit message, and in
-[CHANGELOG.md](CHANGELOG.md) when a reader would notice the change: a figure, a claim or a status changes, or a page, a file or a check is added, moved or removed; a page carries a date only when the date is
+[CHANGELOG.md](CHANGELOG.md) when a reader would notice the change, for example when a figure, claim, status or link destination changes, or a page, file or check is added, moved or removed; a page carries a date only when the date is
 itself a fact about the subject (a check done, a measurement, a report sent or answered).
 [`scripts/doc_hygiene.py`](scripts/doc_hygiene.py) checks the pages for notes recording an edit and for a
 principle stated away from its home without a link to it; it runs on every push and pull request.
