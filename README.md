@@ -160,8 +160,10 @@ Because everything here will change, please cite a specific commit.
 ## License
 
 Code is under the [MIT License](LICENSE). Our own documentation and data are released into the public domain
-under [CC0 1.0](LICENSE-DOCS). The Gutenberg text quoted in the errata lists is from public-domain ebooks, and so is the corrected copy of one
-source file in [errata/vol1-corrected-source/](errata/vol1-corrected-source/README.md).
+under [CC0 1.0](LICENSE-DOCS). The Gutenberg text quoted in the errata lists is from Project Gutenberg ebooks of works in the public domain in the
+United States, and so is the corrected copy of one source file in
+[errata/vol1-corrected-source/](errata/vol1-corrected-source/README.md), whose note says what applies to a file
+that still carries Project Gutenberg's name.
 *Principia Mathematica* itself (1910–1913) is in the public domain in the United States.
 
 ## Changelog

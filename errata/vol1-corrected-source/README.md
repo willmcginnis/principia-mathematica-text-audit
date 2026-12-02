@@ -8,7 +8,7 @@ applied.
 
 It is a snapshot, not a maintained edition, and it is not a Project Gutenberg file. It differs from the original
 in 107 lines ([`../vol1-source-changes.diff`](../vol1-source-changes.diff)) and in nothing else; the line endings
-are CRLF, as in the original. The main HTML file 78050-h.htm and the SVG images were not regenerated from it. Once
+are CRLF, as in the original. The main HTML file 78050-h.htm and the SVG images were not regenerated from it. If
 Project Gutenberg updates its own files, theirs are the current ones and this copy stays as a record of what was
 proposed.
 
@@ -22,5 +22,13 @@ proposed.
 
 *Principia Mathematica*, Vol. I (1910) is in the public domain in the United States. The transcription is the work
 of the volunteers of Distributed Proofreaders and Project Gutenberg (EBook #78050); this copy is not published or
-endorsed by them. The 107 changed lines are ours and are released under [CC0 1.0](../../LICENSE-DOCS), like the rest
-of this repository's documentation and data.
+endorsed by them. The 107 changes are ours; to the extent we have any rights in them, we release them under
+[CC0 1.0](../../LICENSE-DOCS), like the rest of this repository's documentation and data.
+
+The file's title element still ends "| Project Gutenberg", because the file is offered to Project Gutenberg as a
+replacement for its own and is otherwise unchanged. "Project Gutenberg" is a registered trademark, and Project
+Gutenberg publishes [terms for copies that carry its name](https://www.gutenberg.org/policy/license.html). Its
+[permission page](https://www.gutenberg.org/policy/permission.html) says "No permission is needed for
+non-commercial use"; this copy is here on that basis, at no cost. Its licence allows derivative works "as long as
+all references to Project Gutenberg are removed", so remove that reference if you reuse this copy for anything
+else.
