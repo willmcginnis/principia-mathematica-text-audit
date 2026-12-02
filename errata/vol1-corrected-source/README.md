@@ -29,6 +29,8 @@ The file's title element still ends "| Project Gutenberg", because the file is o
 replacement for its own and is otherwise unchanged. "Project Gutenberg" is a registered trademark, and Project
 Gutenberg publishes [terms for copies that carry its name](https://www.gutenberg.org/policy/license.html). Its
 [permission page](https://www.gutenberg.org/policy/permission.html) says "No permission is needed for
-non-commercial use"; this copy is here on that basis, at no cost. Its licence allows derivative works "as long as
+non-commercial use." Its [licence page](https://www.gutenberg.org/policy/license.html) says copies distributed under
+the trademark must be verbatim. We rely on the non-commercial guidance in hosting this corrected file at no cost,
+even though it differs from the original in 107 lines and retains the name in its title. Its licence allows derivative works "as long as
 all references to Project Gutenberg are removed", so remove that reference if you reuse this copy for anything
 else.
