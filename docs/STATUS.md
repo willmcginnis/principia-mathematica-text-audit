@@ -1,6 +1,6 @@
 # Status
 
-The detailed status of the audit, moved here from the README on 2026-10-12. Terms are defined in the
+The detailed status of the audit. Terms are defined in the
 [glossary](GLOSSARY.md); the human check is described in [HUMAN_REVIEW.md](HUMAN_REVIEW.md).
 
 ## Status at a glance
@@ -49,8 +49,8 @@ added together. Terms are defined in the [glossary](GLOSSARY.md).
 
 ### Volume III: 1913 print, Distributed Proofreaders project in progress
 
-DP's Volume III text is unpublished work in progress, so this repository gives counts only. No DP text is
-quoted or redistributed here.
+This repository gives counts only for Volume III: DP's text is not quoted or redistributed
+([METHODOLOGY §1](../METHODOLOGY.md#1-sources)).
 
 | | |
 |---|---|

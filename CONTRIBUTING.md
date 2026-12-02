@@ -23,21 +23,27 @@ mathematics should say: PM's own slips are part of the print.
 
 ## How entries are checked
 
-Model output is treated as evidence, not as truth. Every errata entry is checked against the scan by a person
-before it is submitted upstream, and anything that no person has checked yet is labelled "awaiting human
-check". A report from an issue goes through the same check before it is added to a list or sent anywhere.
+Model output is treated as evidence, not as truth ([METHODOLOGY.md](METHODOLOGY.md)). Every errata entry is
+checked against the scan by a person before it is submitted upstream, and anything that no person has checked yet
+is labelled ["awaiting human check"](docs/GLOSSARY.md). A report from an issue goes through the same check before it is added to a list or sent anywhere.
 Will McGinnis sends the reports, so please do not send reports to Project Gutenberg or DP on this project's
 behalf.
 
 ## No unposted Distributed Proofreaders text
 
-DP's Volume III text is unpublished work in progress, so this repository gives counts only and does not quote
-or redistribute it. Please do the same: do not paste DP's unposted text into issues or pull requests. For
+This repository gives counts only for DP's Volume III text and does not quote or redistribute it
+([METHODOLOGY §1](METHODOLOGY.md#1-sources)). Please do the same: do not paste DP's unposted text into issues or pull requests. For
 Vol III, the printed page and a description of the difference are enough.
 
 ## Code and documents
 
 The scripts are under the [MIT License](LICENSE); documentation and data are released under
 [CC0 1.0](LICENSE-DOCS). By contributing, you agree that your contribution is released under the same terms.
+
+Pages state the current fact or rule. Who changed what, and when, goes in the commit message, and in
+[CHANGELOG.md](CHANGELOG.md) only when a figure, a claim or a status changes; a page carries a date only when the date is
+itself a fact about the subject (a check done, a measurement, a report sent or answered).
+[`scripts/doc_hygiene.py`](scripts/doc_hygiene.py) checks the pages for notes recording an edit and for a
+principle stated away from its home without a link to it; it runs on every push and pull request.
 For the Lean formalization, see the
 [principia-mathematica-lean](https://github.com/willmcginnis/principia-mathematica-lean) repository.

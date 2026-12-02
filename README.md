@@ -81,8 +81,7 @@ Candidates covered by neither the sample nor the individual report checks are st
 A companion project formalizes part of PM in Lean 4 as a deep embedding (PM's formulas are a data type inside
 Lean). It is public at [principia-mathematica-lean](https://github.com/willmcginnis/principia-mathematica-lean) (MIT OR Apache-2.0), so its proofs can be checked by building it;
 its results are reported by the author. What it proves and from which rules, how closely its proofs follow PM's,
-and a comparison with other formalizations of PM are kept there, in one copy (moved from this README on
-2026-10-12; links at commit `63a1f8a`):
+and a comparison with other formalizations of PM are kept there, in one copy (links at commit `63a1f8a`):
 [docs/PROGRESS.md](https://github.com/willmcginnis/principia-mathematica-lean/blob/63a1f8a/docs/PROGRESS.md), [docs/FIDELITY.md](https://github.com/willmcginnis/principia-mathematica-lean/blob/63a1f8a/docs/FIDELITY.md) and
 [docs/FORMALIZATION_COMPARISON.md](https://github.com/willmcginnis/principia-mathematica-lean/blob/63a1f8a/docs/FORMALIZATION_COMPARISON.md).
 
@@ -111,7 +110,8 @@ under that direction:
   earlier Vol I proposition pass, and these documents. Claude Sonnet 5.5 was a judge in that earlier pass.
 - **OpenAI Codex**: the blind page readings and the independent veto judge.
 
-The methodology was also checked by an external model review. Model output is treated as evidence, not as truth.
+The methodology was also checked by an external model review. Model output is treated as evidence, not as truth
+([METHODOLOGY.md](METHODOLOGY.md)).
 
 ## Related work and credits
 
@@ -146,6 +146,8 @@ errata/vol1-source-changes.diff  Vol I: diff between Project Gutenberg's origina
 errata/vol1-corrected-source/    Vol I: Project Gutenberg's 78050-src.htm with the 107 entries applied (a snapshot made for Project Gutenberg's errata process), and a note on what it is
 errata/vol2.md        Vol II: unapplied published errata, the 156 candidates, and the 73 set-aside rows; sample-checked, rows awaiting human check
 scripts/              the code for the Vol I and Vol II pipeline (see scripts/README.md for what is missing)
+scripts/doc_hygiene.py           the documentation check: notes recording an edit, and principles stated away from their home without a link
+.github/workflows/check.yml      runs the documentation check on every push and pull request
 ```
 
 ## How to cite

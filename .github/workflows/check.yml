@@ -1,0 +1,26 @@
+# Runs the documentation check (scripts/doc_hygiene.py, its self-test first) on each push and pull request.
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Self-test of the documentation check
+        run: python3 scripts/doc_hygiene.py --selftest
+
+      - name: Documentation check
+        run: python3 scripts/doc_hygiene.py

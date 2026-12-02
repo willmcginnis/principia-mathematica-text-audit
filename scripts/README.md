@@ -7,16 +7,19 @@ The code for the Vol I and Vol II pipeline, as it was run, with these edits for 
   Gutenberg HTML file; `DJVU` is the DjVu file; `CODEX` is the Codex CLI binary (default `codex` on `PATH`).
 - `normalize.py` is the shared normalizer and set-aside filter (`post()`, `blind()`). It is the same code the
   Vol III comparison uses, without that comparison's input handling (DP's unposted text is not published).
-- Fixed on 2026-10-04: `fullpage_compare.py`'s Gutenberg renderer (a `<` inside a formula used to swallow text),
+- Fixed: `fullpage_compare.py`'s Gutenberg renderer (a `<` inside a formula used to swallow text),
   and a small-capital roman-numeral class in `blind()`. `vol2_split_artefacts.py`, `fetch_vol1_pages.sh` and the
   held-back rule in `pg_errata_render.py` are new.
-- Added later on 2026-10-04, after the second review: `notation()` in `normalize.py` and the
+- Added after the second review: `notation()` in `normalize.py` and the
   `notation_representation` rule in `vol2_split_artefacts.py`, plus one widened `old`/`new` pair and one
   page note in `pg_errata_render.py`.
 
-Not part of the pipeline, added on 2026-12-02: `apply_report_to_source.py` applies the Vol I final report
+Not part of the pipeline: `apply_report_to_source.py` applies the Vol I final report
 (section 2 of [errata/vol1.md](../errata/vol1.md)) to a downloaded copy of Project Gutenberg's 78050-src.htm. It
-needs only that file and this repository.
+needs only that file and this repository. `doc_hygiene.py` checks the Markdown pages for notes recording when a
+page was edited and for a principle stated away from its home without a link to it
+([CONTRIBUTING.md](../CONTRIBUTING.md#code-and-documents)); `--selftest` checks the checker. The workflow in
+`.github/workflows/check.yml` runs both on every push and pull request.
 
 Not included: the Vol III scripts (they read DP's unpublished text); the control-group scoring scripts
 (they read a third-party register that has no licence, see [METHODOLOGY.md §6](../METHODOLOGY.md#6-control-group-a-regression-benchmark));
