@@ -116,6 +116,8 @@ def check_edit_notes(lines):
         if not line.strip() or MARKER in line:
             toks.append((n, "."))
             continue
+        if HEADING.match(line):
+            toks.append((n, "."))
         toks.extend((n, t) for t in line.split())
         if HEADING.match(line):
             toks.append((n, "."))
@@ -195,7 +197,7 @@ def slug(heading):
 
 def links_to(text, page, p, root):
     """True if the paragraph has an inline link, outside inline code, to the principle's home (and section)."""
-    prose = CODE_SPAN.sub("", text)
+    prose = CODE_SPAN.sub("x", text)
     here = os.path.dirname(os.path.join(root, page))
     home = os.path.normpath(os.path.join(root, p["home"]))
     for _, target in LINK.findall(prose):
