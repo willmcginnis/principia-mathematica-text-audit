@@ -142,7 +142,7 @@ docs/HUMAN_REVIEW.md  the human check: procedure, results, withdrawn items, samp
 docs/GLOSSARY.md      terms used on these pages
 docs/RELATED_WORK.md  related work and credits
 errata/vol1.md        Vol I: all 102 drafted entries with their human-check status, the final report (107 entries: the 96 of the revised draft report and the 11 confirmed additions, merged), the 6 not in it, and the 11 additions (1 body row re-found by the Lean replay, 10 new candidates); the final report was sent to Project Gutenberg's errata address on 2026-11-28
-errata/vol1-source-changes.diff  Vol I: the final report applied to Project Gutenberg's 78050-src.htm, as a diff (107 changed lines; made by scripts/apply_report_to_source.py)
+errata/vol1-source-changes.diff  Vol I: diff between Project Gutenberg's original 78050-src.htm and the corrected file written by scripts/apply_report_to_source.py (107 changed lines)
 errata/vol2.md        Vol II: unapplied published errata, the 156 candidates, and the 73 set-aside rows; sample-checked, rows awaiting human check
 scripts/              the code for the Vol I and Vol II pipeline (see scripts/README.md for what is missing)
 ```

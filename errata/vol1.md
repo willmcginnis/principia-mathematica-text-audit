@@ -184,7 +184,8 @@ entries move it into the formula; they do not add a character to the page. The s
 report. The report's text below is left as it was sent.
 
 [`scripts/apply_report_to_source.py`](../scripts/apply_report_to_source.py) applies the 107 entries to
-78050-src.htm with this correction, and stops without writing if an entry does not apply exactly once.
+78050-src.htm with this correction. It runs only on the copy of 78050-src.htm the report was made against (it
+checks the file's sha256) and stops without writing if an entry does not apply exactly once.
 [`vol1-source-changes.diff`](vol1-source-changes.diff) is the result as a diff: the 107 changed lines of
 78050-src.htm (the file has CRLF line endings, and the diff keeps them on its changed lines).
 
