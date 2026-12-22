@@ -272,7 +272,7 @@ begins ✱60·31's; its note says so. `pg_errata_render.py` wrote the earlier dr
 "File:" line of its report template names 78050-h.htm, but its context lines, with `&` written `&amp;`, are as they
 read in pg78050-images.html. It cannot regenerate the final report, which a later script, not in this repository, writes.
 
-The 18 entries added after the report ([errata/vol1-additions/](errata/vol1-additions/README.md)) use the same format,
+The 41 entries added after the report ([errata/vol1-additions/](errata/vol1-additions/README.md)) use the same format,
 and each context line occurs exactly once in 78050-src.htm.
 
 ## 6. Control group: a regression benchmark
@@ -306,7 +306,7 @@ against our ✱1–✱5 Lean formalization and are outside the scope of this tex
 - **The set-aside classes are real error classes too.** A dropped dot can change PM's meaning. They are excluded because the readers cannot be trusted on them, not because they don't matter. Crop checks were used for designated blind-spot rows (§4.3). Some report entries in these classes instead have later full-page checks by both model judges, without a crop check (§5b). Those full-page checks have the limitations described here; the entries were then checked by a person (§5b).
 - **Shared blind spots.** Except on the Vol I Introduction, both readers are the same model at different efforts. An error the model systematically misreads would be missed by both. A different model family as one reader would reduce this, and it is on the plan.
 - **Judge independence.** Opus and Codex are different families, but both see the same full-page image at the same resolution. Fine marks may need the crop check regardless.
-- **Edition.** Findings are against the first edition only, with the authors' published errata. Where the second edition (1925–27) differs, that is out of scope; [errata/vol1-additions/](errata/vol1-additions/README.md) gives its readings only for comparison, at its own entries and at ✱14·111.
+- **Edition.** Findings are against the first edition only, with the authors' published errata. Where the second edition (1925–27) differs, that is out of scope; [errata/vol1-additions/](errata/vol1-additions/README.md) gives its readings only for comparison, at its own entries, at ✱14·111 and at ✱94·63.
 
 ## 8. Open items
 

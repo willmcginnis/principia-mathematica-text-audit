@@ -3,11 +3,37 @@
 @@ -1591 +1591 @@
 -other. This will be the case—so our axiom allow us to infer—if both
 +other. This will be the case—so our axiom allows us to infer—if both
+@@ -15093 +15093 @@
+-<b>*22·61.</b> \(\vdash:\alpha\subset\beta.\supset.\alpha\subset\beta\cup\gamma   \quad[\text{*22*44·58}]\)</p>
++<b>*22·61.</b> \(\vdash:\alpha\subset\beta.\supset.\alpha\subset\beta\cup\gamma   \quad[\text{*22·44·58}]\)</p>
 @@ -17173,2 +17173,2 @@
 -[\text{*31·131}] & \equiv.{\sim}{x(\text{Cnv}ʻP)y}.\\
 -[\text{*21·35}] & \equiv.x{\dot{-}(\text{Cnv}ʻP)}y &\qquad \text{(1)}\\
 +[\text{*31·131}] & \equiv.{\sim}\{x(\text{Cnv}ʻP)y\}.\\
 +[\text{*23·35}] & \equiv.x\{\dot{-}(\text{Cnv}ʻP)\}y &\qquad \text{(1)}\\
+@@ -21590 +21590 @@
+-\vdash . \text{*40·1.*10·1}. &\supset \vdash \colon\ldotp x\in pʻ\kappa . \supset : \alpha\in\kappa . \subset . x\in\alpha\ldotp\colon\\
++\vdash . \text{*40·1.*10·1}. &\supset \vdash \colon\ldotp x\in pʻ\kappa . \supset : \alpha\in\kappa . \supset . x\in\alpha\ldotp\colon\\
+@@ -21715 +21715 @@
+-[\text{*22·34}]    &\equiv\colon\ldotp(\gamma)\colon\ldotp\gamma\in\kappa.\lor.y\in\lambda:\supset.x\in\gamma\colon\ldotp\\
++[\text{*22·34}]    &\equiv\colon\ldotp(\gamma)\colon\ldotp\gamma\in\kappa.\lor.\gamma\in\lambda:\supset.x\in\gamma\colon\ldotp\\
+@@ -21870,2 +21870,2 @@
+-&\vdash.\text{*22·33} \supset\vdash\colon\exists!\kappa\cap\hat{a}(x\in\alpha).&\equiv.(\exists \gamma).\gamma\in\kappa.\gamma\in\hat{a}(x \in\alpha).\\
+-&[\text{*20·3}] &\equiv.(\exists \gamma).\gamma\in\kappa.\gamma\in\gamma.\\
++&\vdash.\text{*22·33} \supset\vdash\colon\exists!\kappa\cap\hat{\alpha}(x\in\alpha).&\equiv.(\exists \gamma).\gamma\in\kappa.\gamma\in\hat{\alpha}(x \in\alpha).\\
++&[\text{*20·3}] &\equiv.(\exists \gamma).\gamma\in\kappa.x\in\gamma.\\
+@@ -21902 +21902 @@
+-&[\text{*24·39}]  &\equiv\colon\ldotp \gamma\in\kappa.\supset_{\gamma}.\alpha\cap\gamma=\lor\colon\colon\supset\vdash.\text{Prop}
++&[\text{*24·39}]  &\equiv\colon\ldotp \gamma\in\kappa.\supset_{\gamma}.\alpha\cap\gamma=\Lambda\colon\colon\supset\vdash.\text{Prop}
+@@ -21923 +21923 @@
+-&\vdash.\text{*40·17}.&\supset\vdash.pʻRʻʻ\alpha\cup pʻRʻʻ\beta\subset pʻ(Rʻʻ\alpha\cup Rʻʻ\beta)      &\qquad \text{(2)}\\
++&\vdash.\text{*40·17}.&\supset\vdash.pʻRʻʻ\alpha\cup pʻRʻʻ\beta\subset pʻ(Rʻʻ\alpha\cap Rʻʻ\beta)      &\qquad \text{(2)}\\
+@@ -22072 +22072 @@
+-\vdash .\text{*14·21.*37·62.*40·12}. \supset \vdash\colon\ldotp  \text{Hp}. \supset: y \in \beta. \supset. pCRʻʻ\beta \subset Rʻy.\\
++\vdash .\text{*14·21.*37·62.*40·12}. \supset \vdash\colon\ldotp  \text{Hp}. \supset: y \in \beta. \supset. pʻRʻʻ\beta \subset Rʻy.\\
+@@ -22143 +22143 @@
+-\text{Similarly},\qquad \vdash: \text{Hp}.\,\supset. pʻ\overleftarrow{R}ʻʻ\beta \subset \overline{R}ʻʻ\beta &\qquad \text{(2)}\\
++\text{Similarly},\qquad \vdash: \text{Hp}.\,\supset. pʻ\overleftarrow{R}ʻʻ\beta \subset \breve{R}ʻʻ\beta &\qquad \text{(2)}\\
 @@ -22232 +22232 @@
 -<p class="nind"><b><a id="*40·69">*40·69</a>.</b> \(\vdash : \exists! Cʻ \overrightarrow{P} \cap pʻ \overrightarrow{P} ʻʻ \alpha .\equiv. \dot{\exists}! P . \exists! pʻ \overrightarrow{P} ʻʻ \alpha\)</p>
 +<p class="nind"><b><a id="*40·69">*40·69</a>.</b> \(\vdash : \exists! Cʻ P \cap pʻ \overleftarrow{P} ʻʻ \alpha .\equiv. \dot{\exists}! P . \exists! pʻ \overleftarrow{P} ʻʻ \alpha\)</p>
@@ -31,15 +57,57 @@
 @@ -22253 +22253 @@
 -\(pʻ\overrightarrow{P}ʻʻ\beta\) and \(pʻ\overleftarrow{P}ʻʻ\beta\) will
 +\(pʻ\overrightarrow{R}ʻʻ\beta\) and \(pʻ\overleftarrow{R}ʻʻ\beta\) will
+@@ -22264 +22264 @@
+-\vdash . sʻ \alpha \unicode{x2640} ʻʻ \beta = \hat{z} \{( \exists \gamma, y ). y \in \beta . \gamma = \unicode{x2640}yʻʻ \alpha . z \in \gamma\} \\
++\vdash . sʻ \alpha \unicode{x2640}_{,,} ʻʻ \beta = \hat{z} \{( \exists \gamma, y ). y \in \beta . \gamma = \unicode{x2640}yʻʻ \alpha . z \in \gamma\} \\
+@@ -22286 +22286 @@
+-<p class="nind"><b>*40·71.</b> \(\vdash . sʻ\unicode{x2640}_{,,}yʻʻ\kappa = (sʻ\kappa)\unicode{x2640}_{,,}y =  \unicode{x2640}ʻʻ sʻ\kappa\)</p>
++<p class="nind"><b>*40·71.</b> \(\vdash . sʻ\unicode{x2640}_{,,}yʻʻ\kappa = (sʻ\kappa)\unicode{x2640}_{,,}y =  \unicode{x2640}yʻʻ sʻ\kappa\)</p>
+@@ -22794 +22794 @@
+-<p class="nind"><b>*42·2.</b> \(\vdash.Cʻ\dot{s}ʻCʻP=sʻCʻʻCʻP=FʻʻCʻP=\overrightarrow{F}^{2}ʻP\)</p>
++<p class="nind"><b>*42·2.</b> \(\vdash.Cʻ\dot{s}ʻCʻP=sʻCʻʻCʻP=FʻʻCʻP=\overrightarrow{F^{2}}ʻP\)</p>
+@@ -22805 +22805 @@
+-members of \(CʻP\), and \(\overrightarrow{F}^{2}ʻP\) is all members of
++members of \(CʻP\), and \(\overrightarrow{F^{2}}ʻP\) is all members of
+@@ -22816 +22816 @@
+-[\text{*37·38}]  & =\overrightarrow{F}^{2}ʻP &\qquad \text{(3)}\\
++[\text{*37·38}]  & =\overrightarrow{F^{2}}ʻP &\qquad \text{(3)}\\
+@@ -22830 +22830 @@
+-<p class="nind"><b>*42·21.</b> \(\vdash.sʻCʻʻʻCʻʻCʻP=CʻʻsʻCʻʻCʻP=CʻʻCʻ\dot{s}ʻCʻP=CʻʻFʻʻCʻP=Cʻʻ\overrightarrow{F}^{2}ʻP\)</p>
++<p class="nind"><b>*42·21.</b> \(\vdash.sʻCʻʻʻCʻʻCʻP=CʻʻsʻCʻʻCʻP=CʻʻCʻ\dot{s}ʻCʻP=CʻʻFʻʻCʻP=Cʻʻ\overrightarrow{F^{2}}ʻP\)</p>
+@@ -22843 +22843 @@
+-&=FʻʻFʻʻCʻP=Fʻʻ\overrightarrow{F}^{2}ʻP=\overrightarrow{F}^{3}ʻP\\
++&=FʻʻFʻʻCʻP=Fʻʻ\overrightarrow{F^{2}}ʻP=\overrightarrow{F^{3}}ʻP\\
+@@ -24010 +24010 @@
+-[\text{*3·191}]             & \equiv:x\neq y\colon\ldotp\supset\vdash.\text{Prop} \\
++[\text{*13·191}]             & \equiv:x\neq y\colon\ldotp\supset\vdash.\text{Prop} \\
+@@ -24446 +24446 @@
+-\vdash.\text{*52·21.*2·35}.&\supset\vdash.\Lambda\in - 1. \\
++\vdash.\text{*52·21.*22·35}.&\supset\vdash.\Lambda\in - 1. \\
+@@ -26419 +26419 @@
+-<p class="nind"><b>*56·113.</b> \(\vdash.\dot{2}-2_{r}=\hat{R}\{(\exists a).R=a\downarrow a\}\)</p>
++<p class="nind"><b>*56·113.</b> \(\vdash.2_{r}=\dot{2}\cap \breve{C}ʻʻ2\)</p>
 @@ -30243 +30243 @@
 -[\text{Fact}] &\supset:uRy.ySx.vRz.zSx.\supset.y=z.uRy.vRv.\\
 +[\text{Fact}] &\supset:uRy.ySx.vRz.zSx.\supset.y=z.uRy.vRz.\\
+@@ -32394 +32394 @@
+-\vdash.\text{*73·030}.&\supset\vdash:\text{Hp}.\supset.\text{D}ʻR\cap \text{D}ʻS=\Lambda.\text{ᗡ}ʻR\cap \text{ᗡ}ʻS=\Lambda.R,\,S\in 1\rightarrow 1.\\
++\vdash.\text{*73·03}.&\supset\vdash:\text{Hp}.\supset.\text{D}ʻR\cap \text{D}ʻS=\Lambda.\text{ᗡ}ʻR\cap \text{ᗡ}ʻS=\Lambda.R,\,S\in 1\rightarrow 1.\\
 @@ -34843 +34843 @@
 -    \kappa.\supset.\text{D}ʻR-\overrightarrow{P}ʻy=\text{D}ʻR-\iotaʻ\overrightarrow{R}ʻy\)</p>
 +    \kappa.\supset.\text{D}ʻR-\overrightarrow{P}ʻy=\text{D}ʻR-\iotaʻRʻy\)</p>
 @@ -38177 +38177 @@
 -\text{and} &pʻ\text{ᗡ}ʻʻ\text{Pot}ʻ(R\mid S)\text{ sm } pʻ\text{ᗡ}ʻʻ(S\mid R).
 +\text{and} &pʻ\text{ᗡ}ʻʻ\text{Pot}ʻ(R\mid S)\text{ sm } pʻ\text{ᗡ}ʻʻ\text{Pot}ʻ(S\mid R).
+@@ -40607 +40607 @@
+-<p class="nind"><b><a id="*93·12">*92·12</a>.</b> \(\vdash.\overrightarrow{B}ʻ\breve{P}=\text{ᗡ}ʻP-\text{D}ʻP=CʻP-\text{D}ʻP \quad[\text{*93·101·103.*33·2·21·22}]\)</p>
++<p class="nind"><b><a id="*93·12">*93·12</a>.</b> \(\vdash.\overrightarrow{B}ʻ\breve{P}=\text{ᗡ}ʻP-\text{D}ʻP=CʻP-\text{D}ʻP \quad[\text{*93·101·103.*33·2·21·22}]\)</p>
+@@ -40635 +40635 @@
+-<p class="nind"><b><a id="*93·2">*92·2</a>.</b> \[\begin{align}&\vdash:\alpha\in \text{gen}ʻP.\equiv.(\exists T).T\in \text{Potid}ʻP.\alpha=\overrightarrow{\text{min}}_{P}ʻ\text{ᗡ}ʻT\\
++<p class="nind"><b><a id="*93·2">*93·2</a>.</b> \[\begin{align}&\vdash:\alpha\in \text{gen}ʻP.\equiv.(\exists T).T\in \text{Potid}ʻP.\alpha=\overrightarrow{\text{min}}_{P}ʻ\text{ᗡ}ʻT\\
 @@ -40860 +40860 @@
 -[\text{*91·55}]  &\equiv:(\exists x).x\in \overrightarrow{B}ʻP.xR_{\unicode{x2217}}y:\\
 +[\text{*91·55}]  &\equiv:(\exists x).x\in \overrightarrow{B}ʻP.xP_{\unicode{x2217}}y:\\
+@@ -41447 +41447 @@
+-\vdash. \text{*91·5020}. &\supset\vdash . R\mid S \unicode{x2abd} R_{\text{po}} S_{\text{po}} &\qquad \text{(1)}\\
++\vdash. \text{*91·502}. &\supset\vdash . R\mid S \unicode{x2abd} R_{\text{po}} S_{\text{po}} &\qquad \text{(1)}\\
