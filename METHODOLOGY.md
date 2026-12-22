@@ -20,7 +20,9 @@ the [glossary](docs/GLOSSARY.md).
 | II | Project Gutenberg #78255 | Commons Vol. II 1912 DjVu, 816 pp., rendered 2720 px wide and 4,324–4,442 px tall (MEASURED on 21 sampled pages), SHA-1 `09eb65c3…` verified | DjVu page = printed page + 40 (MEASURED on 18 sampled pages, all agree) |
 | III | Distributed Proofreaders (DP) project, formatting round, not yet posted (third proofing round complete on all 501 pages) | UMich Historical Mathematics Collection `aat3201.0003.001`, 1913 first edition, 512 images, IIIF, resampled to 2720 px wide | image = DP page + 6 (e.g. DP page 12 is image 18; MEASURED by text similarity on all 496 matchable pages) |
 
-Archive.org's Vol III copies are the **1927 second edition**, so they are the wrong witness and are not used.
+Archive.org's Vol III copies are of the **1927 second edition**, which reproduced the pages of 1913
+photographically (Bernard Linsky, *The Evolution of* Principia Mathematica, Cambridge University Press, 2011,
+§2.8). They are not used, since the Vol III scan above is of the 1913 volume itself.
 
 Image resolution differs by volume and stage:
 
@@ -149,7 +151,7 @@ stated in the report itself (§5b).
 2. **Veto (OpenAI Codex, effort `high`).** The same forced choice, run independently on rows Opus decided for the scan. A row is kept only if both judges pick the scan reading. In the Vol I body, Opus picked the scan on 495 rows. 29 of these were long whole-line rows (page-alignment shifts) and were removed before the veto. On the other 466, Codex picked the scan on 339, Gutenberg on 6, neither on 120 and both on 1. That sample was preselected for Opus scan wins, so the split does not measure Codex's own bias. Codex is the readers' model family, so its acceptance is never treated as confirmation on its own. It is used only to remove rows. **The 53 Vol I Introduction rows had no veto** (§6 and [docs/STATUS.md](docs/STATUS.md)).
 3. **High-resolution crop check (the 114 tier-2 rows and 83 blind-spot rows of the proposition pass, §2).** The proposition is located, the band is cropped from the native-resolution DjVu (left and right halves stacked), and Opus gives a mark-by-mark verdict. On the tier-2 rows it picked the print on 47. The first count was 54, because the script that reads the answers had taken `BOTH` for `B` on 7 rows. After that was corrected, 18 saved answers were read again, with no new model calls, and those 7 rows are held as uncertain.
 4. **Published-errata filter.** PM printed its own errata. A hunk that matches a published correction is the digital edition correctly applying the author's errata, and it is not reported as an error. The lists used:
-   - **Vol I:** Vol I's own errata slip (1910), the "Additional Errata to Volume I" printed in Vol II, and the "Additional Erratum to Volume I" printed in Vol III (p. x).
+   - **Vol I:** Vol I's own errata slip (1910), the "Additional Errata to Volume I" printed in Vol II, and the "Additional Erratum to Volume I" printed in Vol III (p. x). The filter looks only at places where a model's reading of the scan differs from the ebook. Where both have the uncorrected 1910 reading there is no hunk, so an erratum the ebook has not applied does not show up. For that, Claude compared the three lists with 78050-src.htm directly and read the pages concerned; the result is in [errata/vol1-additions/](errata/vol1-additions/README.md#the-published-errata-and-the-ebook), awaiting human check.
    - **Vol II:** Vol II's own errata list and the "Additional errata to Volume II" printed in Vol III. For Vol II, the 17 judged rows on pages that carry a published erratum were held out and classified one at a time against the erratum text and the page image, by Claude (not a person). Claude classified 8 as Gutenberg correctly applying an erratum, 7 as further candidate discrepancies the erratum does not touch, 1 as page-marker placement and 1 as small-capital typography. One of the 7 (S3) lies inside the p. 71 definition that an unapplied erratum replaces, so applying the erratum would probably supersede it.
    - **Vol III:** the Errata to Volume III printed in Vol III (pp. ix–x), transcribed from the scan by Claude; no person has checked the transcript, which marks 3 readings as uncertain. As for Vol II, the automatic matcher is not used: the 14 judged rows (10 distinct differences; 7 rows on DP page 187, printed page 177, repeat 3 of them) on the 7 erratum pages that have judged rows were classified, one distinct difference at a time, against the erratum text and the page image, by Claude (not a person). None of the rows is an already-printed erratum, so this filter sets aside no rows.
 
@@ -270,6 +272,9 @@ begins ✱60·31's; its note says so. `pg_errata_render.py` wrote the earlier dr
 "File:" line of its report template names 78050-h.htm, but its context lines, with `&` written `&amp;`, are as they
 read in pg78050-images.html. It cannot regenerate the final report, which a later script, not in this repository, writes.
 
+The 18 entries added after the report ([errata/vol1-additions/](errata/vol1-additions/README.md)) use the same format,
+and each context line occurs exactly once in 78050-src.htm.
+
 ## 6. Control group: a regression benchmark
 
 Luc Pommeret's Lean edition of PM ([l-pommeret/Principia-Mathematica](https://github.com/l-pommeret/Principia-Mathematica))
@@ -301,7 +306,7 @@ against our ✱1–✱5 Lean formalization and are outside the scope of this tex
 - **The set-aside classes are real error classes too.** A dropped dot can change PM's meaning. They are excluded because the readers cannot be trusted on them, not because they don't matter. Crop checks were used for designated blind-spot rows (§4.3). Some report entries in these classes instead have later full-page checks by both model judges, without a crop check (§5b). Those full-page checks have the limitations described here; the entries were then checked by a person (§5b).
 - **Shared blind spots.** Except on the Vol I Introduction, both readers are the same model at different efforts. An error the model systematically misreads would be missed by both. A different model family as one reader would reduce this, and it is on the plan.
 - **Judge independence.** Opus and Codex are different families, but both see the same full-page image at the same resolution. Fine marks may need the crop check regardless.
-- **Edition.** Findings are against the first edition only. Where the second edition (1925–27) differs, that is out of scope.
+- **Edition.** Findings are against the first edition only, with the authors' published errata. Where the second edition (1925–27) differs, that is out of scope; [errata/vol1-additions/](errata/vol1-additions/README.md) gives its readings only for comparison, at its own entries and at ✱14·111.
 
 ## 8. Open items
 
@@ -309,6 +314,6 @@ In priority order:
 
 1. **Human check: done** ([docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md)). Still open from it: the 5 held Vol I entries; the 3 rejected-stratum rows where the reviewer sided with the print; and a real second copy of the print (§7).
 2. **Vol III review sample.** Applying the current `blind()` to the 139 judged Vol III rows (pp. 1–249) would set aside 45 of them, although all are stored as `agree`; the artefact review now applies one rule to every row (§4.6), and only 3 of those 45 had reached the 194. 9 of the 32 sampled Vol III pipeline-kept items were on rows now set aside: 6 were withdrawn before scoring, and 3 were scored but are kept out of the Vol III estimate.
-3. **Published-errata matching can both miss and over-match.** One-character changes are never matched, and other matches use substring containment without a line or proposition anchor. This can miss "delete π" while accepting an unrelated short change on the same page, and a missing errata file silently disables the filter. The Vol II and Vol III errata-page rows were instead each classified by Claude against the erratum text (§4.4). Vol I still relies on the automatic matcher.
+3. **Published-errata matching can both miss and over-match.** One-character changes are never matched, and other matches use substring containment without a line or proposition anchor. This can miss "delete π" while accepting an unrelated short change on the same page, and a missing errata file silently disables the filter. The Vol II and Vol III errata-page rows were instead each classified by Claude against the erratum text (§4.4). For Vol I, differences found by the full-page comparison still rely on the automatic matcher; Claude also compared the published corrections with the ebook directly (§4.4).
 4. The Vol I body rows with no second reading (triaged and partly judged, §7; 869 have had no judge), and the 5 pages that were not compared (§2).
 5. A lossless comparison record with every exclusion reason; recording both judges' answers and the A/B order on every row; reproducible paths and a dependency manifest.

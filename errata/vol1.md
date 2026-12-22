@@ -7,6 +7,10 @@ each proposed correction against the 1910 scan without being told which reading 
 20 and 73 of the report are incomplete; [section 2, before the report text](#entries-19-20-and-73), says what they
 are missing.
 
+18 entries were added after the report. They have [a page of their own](vol1-additions/README.md), have not been sent
+to Project Gutenberg, and are awaiting human check. None of them is in the report, the corrected source file or
+the diff sent to Project Gutenberg.
+
 No machine pick or score was shown in the check. For 49 of the 113 items checked (the 102
 entries of the earlier draft and the 11 additions below), the reviewer saw a crop of the page around the line and
 the two versions of the disputed span in random order, and could pick either one or answer "Both look the same",

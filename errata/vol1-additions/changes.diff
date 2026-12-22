@@ -1,0 +1,45 @@
+--- a/78050-src.htm
++++ b/78050-src.htm
+@@ -1591 +1591 @@
+-other. This will be the case—so our axiom allow us to infer—if both
++other. This will be the case—so our axiom allows us to infer—if both
+@@ -17173,2 +17173,2 @@
+-[\text{*31·131}] & \equiv.{\sim}{x(\text{Cnv}ʻP)y}.\\
+-[\text{*21·35}] & \equiv.x{\dot{-}(\text{Cnv}ʻP)}y &\qquad \text{(1)}\\
++[\text{*31·131}] & \equiv.{\sim}\{x(\text{Cnv}ʻP)y\}.\\
++[\text{*23·35}] & \equiv.x\{\dot{-}(\text{Cnv}ʻP)\}y &\qquad \text{(1)}\\
+@@ -22232 +22232 @@
+-<p class="nind"><b><a id="*40·69">*40·69</a>.</b> \(\vdash : \exists! Cʻ \overrightarrow{P} \cap pʻ \overrightarrow{P} ʻʻ \alpha .\equiv. \dot{\exists}! P . \exists! pʻ \overrightarrow{P} ʻʻ \alpha\)</p>
++<p class="nind"><b><a id="*40·69">*40·69</a>.</b> \(\vdash : \exists! Cʻ P \cap pʻ \overleftarrow{P} ʻʻ \alpha .\equiv. \dot{\exists}! P . \exists! pʻ \overleftarrow{P} ʻʻ \alpha\)</p>
+@@ -22238,2 +22238,2 @@
+-\vdash . \text{*33·24 .*24·561}. \supset \vdash : \exists! Cʻ P \cap pʻ \overleftarrow{P} ʻʻ \alpha .\supset. \exists! P . \exists! pʻ \overrightarrow{P} ʻʻ \alpha &\qquad \text{(1)} \\
+-\vdash .\text{*40·62}. \qquad\supset \vdash : \exists! \alpha . \exists! pʻ \overrightarrow{P} ʻʻ \alpha .\supset. \exists! Cʻ P \cap pʻ \overleftarrow{P} ʻʻ \alpha &\qquad \text{(2)} \\
++\vdash . \text{*33·24 .*24·561}. \supset \vdash : \exists! Cʻ P \cap pʻ \overleftarrow{P} ʻʻ \alpha .\supset. \dot{\exists}! P . \exists! pʻ \overleftarrow{P} ʻʻ \alpha &\qquad \text{(1)} \\
++\vdash .\text{*40·62}. \qquad\supset \vdash : \exists! \alpha . \exists! pʻ \overleftarrow{P} ʻʻ \alpha .\supset. \exists! Cʻ P \cap pʻ \overleftarrow{P} ʻʻ \alpha &\qquad \text{(2)} \\
+@@ -22241,2 +22241,2 @@
+-[\text{*33·24}] \qquad \supset: \exists! P. \supset. \exists! Cʻ P \cap pʻ \overleftarrow{P} ʻʻ \alpha &\qquad \text{(3)} \\
+-\vdash .\text{(2).(3).*4·83}. \supset \vdash: \exists! P . \exists! pʻ \overleftarrow{P}ʻʻ \alpha .\supset. \exists! Cʻ P \cap pʻ \overleftarrow{P} ʻʻ \alpha &\qquad \text{(4)} \\
++[\text{*33·24}] \qquad \supset: \dot{\exists}! P. \supset. \exists! Cʻ P \cap pʻ \overleftarrow{P} ʻʻ \alpha &\qquad \text{(3)} \\
++\vdash .\text{(2).(3).*4·83}. \supset \vdash: \dot{\exists}! P . \exists! pʻ \overleftarrow{P}ʻʻ \alpha .\supset. \exists! Cʻ P \cap pʻ \overleftarrow{P} ʻʻ \alpha &\qquad \text{(4)} \\
+@@ -22247,3 +22247,3 @@
+-<p>The above propositions concerning \(pʻ\overrightarrow{P}ʻʻ\beta\)
+-and \(pʻ\overleftarrow{P}ʻʻ\beta\) of course have analogues for
+-\(sʻ\overrightarrow{P}ʻʻ\beta\) and \(sʻ\overleftarrow{P}ʻʻ\beta\).
++<p>The above propositions concerning \(pʻ\overrightarrow{R}ʻʻ\beta\)
++and \(pʻ\overleftarrow{R}ʻʻ\beta\) of course have analogues for
++\(sʻ\overrightarrow{R}ʻʻ\beta\) and \(sʻ\overleftarrow{R}ʻʻ\beta\).
+@@ -22253 +22253 @@
+-\(pʻ\overrightarrow{P}ʻʻ\beta\) and \(pʻ\overleftarrow{P}ʻʻ\beta\) will
++\(pʻ\overrightarrow{R}ʻʻ\beta\) and \(pʻ\overleftarrow{R}ʻʻ\beta\) will
+@@ -30243 +30243 @@
+-[\text{Fact}] &\supset:uRy.ySx.vRz.zSx.\supset.y=z.uRy.vRv.\\
++[\text{Fact}] &\supset:uRy.ySx.vRz.zSx.\supset.y=z.uRy.vRz.\\
+@@ -34843 +34843 @@
+-    \kappa.\supset.\text{D}ʻR-\overrightarrow{P}ʻy=\text{D}ʻR-\iotaʻ\overrightarrow{R}ʻy\)</p>
++    \kappa.\supset.\text{D}ʻR-\overrightarrow{P}ʻy=\text{D}ʻR-\iotaʻRʻy\)</p>
+@@ -38177 +38177 @@
+-\text{and} &pʻ\text{ᗡ}ʻʻ\text{Pot}ʻ(R\mid S)\text{ sm } pʻ\text{ᗡ}ʻʻ(S\mid R).
++\text{and} &pʻ\text{ᗡ}ʻʻ\text{Pot}ʻ(R\mid S)\text{ sm } pʻ\text{ᗡ}ʻʻ\text{Pot}ʻ(S\mid R).
+@@ -40860 +40860 @@
+-[\text{*91·55}]  &\equiv:(\exists x).x\in \overrightarrow{B}ʻP.xR_{\unicode{x2217}}y:\\
++[\text{*91·55}]  &\equiv:(\exists x).x\in \overrightarrow{B}ʻP.xP_{\unicode{x2217}}y:\\

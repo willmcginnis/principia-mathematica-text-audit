@@ -19,7 +19,9 @@ please open an issue. It helps if the issue gives:
   [errata/vol1.md](errata/vol1.md) or [errata/vol2.md](errata/vol2.md).
 
 A crop or screenshot of the printed line is welcome. Please judge against the scan, not against what the
-mathematics should say: PM's own slips are part of the print.
+mathematics should say: PM's own slips are part of the print. Where Whitehead and Russell published a correction,
+compare the ebook with that correction too. If the correction itself looks mistaken, say why, as is done for
+[✱14·111](errata/vol1-additions/README.md#left-out-the-erratum-for-14111).
 
 ## How entries are checked
 

@@ -1,24 +1,32 @@
 #!/usr/bin/env python3
-"""Apply the Vol I final report (errata/vol1.md, section 2) to Project Gutenberg's 78050-src.htm.
+"""Apply the Vol I final report (errata/vol1.md, section 2) to Project Gutenberg's 78050-src.htm and, if asked, the
+18 entries added after it (errata/vol1-additions/README.md).
 
-Usage: python3 scripts/apply_report_to_source.py 78050-src.htm OUT.htm [errata/vol1.md]
+Usage: python3 scripts/apply_report_to_source.py [--with-additions] 78050-src.htm OUT.htm
 
 78050-src.htm is the MathJax source file of EBook #78050, in the ebook's 78050-src folder under "more files".
 It is not in this repository; download it from Project Gutenberg or a mirror. The copy this was run on is
 2,349,226 bytes, sha256 f9e000e6e66bcd865d03ad41bbf7cbc74618678eceb6af0fb113c3df51e0200a (Last-Modified
 2026-02-13 on the mirror it was fetched from); with it, OUT.htm has sha256
 181e3476ceabadb18a8869c353825d796c21ced1f7db31b3b79f6f956c051997 and differs from it in 107 lines
-(errata/vol1-source-changes.diff).
+(errata/vol1-source-changes.diff). That is the corrected file sent to Project Gutenberg,
+errata/vol1-corrected-source/78050-src.htm.
 
-The report's entries are read from the fenced block in section 2 of errata/vol1.md:
+With --with-additions, entries 108 to 125 are applied as well. They have not been sent. OUT.htm then has sha256
+cea339bb0a5033e93c40bfcfb3cb5899ab837c55f0ff8dd08960b29dbaaa53e6 and differs from the file that was sent in 16 lines
+(errata/vol1-additions/changes.diff).
+
+The report's entries are read from the fenced block in section 2 of errata/vol1.md, and the additions from the fenced
+blocks marked "text" in errata/vol1-additions/README.md:
     N. *X·Y, p. P, images/K.svg
     <context line, copied from 78050-src.htm>
     <old> ==> <new>
 For each entry, in order, the context line must occur exactly once in the file and <old> exactly once in the
 context line; <old> is replaced by <new> inside that one occurrence. The file is read and written as bytes, so its
 line endings are kept. The script runs only on the exact file named above: if the source file's sha256 differs (a
-newer, partly corrected or cut-off copy), if the report does not have entries 1 to 107, or if any entry does not
-apply exactly once, it stops and writes nothing. The output is written to a temporary file and renamed.
+newer, partly corrected or cut-off copy), if the report does not have entries 1 to 107, if any entry does not apply
+exactly once, or if entries 1 to 107 do not give the file that was sent, it stops and writes nothing. With
+--with-additions it also needs entries 108 to 125. The output is written to a temporary file and renamed.
 
 Entries 19, 20 and 73 need one more character removed (errata/vol1.md, "Entries 19, 20 and 73"). In
 78050-src.htm the closing bracket of those three formulas stands just after the formula, as HTML text, for
@@ -31,32 +39,50 @@ import sys
 import tempfile
 
 BRACKET_AFTER_FORMULA = (19, 20, 73)
-ENTRIES = 107
+ENTRIES = 107  # in the report
+ADDITIONS = 18  # added after it
 SOURCE_SHA256 = "f9e000e6e66bcd865d03ad41bbf7cbc74618678eceb6af0fb113c3df51e0200a"
+SENT_SHA256 = "181e3476ceabadb18a8869c353825d796c21ced1f7db31b3b79f6f956c051997"  # entries 1 to 107 applied
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def report_entries(page):
-    section = page.split("\n## 2. The final report", 1)[1]
-    block = section.split("\n```text\n", 1)[1].split("\n```\n", 1)[0]
-    body = "1. " + block.split("\n\n1. ", 1)[1].split("\n\nThank you", 1)[0]
+def parse(body, first, last):
     entries = []
     for part in body.split("\n\n"):
         lines = part.split("\n")
         number = int(lines[0].split(". ", 1)[0])
         old, new = lines[2].split(" ==> ")
         entries.append((number, lines[0].split(". ", 1)[1], lines[1], old, new))
-    if [e[0] for e in entries] != list(range(1, ENTRIES + 1)):
-        sys.exit(f"expected report entries 1 to {ENTRIES} in order; nothing written")
+    entries.sort(key=lambda e: e[0])
+    if [e[0] for e in entries] != list(range(first, last + 1)):
+        sys.exit(f"expected entries {first} to {last}; nothing written")
     return entries
 
 
+def text_blocks(page):
+    return [part.split("\n```\n", 1)[0] for part in page.split("\n```text\n")[1:]]
+
+
+def report_entries():
+    with open(os.path.join(HERE, "errata", "vol1.md"), encoding="utf-8") as page:
+        block = text_blocks(page.read().split("\n## 2. The final report", 1)[1])[0]
+    return parse("1. " + block.split("\n\n1. ", 1)[1].split("\n\nThank you", 1)[0], 1, ENTRIES)
+
+
+def added_entries():
+    with open(os.path.join(HERE, "errata", "vol1-additions", "README.md"), encoding="utf-8") as page:
+        return parse("\n\n".join(text_blocks(page.read())), ENTRIES + 1, ENTRIES + ADDITIONS)
+
+
 def main():
-    if len(sys.argv) not in (3, 4):
+    args = sys.argv[1:]
+    with_additions = "--with-additions" in args
+    if with_additions:
+        args.remove("--with-additions")
+    if len(args) != 2 or any(a.startswith("--") for a in args):
         sys.exit(__doc__.split("\n\n")[1])
-    source_path, out_path = sys.argv[1:3]
-    page_path = sys.argv[3] if len(sys.argv) == 4 else os.path.join(HERE, "errata", "vol1.md")
-    entries = report_entries(open(page_path, encoding="utf-8").read())
+    source_path, out_path = args
+    entries = report_entries() + (added_entries() if with_additions else [])
     raw = open(source_path, "rb").read()
     if hashlib.sha256(raw).hexdigest() != SOURCE_SHA256:
         sys.exit("the source file is not the 78050-src.htm this report was made against "
@@ -79,6 +105,8 @@ def main():
             text = text[:start] + line[: -len(")</p>")] + "</p>" + text[end:]
             note = "  (bracket after the formula removed)"
         print(f"applied {number:3d}  {locator}{note}")
+        if number == ENTRIES and hashlib.sha256(text.encode("utf-8")).hexdigest() != SENT_SHA256:
+            sys.exit(f"entries 1 to {ENTRIES} do not give the file that was sent; nothing written")
     folder = os.path.dirname(os.path.abspath(out_path))
     handle, temporary = tempfile.mkstemp(dir=folder, prefix=".apply-report-")
     try:
