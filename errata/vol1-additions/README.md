@@ -539,7 +539,7 @@ sʻ\kappa = \hat{x} {(\exists\alpha) . \alpha\in\kappa . x\in\alpha} \quad\text{
 183. *53·6, p. 373, images/4116.svg
 \vdash.\text{*33·15·241.24·13}.\supset
 241.24·13 ==> 241.*24·13
-(line (1) of Dem., the star of the second reference)
+(line (1) of Dem., the star before 24·13)
 
 184. *53·6, p. 373, images/4116.svg
 \overrightarrow{R}ʻʻ\alpha&=\hat{\beta}\{\exists x).x\in\alpha.\beta=\Lambda\}\\
@@ -633,12 +633,13 @@ the 74 dot-only rows there. None of the 23 was in the human check, and all are a
   the star and the bracket. A change to the print's reading would bring the slips back, so neither is an entry. The
   first is one of the 215 body rows.
 - **Dots of scope, commas, full stops, typeface and layout.** Differences in these alone are not entries.
-  Differences in the marks that belong to a mathematical sign, in brackets, and in the stars of references are entries.
-  Examples of what is left out: the ebook lacks the star before seven bold proposition numbers on p. 349; in the line of
-  entry 129 the print has a dot after the reference to ✱22·33; it has a dot after "(x)" in ✱50·24 (pp. 350 and 351);
-  in line (3) of the demonstration of ✱52·601 (p. 367) it has three dots, not four, after "Hp . ⊃"; and it has a
-  raised point where the ebook has a full stop in the bold number of ✱54·41 (p. 378) and in the reference to ✱13·12
-  in ✱54·43 (p. 379).
+  This list includes differences in mathematical signs, in brackets and in the stars of references; some known examples
+  are still to be entered. A star missing before a bold proposition number is left out here, although entry 2 of the
+  report corrected one, at ✱1·5. Examples of what is left out: the ebook lacks the star before seven bold proposition
+  numbers on p. 349; in the line of entry 129 the print has a dot after the reference to ✱22·33; it has a dot after
+  "(x)" in ✱50·24 (pp. 350 and 351); in line (3) of the demonstration of ✱52·601 (p. 367) it has three dots, not four,
+  after "Hp . ⊃"; and it has a raised point where the ebook has a full stop in the bold number of ✱54·41 (p. 378) and
+  in the reference to ✱13·12 in ✱54·43 (p. 379).
 
 This list is not complete. The propositions named on this page were not compared with the print line by line, and
 other differences in Volume I are known that are not entries yet. Six are on p. 197, in the text around ✱20·01 and
