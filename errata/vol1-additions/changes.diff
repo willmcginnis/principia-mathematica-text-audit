@@ -24,6 +24,15 @@
 @@ -13357 +13357 @@
 -or \(\hat{z}!(\phi z)\). When a small Greek letter occurs as
 +or \(\hat{z}(\phi!z)\). When a small Greek letter occurs as
+@@ -13361 +13361 @@
+-as \(\hat{z}(\phi!z)\) or \(\hat{z}!(\phi!z)\) is practically almost
++as \(\hat{z}(\phi z)\) or \(\hat{z}(\phi!z)\) is practically almost
+@@ -13373 +13373 @@
+-"\(\hat{\alpha}\{(\exists\phi).\alpha=\hat{z}!(\phi!z)\}\)" has
++"\(\hat{\alpha}\{(\exists\phi).\alpha=\hat{z}(\phi!z)\}\)" has
+@@ -13377 +13377 @@
+-"\(\hat{\alpha}\{(\exists\phi).\alpha=\hat{z}!(\phi!z)\}\)," wherever
++"\(\hat{\alpha}\{(\exists\phi).\alpha=\hat{z}(\phi!z)\}\)," wherever
 @@ -15060 +15060 @@
 -[\text{*10*22}]      &\equiv\colon\ldotp(x)\colon\ldotp x\in\alpha.\supset.x\in\gamma:x\in\beta.\supset.x\in\gamma\colon\ldotp\\
 +[\text{*10·22}]      &\equiv\colon\ldotp(x)\colon\ldotp x\in\alpha.\supset.x\in\gamma:x\in\beta.\supset.x\in\gamma\colon\ldotp\\
