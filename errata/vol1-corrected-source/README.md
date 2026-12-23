@@ -10,7 +10,7 @@ It is a snapshot, not a maintained edition, and it is not a Project Gutenberg fi
 in 107 lines ([`../vol1-source-changes.diff`](../vol1-source-changes.diff)) and in nothing else; the line endings
 are CRLF, as in the original. The main HTML file 78050-h.htm and the SVG images were not regenerated from it. If
 Project Gutenberg updates its own files, theirs are the current ones and this copy stays as a record of what was
-proposed. It is the file Project Gutenberg received; the [63 entries added later](../vol1-additions/README.md), which
+proposed. It is the file Project Gutenberg received; the [86 entries added later](../vol1-additions/README.md), which
 have not been sent, are not in it.
 
 | | |

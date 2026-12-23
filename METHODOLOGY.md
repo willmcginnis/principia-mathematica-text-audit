@@ -272,7 +272,7 @@ begins ✱60·31's; its note says so. `pg_errata_render.py` wrote the earlier dr
 "File:" line of its report template names 78050-h.htm, but its context lines, with `&` written `&amp;`, are as they
 read in pg78050-images.html. It cannot regenerate the final report, which a later script, not in this repository, writes.
 
-The 63 entries added after the report ([errata/vol1-additions/](errata/vol1-additions/README.md)) use the same format,
+The 86 entries added after the report ([errata/vol1-additions/](errata/vol1-additions/README.md)) use the same format,
 and each context line occurs exactly once in 78050-src.htm.
 
 ## 6. Control group: a regression benchmark
