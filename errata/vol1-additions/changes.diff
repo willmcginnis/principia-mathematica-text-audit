@@ -3,9 +3,30 @@
 @@ -1591 +1591 @@
 -other. This will be the case—so our axiom allow us to infer—if both
 +other. This will be the case—so our axiom allows us to infer—if both
+@@ -13307 +13307 @@
+-\(\phi!\hat{z}\), which is defined whenever \(f\{\phi!\hat{z}\}\)
++\(\psi\hat{z}\), which is defined whenever \(f\{\phi!\hat{z}\}\)
+@@ -13311 +13311 @@
+-determined by the function \(\psi!\hat{z}\)." It will be proved
++determined by the function \(\psi\hat{z}\)." It will be proved
+@@ -13313 +13313 @@
+-function of \(\psi!\hat{z}\), and that, applying the definition of
++function of \(\psi\hat{z}\), and that, applying the definition of
+@@ -13321 +13321 @@
+-\(\psi!\hat{z}\).</p>
++\(\psi\hat{z}\).</p>
 @@ -13328 +13328 @@
 -\exists!(℩x)(\psi x)\,\, \text{is}\,\, (\exists \phi):\phi!x.\equiv_{x}.\psi x,
 +\text{E}!(℩x)(\psi x)\,\, \text{is}\,\, (\exists \phi):\phi!x.\equiv_{x}.\psi x,
+@@ -13337 +13337 @@
+-\(\psi!\hat{z}\)." We therefore introduce the following definition:</p>
++\(\psi\hat{z}\)." We therefore introduce the following definition:</p>
+@@ -13357 +13357 @@
+-or \(\hat{z}!(\phi z)\). When a small Greek letter occurs as
++or \(\hat{z}(\phi!z)\). When a small Greek letter occurs as
+@@ -15060 +15060 @@
+-[\text{*10*22}]      &\equiv\colon\ldotp(x)\colon\ldotp x\in\alpha.\supset.x\in\gamma:x\in\beta.\supset.x\in\gamma\colon\ldotp\\
++[\text{*10·22}]      &\equiv\colon\ldotp(x)\colon\ldotp x\in\alpha.\supset.x\in\gamma:x\in\beta.\supset.x\in\gamma\colon\ldotp\\
 @@ -15093 +15093 @@
 -<b>*22·61.</b> \(\vdash:\alpha\subset\beta.\supset.\alpha\subset\beta\cup\gamma   \quad[\text{*22*44·58}]\)</p>
 +<b>*22·61.</b> \(\vdash:\alpha\subset\beta.\supset.\alpha\subset\beta\cup\gamma   \quad[\text{*22·44·58}]\)</p>
@@ -213,6 +234,61 @@
 +\vdash.\text{*51·2}.\supset\vdash\colon\ldotp\text{Hp}.&\supset:\iotaʻ x\subset \alpha.\iotaʻ x'\subset \alpha.\iotaʻ y\subset \beta.\iotaʻ y'\subset \beta.\alpha\cap \beta=\Lambda:\\
 +[\text{*24·48}]     & \supset:\iotaʻ x\cup \iotaʻ y=\iotaʻ x'\cup \iotaʻ y'.&\equiv.\iotaʻ x=\iotaʻ x'.\iotaʻ y=\iotaʻ y'.\\
 +[\text{*51·23}]      &&                     \equiv.x=x'.y=y'\colon\ldotp\supset\vdash.\text{Prop} \\
+@@ -25634,2 +25634,2 @@
+-<i>i.e.</i> they hold for \(\iotaʻ x\downarrow \iotaʻ x\) as well as
+-for \(\iotaʻ x\uparrow \iotaʻ x\) (where \(x\neq y\)); on the other
++<i>i.e.</i> they hold for \(\iotaʻ x\uparrow \iotaʻ x\) as well as
++for \(\iotaʻ x\uparrow \iotaʻ y\) (where \(x\neq y\)); on the other
+@@ -25640 +25640 @@
+-<p>The notation \(\iotaʻ x\uparrow \iotaʻ x\) is cumbrous, and does not
++<p>The notation \(\iotaʻ x\uparrow \iotaʻ y\) is cumbrous, and does not
+@@ -25692,2 +25692,2 @@
+-Similar remarks apply to the relation \(x\downarrow\). The class
+-\(x\downarrowʻʻ\alpha\), consisting of all couples whose referent is a
++Similar remarks apply to the relation \(\downarrow x\). The class
++\(\downarrow xʻʻ\alpha\), consisting of all couples whose referent is a
+@@ -25712 +25712 @@
+-<p class="nind"><b>*55·5.</b> \[\begin{align}\vdash\colon\ldotp R &\unicode{x2abd}x\downarrow y\unicode{x228d}z w.\equiv:\\
++<p class="nind"><b>*55·5.</b> \[\begin{align}\vdash\colon\ldotp R &\unicode{x2abd}x\downarrow y\unicode{x228d}z\downarrow w.\equiv:\\
+@@ -25727 +25727 @@
+-field are the two corresponding ordinal couples \(x\downarrow)y\)
++field are the two corresponding ordinal couples \(x\downarrow y\)
+@@ -25730 +25730 @@
+-\(R\mid(x\downarrow y)\), \(x\downarrow y)\mid S\), and
++\(R\mid(x\downarrow y)\), \((x\downarrow y)\mid S\), and
+@@ -25861 +25861 @@
+-<p class="nind"><b>*55·22.</b>  \(\vdash.\text{D}ʻx\downarrow =\breve{R}\{(\exists y).R=x\downarrow y\} \quad[\text{*55·122}]\)</p>
++<p class="nind"><b>*55·22.</b>  \(\vdash.\text{D}ʻx\downarrow =\hat{R}\{(\exists y).R=x\downarrow y\} \quad[\text{*55·122}]\)</p>
+@@ -25895 +25895 @@
+-<p class="nind"><b>*55·23.</b>  \(\vdash.x\downarrow ʻʻ\alpha=\hat{R}{(\exists y).y\in\alpha.R=x\downarrow y} \quad[\text{*38·13}]\)</p>
++<p class="nind"><b>*55·23.</b>  \(\vdash.x\downarrow ʻʻ\alpha=\hat{R}\{(\exists y).y\in\alpha.R=x\downarrow y\} \quad[\text{*38·13}]\)</p>
+@@ -25897 +25897 @@
+-<p class="nind"><b>*55·231.</b> \(\vdash.\downarrow xʻʻ\alpha=\hat{R}{(\exists y).y\in\alpha.R=y\downarrow x} \quad[\text{*38·131}]\)</p>
++<p class="nind"><b>*55·231.</b> \(\vdash.\downarrow xʻʻ\alpha=\hat{R}\{(\exists y).y\in\alpha.R=y\downarrow x\} \quad[\text{*38·131}]\)</p>
+@@ -25986 +25986 @@
+-<p class="nind"><b>*55·3.</b> \(\vdash:xRy.\equiv.x\downarrow y\unicode{x2abd}R.\equiv.\dot{\exists}!(x\downarrow y)\unicode{x228d} R \quad[\text{*13·21·22.*55·13}]\)</p>
++<p class="nind"><b>*55·3.</b> \(\vdash:xRy.\equiv.x\downarrow y\unicode{x2abd}R.\equiv.\dot{\exists}!(x\downarrow y)\dot{\cap}R \quad[\text{*13·21·22.*55·13}]\)</p>
+@@ -26045 +26045 @@
+-\vdash.\text{*4·42}.\supset\colon\ldotp R\unicode{x2abd}x\downarrow y.&\equiv:R\unicode{x2abd}x\downarrow y.R=\dot{\Lambda}.\lor.R\unicode{x2abd}x\downarrow y.R\neq\dot{\Lambda}:\\
++\vdash.\text{*4·42}.\supset\vdash\colon\ldotp R\unicode{x2abd}x\downarrow y.&\equiv:R\unicode{x2abd}x\downarrow y.R=\dot{\Lambda}.\lor.R\unicode{x2abd}x\downarrow y.R\neq\dot{\Lambda}:\\
+@@ -26072 +26072 @@
+-[\text{*23·91}]       &\equiv.{R\dot{-}x\downarrow y}\unicode{x228d}x\downarrow y=R:\supset\vdash.\text{Prop}\\
++[\text{*23·91}]       &\equiv.\{R\dot{-}x\downarrow y\}\unicode{x228d}x\downarrow y=R:\supset\vdash.\text{Prop}\\
+@@ -26089 +26089 @@
+-<p class="nind"><b>*55·4.</b> \[\begin{align}&\vdash\colon\ldotp a{x\downarrow y\unicode{x228d}z\downarrow w}b.\equiv:a=x.b=y.\lor.a=z.b=w\\
++<p class="nind"><b>*55·4.</b> \[\begin{align}&\vdash\colon\ldotp a\{x\downarrow y\unicode{x228d}z\downarrow w\}b.\equiv:a=x.b=y.\lor.a=z.b=w\\
+@@ -26251 +26251 @@
+-\vdash.\text{(1).(2).&(3).(4).(5)}.&\supset\vdash\colon\ldotp\\
++\vdash.\text{(1).(2).(3).(4).(5)}.&\supset\vdash\colon\ldotp\\
+@@ -26253 +26253 @@
+-\vdash.\text{*35·91}. &\supset\vdash : Cʻ R = \iotaʻ x\cup \iotaʻ y .\cup . R\unicode{x2abd}(\iotaʻ x\cup \iotaʻ y)\uparrow (\iotaʻ x\cup \iotaʻ y).\\
++\vdash.\text{*35·91}. &\supset\vdash : Cʻ R = \iotaʻ x\cup \iotaʻ y .\supset . R\unicode{x2abd}(\iotaʻ x\cup \iotaʻ y)\uparrow (\iotaʻ x\cup \iotaʻ y).\\
+@@ -26341 +26341 @@
+-&[\text{Proof as in *55·6}]\end{align}\]</p>
++&[\text{Proof as in *55·62}]\end{align}\]</p>
+@@ -26371 +26371 @@
+-[\text{*43·112}]  &           &\supset.x{(P\Arrowvert Q)ʻ (y\downarrow z)}w &\qquad \text{(1)}\\
++[\text{*43·112}]  &           &\supset.x\{(P\Arrowvert Q)ʻ (y\downarrow z)\}w &\qquad \text{(1)}\\
 @@ -26419 +26419 @@
 -<p class="nind"><b>*56·113.</b> \(\vdash.\dot{2}-2_{r}=\hat{R}\{(\exists a).R=a\downarrow a\}\)</p>
 +<p class="nind"><b>*56·113.</b> \(\vdash.2_{r}=\dot{2}\cap \breve{C}ʻʻ2\)</p>

@@ -16,7 +16,7 @@ The code for the Vol I and Vol II pipeline, as it was run, with these edits for 
 
 Not part of the pipeline: `apply_report_to_source.py` applies the Vol I final report
 (section 2 of [errata/vol1.md](../errata/vol1.md)) to a downloaded copy of Project Gutenberg's 78050-src.htm and,
-with `--with-additions`, also the 86 entries added after it
+with `--with-additions`, also the 112 entries added after it
 ([errata/vol1-additions/](../errata/vol1-additions/README.md)). It needs only that file and this repository. `doc_hygiene.py` checks the Markdown pages for notes recording when a
 page was edited, for dates outside the tables that may carry one, and for a principle stated away from its home
 without a link to it
