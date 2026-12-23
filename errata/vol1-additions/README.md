@@ -470,9 +470,10 @@ places too, and publishes no individual answers for them. As entries, all 22 are
 ### In ✱53 and ✱54, and at two earlier places (entries 171 to 193)
 
 Entries 173 to 193 came up in the work on the Lean formalization, while ✱53 and ✱54 were read in the print for it.
-Entries 171 and 172 are at ✱20·01 and ✱40·02. Each one changes a formula or the number of a proposition that is cited,
-or puts right a stray or missing bracket or star. Claude read each line twice on the 1910 page image. The second
-edition agrees with the 1910 print at all 23.
+Entry 171, at ✱20·01, is one of the 215 body rows named below, and entry 172, at ✱40·02, came up when the entries
+before it were checked. Each one changes a formula or the number of a proposition that is cited, or puts right a stray
+or missing bracket or star. Claude read each line twice on the 1910 page image. The second edition agrees with the 1910
+print at all 23.
 
 ```text
 171. Displayed line after *20·01, p. 197, images/1759.svg
@@ -629,16 +630,20 @@ the 74 dot-only rows there. None of the 23 was in the human check, and all are a
   the sign | for the relative product. In the scan of the 1910 print there is only a faint trace of that sign.
 - **Two slips of the 1910 print that the ebook puts right.** In the demonstration of ✱54·41 (p. 378) the print cites
   "11·11·35" without a star, and in that of ✱54·441 (p. 379) it leaves out the bracket after "[✱13·15". The ebook has
-  both. A change to the print's reading would bring the slips back, so neither is an entry. The first is one of the 215
-  body rows.
-- **Dots of scope, commas, full stops, typeface and layout.** Differences in these alone are not entries. Marks that
-  belong to a mathematical sign, brackets, and stars in references are. Examples of what is left out: in the line of
+  the star and the bracket. A change to the print's reading would bring the slips back, so neither is an entry. The
+  first is one of the 215 body rows.
+- **Dots of scope, commas, full stops, typeface and layout.** Differences in these alone are not entries.
+  Differences in the marks that belong to a mathematical sign, in brackets, and in the stars of references are entries.
+  Examples of what is left out: the ebook lacks the star before seven bold proposition numbers on p. 349; in the line of
   entry 129 the print has a dot after the reference to ✱22·33; it has a dot after "(x)" in ✱50·24 (pp. 350 and 351);
   in line (3) of the demonstration of ✱52·601 (p. 367) it has three dots, not four, after "Hp . ⊃"; and it has a
   raised point where the ebook has a full stop in the bold number of ✱54·41 (p. 378) and in the reference to ✱13·12
   in ✱54·43 (p. 379).
 
-The propositions named on this page were not compared with the print line by line, so there may be others.
+This list is not complete. The propositions named on this page were not compared with the print line by line, and
+other differences in Volume I are known that are not entries yet. Six are on p. 197, in the text around ✱20·01 and
+✱20·02: the print has ψẑ where the ebook has φ!ẑ (once) and ψ!ẑ (four times), and it has ẑ(φ!z) where the ebook has
+ẑ!(φz).
 
 ## Left out: the erratum for ✱14·111
 
