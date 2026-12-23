@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Apply the Vol I final report (errata/vol1.md, section 2) to Project Gutenberg's 78050-src.htm and, if asked, the
-115 entries added after it (errata/vol1-additions/README.md).
+124 entries added after it (errata/vol1-additions/README.md).
 
 Usage: python3 scripts/apply_report_to_source.py [--with-additions] 78050-src.htm OUT.htm
 
@@ -12,8 +12,8 @@ It is not in this repository; download it from Project Gutenberg or a mirror. Th
 (errata/vol1-source-changes.diff). That is the corrected file sent to Project Gutenberg,
 errata/vol1-corrected-source/78050-src.htm.
 
-With --with-additions, entries 108 to 222 are applied as well. They have not been sent. OUT.htm then has sha256
-367a73316ffe70db341549ea564e124be1c61e4e84af9112364c8c4a839c998c and differs from the file that was sent in 113 lines
+With --with-additions, entries 108 to 231 are applied as well. They have not been sent. OUT.htm then has sha256
+8c9656e9711380bb2b81be4248aa707b9ca0ef73118b7cd9afe32186b24f4cc0 and differs from the file that was sent in 122 lines
 (errata/vol1-additions/changes.diff).
 
 The report's entries are read from the fenced block in section 2 of errata/vol1.md, and the additions from the fenced
@@ -26,7 +26,7 @@ context line; <old> is replaced by <new> inside that one occurrence. The file is
 line endings are kept. The script runs only on the exact file named above: if the source file's sha256 differs (a
 newer, partly corrected or cut-off copy), if the report does not have entries 1 to 107, if any entry does not apply
 exactly once, or if entries 1 to 107 do not give the file that was sent, it stops and writes nothing. With
---with-additions it also needs entries 108 to 222. The output is written to a temporary file and renamed.
+--with-additions it also needs entries 108 to 231. The output is written to a temporary file and renamed.
 
 Entries 19, 20 and 73 need one more character removed (errata/vol1.md, "Entries 19, 20 and 73"). In
 78050-src.htm the closing bracket of those three formulas stands just after the formula, as HTML text, for
@@ -40,7 +40,7 @@ import tempfile
 
 BRACKET_AFTER_FORMULA = (19, 20, 73)
 ENTRIES = 107  # in the report
-ADDITIONS = 115  # added after it
+ADDITIONS = 124  # added after it
 SOURCE_SHA256 = "f9e000e6e66bcd865d03ad41bbf7cbc74618678eceb6af0fb113c3df51e0200a"
 SENT_SHA256 = "181e3476ceabadb18a8869c353825d796c21ced1f7db31b3b79f6f956c051997"  # entries 1 to 107 applied
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

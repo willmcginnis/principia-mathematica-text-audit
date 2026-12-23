@@ -301,6 +301,33 @@
 @@ -26419 +26419 @@
 -<p class="nind"><b>*56·113.</b> \(\vdash.\dot{2}-2_{r}=\hat{R}\{(\exists a).R=a\downarrow a\}\)</p>
 +<p class="nind"><b>*56·113.</b> \(\vdash.2_{r}=\dot{2}\cap \breve{C}ʻʻ2\)</p>
+@@ -26685 +26685 @@
+-&[\text{Proof as in *56*19}]\end{align}\]</p>
++&[\text{Proof as in *56·19}]\end{align}\]</p>
+@@ -27099 +27099 @@
+-<p class="nind"><b>*60·01.</b> \(\text{Cl}=\hat{\kappa}\hat{\alpha}{\kappa=\hat{\beta}(\beta\subset\alpha)} \quad\text{Df}\)</p>
++<p class="nind"><b>*60·01.</b> \(\text{Cl}=\hat{\kappa}\hat{\alpha}\{\kappa=\hat{\beta}(\beta\subset\alpha)\} \quad\text{Df}\)</p>
+@@ -27174 +27174 @@
+-<p class="nind"><b>*60·15.</b> \(\vdash.\exists !\text{Cl ex}ʻ \alpha     \quad\text{[*60·13.*14·21]}\)</p>
++<p class="nind"><b>*60·15.</b> \(\vdash.\text{E}!\text{Cl ex}ʻ \alpha     \quad\text{[*60·13.*14·21]}\)</p>
+@@ -27270 +27270 @@
+-<p class="nind"><b>*60·38.</b> \(\vdash:\alpha\in 1.\supset.\text{Cl}ʻ \alpha\subset 0\cup 1\)</p>
++<p class="nind"><b>*60·38.</b> \(\vdash:\alpha\in 1.\equiv.\text{Cl ex}ʻ\alpha=\iotaʻ \alpha\)</p>
+@@ -27280 +27280 @@
+-\vdash.\text{*60·21.*10·1}.   \supset\vdash\colon\ldotp\text{Cl ex}ʻ\alpha=\iotaʻ \alpha.&\supset:\iotaʻ x\subset \alpha.\exists !\iotaʻ x.\exists.\iotaʻ x=\alpha:\\
++\vdash.\text{*60·21.*10·1}.   \supset\vdash\colon\ldotp\text{Cl ex}ʻ\alpha=\iotaʻ \alpha.&\supset:\iotaʻ x\subset \alpha.\exists !\iotaʻ x.\equiv.\iotaʻ x=\alpha:\\
+@@ -27321 +27321 @@
+-\vdash.\text{*60·2.*2·621·68}.\supset\\
++\vdash.\text{*60·2.*22·621·68}.\supset\\
+@@ -27340 +27340 @@
+-\vdash.\text{*40·1.*60·2}.\supset\vdash:x\in sʻ \text{Cl}ʻ \alpha.&\equiv.(\exists \beta).\beta\subset \alpha.x\in\beta.&\qquad \text{(1)}\\
++\vdash.\text{*40·11.*60·2}.\supset\vdash:x\in sʻ \text{Cl}ʻ \alpha.&\equiv.(\exists \beta).\beta\subset \alpha.x\in\beta.&\qquad \text{(1)}\\
+@@ -27498 +27498 @@
+-<p class="nind"><b>*61·31.</b> \(\vdash.\dot{\Lambda}\in\text{Rl}ʻ P\)</p>
++<p class="nind"><b>*61·31.</b> \(\vdash.\exists !\text{Rl}ʻ P\)</p>
+@@ -27531 +27531 @@
+-<p class="nind"><b>*61·391.</b> \(\vdash:P,Q\in 2.\supset.\text{Rl}ʻ (P\unicode{x228d}Q)=\iotaʻ\dot{\Lambda}\cup \iotaʻ P\cup \iotaʻ Q\cup \iotaʻ (P\unicode{x228d}Q)\)</p>
++<p class="nind"><b>*61·391.</b> \(\vdash:P,Q\in \dot{2}.\supset.\text{Rl}ʻ (P\unicode{x228d}Q)=\iotaʻ\dot{\Lambda}\cup \iotaʻ P\cup \iotaʻ Q\cup \iotaʻ (P\unicode{x228d}Q)\)</p>
 @@ -30243 +30243 @@
 -[\text{Fact}] &\supset:uRy.ySx.vRz.zSx.\supset.y=z.uRy.vRv.\\
 +[\text{Fact}] &\supset:uRy.ySx.vRz.zSx.\supset.y=z.uRy.vRz.\\

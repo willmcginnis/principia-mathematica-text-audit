@@ -7,7 +7,7 @@ each proposed correction against the 1910 scan without being told which reading 
 20 and 73 of the report are incomplete; [section 2, before the report text](#entries-19-20-and-73), says what they
 are missing.
 
-115 entries were added after the report. They have [a page of their own](vol1-additions/README.md), have not been sent
+124 entries were added after the report. They have [a page of their own](vol1-additions/README.md), have not been sent
 to Project Gutenberg, and are awaiting human check. None of them is in the report, the corrected source file or
 the diff sent to Project Gutenberg.
 
