@@ -465,7 +465,7 @@ y\supset \iotaʻ ==> y\subset \iotaʻ
 15 of these 22 places (entries 150 to 153, 155 to 160, 164, 165 and 168 to 170) are also among the 215 body rows, and
 two (entries 152 and 163) are among the 47 tier-2 rows that [docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-78050)
 counts under "Further candidates", so they do not add to those counts. The human check's sample included some of these
-places too, and publishes no individual answers for them. As entries, all 22 are awaiting human check.
+places too; no individual answers are published for them. As entries, all 22 are awaiting human check.
 
 ### In ✱53 and ✱54, and at two earlier places (entries 171 to 193)
 
@@ -792,8 +792,8 @@ entries 67 to 69 of [the report](../vol1.md#2-the-final-report-107-entries).
 ### In ✱56, ✱60 and ✱61 (entries 223 to 231)
 
 These came up in the work on the Lean formalization, while ✱56, ✱60 and ✱61 were read in the print for it. The
-exception is entry 224, in the Summary of ✱60, which was first found by the program that found entries 194 to 199. At
-entries 226 and 230 the ebook repeats the statement of another proposition. The others change a sign, brackets, a star
+exception is entry 224, in the Summary of ✱60, which was first found by the program that found entries 194 to 199 and
+220 to 222. At entries 226 and 230 the ebook repeats the statement of another proposition. The others change a sign, brackets, a star
 or the number of a proposition that is cited. Claude read each line twice on the 1910 page image. The second edition
 agrees with the 1910 print at all nine.
 
@@ -858,7 +858,7 @@ agrees with the 1910 print at all nine.
 are among the 47 tier-2 rows, so they do not add to those counts in
 [docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-78050). The place of entry 231, ✱61·391, is named
 there too: it is one of four where a crop check of 83 other rows picked the print. The human check's sample included one
-of the 9 places, and publishes no individual answer for it. As entries, all 9 are awaiting human check. Three more
+of the 9 places; no individual answer is published for it. As entries, all 9 are awaiting human check. Three more
 places in ✱60 and ✱61 where the ebook differs, in ✱60·14, ✱61·14 and ✱61·15, are entries 70 to 72 of
 [the report](../vol1.md#2-the-final-report-107-entries). In the Summary of ✱56, the statement of ✱56·113 is entry 144.
 
@@ -890,9 +890,9 @@ places in ✱60 and ✱61 where the ebook differs, in ✱60·14, ✱61·14 and �
   351); in line (3) of the demonstration of ✱52·601 (p. 367) it has three dots, not four, after "Hp . ⊃"; and it has a
   raised point where the ebook has a full stop in the bold number of ✱54·41 (p. 378) and in the reference to ✱13·12 in
   ✱54·43 (p. 379). In ✱55·53 (p. 392) the print has a full stop where the ebook has a raised point before the reference
-  to ✱50·24. In the first line of the demonstration of ✱56·17 (p. 399) the print has a dot after ⊢ that the ebook lacks,
-  and in the last line of that of ✱56·27 (p. 400) it has a raised point in the reference to ✱56·1, where the ebook has a
-  full stop. The ebook has an upright y in "where y is any member of β" (p. 383), an italic V in ✱55·21 (p. 386) and an
+  to ✱50·24. In the first line of the demonstration of ✱56·17 (p. 399) the print has a dot after ⊢ that the ebook lacks.
+  In the last line of the demonstration of ✱56·27 (p. 400) the print has a raised point in the reference to ✱56·1, where
+  the ebook has a full stop. The ebook has an upright y in "where y is any member of β" (p. 383), an italic V in ✱55·21 (p. 386) and an
   italic D, twice, in the first line of the demonstration of ✱56·19 (p. 399), and its markers for pp. 384, 385, 391,
   393, 400 and 411 stand before text that the print has on the page before.
 
