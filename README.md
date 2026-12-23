@@ -25,7 +25,7 @@ maintain the texts. This repository tracks what has been found so far.
 
 | Volume | Digital text | Candidates | Checked by a person | Sent upstream | List |
 |---|---|---|---|---|---|
-| **I** (1910) | Gutenberg #78050 | final report of 107 entries (the 96 of the revised draft report and the 11 confirmed additions, merged); [41 entries added later](errata/vol1-additions/README.md), 8 of them covering 7 of the authors' own published corrections, which the ebook lacks or has only in part; other candidates counted in [docs/STATUS.md](docs/STATUS.md) | all 102 entries of the earlier draft and the 11 additions, one by one: of the 102, 96 confirmed, 1 removed, 5 held; all 11 additions confirmed. The precision estimate for the body and Introduction comes from a sample: 93% (78–98%). Report entries, including the body row for ✱4·42, were also checked individually. Body and Introduction rows in neither check, and the 41 entries added later, are awaiting human check | final report sent to Project Gutenberg's errata address, with a corrected source file; not yet applied to the ebook. The 41 entries added later have not been sent | [errata/vol1.md](errata/vol1.md) |
+| **I** (1910) | Gutenberg #78050 | final report of 107 entries (the 96 of the revised draft report and the 11 confirmed additions, merged); [63 entries added later](errata/vol1-additions/README.md), 8 of them covering 7 of the authors' own published corrections, which the ebook lacks or has only in part; other candidates counted in [docs/STATUS.md](docs/STATUS.md) | all 102 entries of the earlier draft and the 11 additions, one by one: of the 102, 96 confirmed, 1 removed, 5 held; all 11 additions confirmed. The precision estimate for the body and Introduction comes from a sample: 93% (78–98%). Report entries, including the body row for ✱4·42, were also checked individually. Body and Introduction rows in neither check, and the 63 entries added later, are awaiting human check | final report sent to Project Gutenberg's errata address, with a corrected source file; not yet applied to the ebook. The 63 entries added later have not been sent | [errata/vol1.md](errata/vol1.md) |
 | **II** (1912) | Gutenberg #78255 | 156 candidates; 3 published errata that appear not to have been applied | sample only, precision 94% (80–98%); the other rows are awaiting human check, and the 3 errata await human confirmation | not reported | [errata/vol2.md](errata/vol2.md) |
 | **III** (1913) | DP, in progress | 161 candidates on 111 DP pages | sample only, precision 91% (72–98%); the other rows are awaiting human check | not yet; will go to DP through their process | counts only (DP text unpublished) |
 
@@ -35,7 +35,7 @@ The full status, stage by stage and with every count and caveat, is in [docs/STA
 
 - **Errata lists:** [errata/vol1.md](errata/vol1.md) (every Vol I report entry with its human-check status, the
   final report of 107 entries as sent, and the confirmed additions),
-  [errata/vol1-additions/](errata/vol1-additions/README.md) (41 Vol I entries added after the report, not sent and
+  [errata/vol1-additions/](errata/vol1-additions/README.md) (63 Vol I entries added after the report, not sent and
   awaiting human check) and [errata/vol2.md](errata/vol2.md) (Vol II candidates,
   published errata that the ebook appears not to have applied, and rows set aside).
 - **The human check:** [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md) (procedure, results, withdrawn items, sample design).
@@ -66,7 +66,7 @@ pipeline's development, to give a recall estimate. Details and limitations: [MET
 
 **The first human check is complete.** One person answered all 224 active items on a private review page: the 102
 entries of the earlier Vol I draft and its 11 additions, one by one, and a stratified sample of 111 items drawn from
-the pipeline's candidates and from rows the first judge rejected, against the scan. The [41 entries added after the final report](errata/vol1-additions/README.md) are
+the pipeline's candidates and from rows the first judge rejected, against the scan. The [63 entries added after the final report](errata/vol1-additions/README.md) are
 awaiting human check. The check was blind, with one exception: one scored sample answer (✱50·72, p. 355) is not blind. The
 method used to calculate the intervals in the table below was chosen when the answers were scored, although
 the published sample plan had promised to state it before any answers were scored. The plan also allowed 32 more items for a volume whose result was
@@ -152,7 +152,7 @@ errata/README.md      what is in errata/, with links
 errata/vol1.md        Vol I: all 102 drafted entries with their human-check status, the final report (107 entries: the 96 of the revised draft report and the 11 confirmed additions, merged), the 6 not in it, and the 11 additions (1 body row re-found by the Lean replay, 10 new candidates), and the correspondence with Project Gutenberg
 errata/vol1-source-changes.diff  Vol I: diff between Project Gutenberg's original 78050-src.htm and the corrected file written by scripts/apply_report_to_source.py (107 changed lines)
 errata/vol1-corrected-source/    Vol I: Project Gutenberg's 78050-src.htm with the 107 entries applied (a snapshot made for Project Gutenberg's errata process), and a note on what it is
-errata/vol1-additions/           Vol I: the 41 entries added after the report (8 for 7 published corrections the ebook lacks or has only in part, 33 transcription differences), awaiting human check and not sent, with a diff that applies on top of the corrected file
+errata/vol1-additions/           Vol I: the 63 entries added after the report (8 for 7 published corrections the ebook lacks or has only in part, 55 transcription differences), awaiting human check and not sent, with a diff that applies on top of the corrected file
 errata/vol2.md        Vol II: published errata apparently not applied, the 156 candidates, and the 73 set-aside rows; sample-checked, rows awaiting human check
 scripts/              the code for the Vol I and Vol II pipeline (see scripts/README.md for what is missing)
 scripts/doc_hygiene.py           the documentation check: notes recording an edit, dates outside the tables that may carry one, and principles stated away from their home without a link

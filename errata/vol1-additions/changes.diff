@@ -78,12 +78,76 @@
 @@ -22843 +22843 @@
 -&=FʻʻFʻʻCʻP=Fʻʻ\overrightarrow{F}^{2}ʻP=\overrightarrow{F}^{3}ʻP\\
 +&=FʻʻFʻʻCʻP=Fʻʻ\overrightarrow{F^{2}}ʻP=\overrightarrow{F^{3}}ʻP\\
+@@ -23305 +23305 @@
+-<p><b>50·63.</b> \(\vdash:\text{D}ʻR\subset \alpha.\subset.I\upharpoonright\alpha \mid R=R\)</p>
++<p><b>50·63.</b> \(\vdash:\text{D}ʻR\subset \alpha.\supset.I\upharpoonright\alpha \mid R=R\)</p>
+@@ -23349 +23349 @@
+-<p class="nind"><b>*50·15.</b> \(\vdash.(y).\exists!Iʻy \quad[\text{*50·14.*14·21.*10·11}]\)</p>
++<p class="nind"><b>*50·15.</b> \(\vdash.(y).\text{E}!Iʻy \quad[\text{*50·14.*14·21.*10·11}]\)</p>
+@@ -23416 +23416 @@
+-[\text{*13·191}]       & \equiv :(x)=.{\sim}(xRx)\colon\ldotp\supset\vdash.\text{Prop} \\
++[\text{*13·191}]       & \equiv :(x).{\sim}(xRx)\colon\ldotp\supset\vdash.\text{Prop} \\
+@@ -23535 +23535 @@
+-<p class="nind"><b>*50·43.</b> \(\vdash: R^{2} \unicode{x2abd} J. \equiv . R\dot{\cap})\breve{R} = \dot{\Lambda}  \quad\left[\text{*50·41}\, \frac{\breve{R}}{P}\right]\)</p>
++<p class="nind"><b>*50·43.</b> \(\vdash: R^{2} \unicode{x2abd} J. \equiv . R\dot{\cap}\breve{R} = \dot{\Lambda}  \quad\left[\text{*50·41}\, \frac{\breve{R}}{P}\right]\)</p>
+@@ -23585 +23585 @@
+-[\text{*35·11}] & \equiv \alpha\upharpoonleft I\upharpoonright \alpha &\qquad \text{(2)}\\
++[\text{*35·11}] & = \alpha\upharpoonleft I\upharpoonright \alpha &\qquad \text{(2)}\\
+@@ -23844 +23844 @@
+-<p class="nind"><b>*51·59.</b> \(\vdash:\psi{\breve{\iota}ʻ\hat{z}(\phi z)}.\equiv.\psi(℩x)(\phi x)\)</p>
++<p class="nind"><b>*51·59.</b> \(\vdash:\psi\{\breve{\iota}ʻ\hat{z}(\phi z)\}.\equiv.\psi(℩x)(\phi x)\)</p>
+@@ -23909 +23909 @@
+-[\text{*22·1}] & \equiv:\iotaʻ x\supset \alpha\colon\ldotp\supset\vdash.\text{Prop} \\
++[\text{*22·1}] & \equiv:\iotaʻ x\subset \alpha\colon\ldotp\supset\vdash.\text{Prop} \\
+@@ -23941 +23941 @@
+-\vdash.\text{*22·33·5}.\supset\vdash:x\in\alpha -\iotaʻ x.&\equiv.x\in\alpha.x{\sim}\in\iotaʻ x. \\
++\vdash.\text{*22·33·35}.\supset\vdash:x\in\alpha -\iotaʻ x.&\equiv.x\in\alpha.x{\sim}\in\iotaʻ x. \\
+@@ -23966 +23966 @@
+-\vdash:\alpha\cap \iotaʻ x=\Lambda.\alpha\cup \iotaʻ x=\beta.&\equiv.\iotaʻ x\supset \beta.\alpha=\beta - \iotaʻ x. \\
++\vdash:\alpha\cap \iotaʻ x=\Lambda.\alpha\cup \iotaʻ x=\beta.&\equiv.\iotaʻ x\subset \beta.\alpha=\beta - \iotaʻ x. \\
 @@ -24010 +24010 @@
 -[\text{*3·191}]             & \equiv:x\neq y\colon\ldotp\supset\vdash.\text{Prop} \\
 +[\text{*13·191}]             & \equiv:x\neq y\colon\ldotp\supset\vdash.\text{Prop} \\
+@@ -24052 +24052 @@
+-<p class="nind"><b>*51·236.</b> \(\vdash\colon\ldotp z\in \iotaʻ x\cup \beta.\equiv:z=x.\lor.z\in\beta \quad[(\text{*22·34.*51·15}]\)</p>
++<p class="nind"><b>*51·236.</b> \(\vdash\colon\ldotp z\in \iotaʻ x\cup \beta.\equiv:z=x.\lor.z\in\beta \quad[\text{*22·34.*51·15}]\)</p>
+@@ -24055 +24055 @@
+-&[(\text{*51·236.*10·11.*20·18}]\end{align}\]</p>
++&[\text{*51·236.*10·11.*20·18}]\end{align}\]</p>
+@@ -24094 +24094 @@
+-\vdash\colon\colon \iotaʻ y\supset \iotaʻ x\cup \beta.&\equiv\colon\ldotp z\in \iotaʻ y.\supset_{z}:z=x.\lor.z\in\beta\colon\ldotp \\
++\vdash\colon\colon \iotaʻ y\subset \iotaʻ x\cup \beta.&\equiv\colon\ldotp z\in \iotaʻ y.\supset_{z}:z=x.\lor.z\in\beta\colon\ldotp \\
+@@ -24234 +24234 @@
+-\vdash.\text{*51·54·14}.\supset\vdash\colon\ldotp \text{E}\breve{\iota}ʻ\alpha.&\equiv:(\exists x):y\in\alpha.\equiv_{y}.y=x: \\
++\vdash.\text{*51·54·14}.\supset\vdash\colon\ldotp \text{E}!\breve{\iota}ʻ\alpha.&\equiv:(\exists x):y\in\alpha.\equiv_{y}.y=x: \\
+@@ -24268 +24268 @@
+-<p class="nind"><b>*51·59.</b> \(\vdash:\psi{\breve{\iota}ʻ\hat{z}(\phi z)}.\equiv.\psi({℩}x)(\phi x) \quad[\text{*51· 56.*14·205}]\)</p>
++<p class="nind"><b>*51·59.</b> \(\vdash:\psi\{\breve{\iota}ʻ\hat{z}(\phi z)\}.\equiv.\psi({℩}x)(\phi x) \quad[\text{*51· 56.*14·205}]\)</p>
+@@ -24348 +24348 @@
+-<p class="nind"><b>*52·01</b> \(\hat{\alpha }\{(\exists x) \ldotp  \alpha  = \iota ʻx\}\quad \text{Df}\)</p>
++<p class="nind"><b>*52·01</b> \(1 = \hat{\alpha }\{(\exists x) \ldotp  \alpha  = \iota ʻx\}\quad \text{Df}\)</p>
+@@ -24391 +24391 @@
+-<p class="nind"><b>*52·173</b> \(\vdash: \alpha  \in  1 \ldotp  \equiv  \ldotp   \breve{\iota }ʻ\alpha   \in  \alpha \quad[\text{*51·53.*52·5}]\)</p>
++<p class="nind"><b>*52·173</b> \(\vdash: \alpha  \in  1 \ldotp  \equiv  \ldotp   \breve{\iota }ʻ\alpha   \in  \alpha \quad[\text{*51·53.*52·15}]\)</p>
+@@ -24430 +24430 @@
+-[\text{*24·63}] &\supset\vdash:\lambda{\sim}\in\text{1} \\
++[\text{*24·63}] &\supset\vdash:\Lambda{\sim}\in\text{1} \\
 @@ -24446 +24446 @@
 -\vdash.\text{*52·21.*2·35}.&\supset\vdash.\Lambda\in - 1. \\
 +\vdash.\text{*52·21.*22·35}.&\supset\vdash.\Lambda\in - 1. \\
+@@ -24471 +24471 @@
+-\vdash.\text{*52·14}.\supset\vdash:\kappa\supset\text{1}.&\equiv.\kappa\subset\iotaʻʻ\text{V}. \\
++\vdash.\text{*52·14}.\supset\vdash:\kappa\subset\text{1}.&\equiv.\kappa\subset\iotaʻʻ\text{V}. \\
+@@ -24487,2 +24487,2 @@
+-\vdash.\text{2*4·51.*10·53.*11·62}.&\supset\vdash\colon\ldotp \alpha=\Lambda.\supset:x,y\in\alpha.\supset_{x,y}.x=y &\qquad \text{(2)}\\
+-\vdash.(1).(2).\text{*4·72}.    &\supset\colon\colon \alpha\in\text{1}.\lor.\alpha=\Lambda:\equiv\colon\ldotp x,y\in\alpha.\supset_{x,y}.x=y &\qquad \text{(3)} \\
++\vdash.\text{*24·51.*10·53.*11·62}.&\supset\vdash\colon\ldotp \alpha=\Lambda.\supset:x,y\in\alpha.\supset_{x,y}.x=y &\qquad \text{(2)}\\
++\vdash.(1).(2).\text{*4·72}.    &\supset\vdash\colon\colon \alpha\in\text{1}.\lor.\alpha=\Lambda:\equiv\colon\ldotp x,y\in\alpha.\supset_{x,y}.x=y &\qquad \text{(3)} \\
+@@ -24571,2 +24571,2 @@
+-\vdash.\text{*(2).*11·11·35.*52·1}.&\supset\vdash\colon\ldotp \alpha,\beta\in\text{1}.\supset:\alpha\subset\beta.\equiv.\alpha=\beta &\qquad \text{(3)} \\
+-\vdash.\text{*(3).*52·44}.         &\supset\vdash.\text{Prop}
++\vdash.\text{(2).*11·11·35.*52·1}.&\supset\vdash\colon\ldotp \alpha,\beta\in\text{1}.\supset:\alpha\subset\beta.\equiv.\alpha=\beta &\qquad \text{(3)} \\
++\vdash.\text{(3).*52·44}.         &\supset\vdash.\text{Prop}
 @@ -26419 +26419 @@
 -<p class="nind"><b>*56·113.</b> \(\vdash.\dot{2}-2_{r}=\hat{R}\{(\exists a).R=a\downarrow a\}\)</p>
 +<p class="nind"><b>*56·113.</b> \(\vdash.2_{r}=\dot{2}\cap \breve{C}ʻʻ2\)</p>

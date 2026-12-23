@@ -1,21 +1,21 @@
-# Volume I: 41 entries added after the report
+# Volume I: 63 entries added after the report
 
-**These 41 entries have not been sent to Project Gutenberg. As entries, all of them are
+**These 63 entries have not been sent to Project Gutenberg. As entries, all of them are
 ["awaiting human check"](../../docs/GLOSSARY.md).** Project
 Gutenberg received the [107-entry report](../vol1.md#2-the-final-report-107-entries), the
 [corrected source file](../vol1-corrected-source/README.md) and the
-[diff against the original](../vol1-source-changes.diff). None of them includes these 41 changes.
+[diff against the original](../vol1-source-changes.diff). None of them includes these 63 changes.
 
-The entries continue the report's numbering, 108 to 148, and use its format: a context line that occurs exactly once
+The entries continue the report's numbering, 108 to 170, and use its format: a context line that occurs exactly once
 in 78050-src.htm, then "old ==> new", the change to make inside that line. Claude put them together and read each
 one on the page images. They are of two kinds:
 
 - **8 entries (108 to 114 and 124) are Whitehead and Russell's own published corrections**, which the ebook lacks or
   has only in part. They come from 7 published errata; entries 110 and 111 belong to the same one.
-- **33 entries (115 to 123 and 125 to 148) are transcription differences**, like those of the report: the ebook differs
+- **55 entries (115 to 123 and 125 to 170) are transcription differences**, like those of the report: the ebook differs
   from the 1910 print, and no published erratum covers the difference.
 
-[`changes.diff`](changes.diff) has the 39 lines they change. It applies on top of the corrected file that was sent
+[`changes.diff`](changes.diff) has the 61 lines they change. It applies on top of the corrected file that was sent
 ([below](#applying-them)).
 
 ## The published errata and the ebook
@@ -108,12 +108,12 @@ xR_ ==> xP_
 | 114 | R, p. 614 (DjVu page 636) | P, p. 586 |
 | 124 | R with a right arrow, p. 522 (DjVu page 544) | R without an arrow, p. 499 |
 
-The scan of the 1910 print is the one the report names. For all 41 entries the second edition was read in two scans:
+The scan of the 1910 print is the one the report names. For all 63 entries the second edition was read in two scans:
 one of a copy whose title page is dated 1925 ([Internet Archive](https://archive.org/details/dli.ernet.247278)) and
 one of the 1963 impression. Both have the readings given here. Volume I is reset in that edition, so its page numbers
 differ.
 
-## Transcription differences (entries 115 to 123 and 125 to 148)
+## Transcription differences (entries 115 to 123 and 125 to 170)
 
 ### Beside the published corrections (entries 115 to 123 and 125)
 
@@ -326,6 +326,147 @@ counted in [docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-7
 count. The human check took a sample of those rows, some of these places among them, and publishes no individual
 answers for these places, so every entry here is awaiting human check until it has been checked as an entry.
 
+### In ✱50 to ✱52 (entries 149 to 170)
+
+These came up in the work on the Lean formalization, while ✱50 to ✱52 were read in the print for it. Each one changes
+a formula or the number of a proposition that is cited, or takes a stray bracket or star out of a reference. Claude
+read each line twice on the 1910 page image. The second edition agrees with the 1910 print at all 22.
+
+```text
+149. *50·63 in the Summary of *50, p. 349, images/3783.svg
+\vdash:\text{D}ʻR\subset \alpha.\subset.I\upharpoonright\alpha \mid R=R
+\alpha.\subset.I ==> \alpha.\supset.I
+(the statement is right on p. 355)
+
+150. *50·15, p. 350, images/3800.svg
+\vdash.(y).\exists!Iʻy \quad[\text{*50·14.*14·21.*10·11}]
+\exists! ==> \text{E}!
+(the print has E!, which PM uses of a description; ∃! is used of a class)
+
+151. *50·24, p. 351, images/3812.svg
+\equiv :(x)=.{\sim}(xRx)\colon\ldotp\supset\vdash.\text{Prop}
+(x)=. ==> (x).
+(last line of Dem.; the print has no equals sign)
+
+152. *50·43, p. 353, images/3830.svg
+R\dot{\cap})\breve{R} = \dot{\Lambda}
+\dot{\cap})\breve ==> \dot{\cap}\breve
+(the print has no bracket here)
+
+153. *50·5, p. 353, images/3839.svg
+[\text{*35·11}] & \equiv \alpha\upharpoonleft I\upharpoonright \alpha
+\equiv ==> =
+(line (2) of Dem.)
+
+154. *51·59 in the Summary of *51, p. 357, images/3891.svg
+\vdash:\psi{\breve{\iota}ʻ\hat{z}(\phi z)}.\equiv.\psi(℩x)(\phi x)
+\psi{\breve{\iota}ʻ\hat{z}(\phi z)} ==> \psi\{\breve{\iota}ʻ\hat{z}(\phi z)\}
+(the print has curly brackets here; unescaped, they do not show)
+
+155. *51·2, p. 358, images/3907.svg
+\equiv:\iotaʻ x\supset \alpha\colon\ldotp\supset\vdash.\text{Prop}
+x\supset \alpha ==> x\subset \alpha
+(last line of Dem.; entry 58 corrects the statement)
+
+156. *51·21, p. 358, images/3913.svg
+\vdash.\text{*22·33·5}.\supset\vdash:x\in\alpha
+*22·33·5 ==> *22·33·35
+(1st line of Dem.; the print cites *22·33 and *22·35)
+
+157. *51·22, p. 358, images/3917.svg
+\equiv.\iotaʻ x\supset \beta.\alpha=\beta - \iotaʻ x.
+x\supset \beta ==> x\subset \beta
+(Dem., the line after the one that cites *24·47)
+
+158. *51·236, p. 359, images/3932.svg
+\equiv:z=x.\lor.z\in\beta \quad[(\text{*22·34.*51·15}]
+[(\text ==> [\text
+(the reference; the print has no round bracket)
+
+159. *51·237, p. 359, images/3933.svg
+&[(\text{*51·236.*10·11.*20·18}]
+[(\text ==> [\text
+(the same)
+
+160. *51·24, p. 360, images/3939.svg
+\vdash\colon\colon \iotaʻ y\supset \iotaʻ x\cup \beta.
+y\supset \iotaʻ ==> y\subset \iotaʻ
+(Dem., the line after the one that cites *51·236; the ebook has the statement right)
+
+161. *51·55, p. 362, images/3966.svg
+\text{E}\breve{\iota}ʻ\alpha.&\equiv:(\exists x):y\in\alpha.\equiv_{y}.y=x:
+\text{E}\breve ==> \text{E}!\breve
+(1st line of Dem.)
+
+162. *51·59, p. 362, images/3972.svg
+\vdash:\psi{\breve{\iota}ʻ\hat{z}(\phi z)}.\equiv.\psi({℩}x)(\phi x)
+\psi{\breve{\iota}ʻ\hat{z}(\phi z)} ==> \psi\{\breve{\iota}ʻ\hat{z}(\phi z)\}
+(as entry 154)
+
+163. *52·01, p. 364, images/3982.svg
+<b>*52·01</b> \(\hat{\alpha }
+\(\hat ==> \(1 = \hat
+(the definition of 1; the ebook leaves out "1 =". The context line starts before the formula, at the bold proposition number)
+
+164. *52·173, p. 364, images/3995.svg
+\quad[\text{*51·53.*52·5}]
+*52·5 ==> *52·15
+(the reference; there is no *52·5)
+
+165. *52·21, p. 365, images/4002.svg
+\supset\vdash:\lambda{\sim}\in\text{1}
+\lambda ==> \Lambda
+(last line of Dem.; the print has Λ, as in the statement)
+
+166. *52·31, p. 365, images/4010.svg
+\vdash.\text{*52·14}.\supset\vdash:\kappa\supset\text{1}.
+\kappa\supset ==> \kappa\subset
+(1st line of Dem.; entry 63 corrects the statement)
+
+167. *52·4, p. 365, images/4012.svg
+\vdash.\text{2*4·51.*10·53.*11·62}.
+2*4·51 ==> *24·51
+(line (2) of Dem.)
+
+168. *52·4, p. 365, images/4012.svg
+\supset\colon\colon \alpha\in\text{1}.\lor.\alpha=\Lambda:\equiv\colon\ldotp x,y\in\alpha
+\supset\colon\colon ==> \supset\vdash\colon\colon
+(line (3) of Dem.; the print has ⊢ after the first ⊃)
+
+169. *52·46, p. 366, images/4024.svg
+\vdash.\text{*(2).*11·11·35.*52·1}.
+*(2) ==> (2)
+(line (3) of Dem.; the reference is to line (2) of the same demonstration, not to a proposition)
+
+170. *52·46, p. 366, images/4024.svg
+\vdash.\text{*(3).*52·44}.
+*(3) ==> (3)
+(last line of Dem.; the same, with line (3))
+```
+
+| Entries | 1910 print, page and scan image | Second edition, page |
+|---|---|---|
+| 149 | p. 349 (DjVu page 371) | p. 333 |
+| 150 | p. 350 (DjVu page 372) | p. 334 |
+| 151 | p. 351 (DjVu page 373) | p. 335 |
+| 152 | p. 353 (DjVu page 375) | p. 336 |
+| 153 | p. 353 (DjVu page 375) | p. 337 |
+| 154 | p. 357 (DjVu page 379) | p. 341 |
+| 155 to 157 | p. 358 (DjVu page 380) | p. 342 |
+| 158, 159 | p. 359 (DjVu page 381) | p. 343 |
+| 160 | p. 360 (DjVu page 382) | p. 344 |
+| 161, 162 | p. 362 (DjVu page 384) | p. 346 |
+| 163 | p. 364 (DjVu page 386) | p. 347 |
+| 164 | p. 364 (DjVu page 386) | p. 348 |
+| 165 | p. 365 (DjVu page 387) | p. 348 |
+| 166 to 168 | p. 365 (DjVu page 387) | p. 349 |
+| 169, 170 | p. 366 (DjVu page 388) | p. 350 |
+
+15 of these 22 places (entries 150 to 153, 155 to 160, 164, 165 and 168 to 170) are also among the 215 body rows, and
+two (entries 152 and 163) are among the 47 tier-2 rows that [docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-78050)
+counts under "Further candidates", so they do not add to those counts. The human check's sample included some of these
+places too, and publishes no individual answers for them. As entries, all 22 are awaiting human check.
+
 ### Known and not entries here
 
 - **✱40·24 and the statement of ✱40·61.** Entry 134 corrects the bar over R in the demonstration of ✱40·61, and the
@@ -333,10 +474,20 @@ answers for these places, so every entry here is awaiting human check until it h
   draft entry 48 and the statement of ✱40·61 is draft entry 55. The human check could confirm
   [neither of them](../vol1.md#3-not-in-the-revised-or-final-report-6-entries), so they are held there and are not
   repeated here.
+- **✱50·72, p. 355.** The ebook has the double bar ‖ after the first R, where the second edition (p. 339) has the
+  single bar |. In the scan of the 1910 print only a trace of the sign is left. It is draft entry 57, which the human
+  check could not confirm and which is [held](../vol1.md#3-not-in-the-revised-or-final-report-6-entries).
+- **✱50·74, p. 355, the first line of *Dem.*, in the calculation numbered (1).** The ebook has "(R | I)" with a single
+  bar, where the second edition (p. 339) has the double bar ‖, as the statement has. In the scan of the 1910 print one
+  broken bar can be seen there, and only specks where a second one would be.
+- **✱40·02, p. 320.** The print has curly brackets around "(∃α) . α ∈ κ . x ∈ α", which the ebook has lost, as at entries
+  115 and 116. It is not an entry yet.
 - **✱94·63, line (1).** The ebook has nothing between R and S with the subscript "po", where the second edition has
   the sign | for the relative product. In the scan of the 1910 print there is only a faint trace of that sign.
-- **Dots, other punctuation and type.** Differences of these kinds in the same lines and demonstrations are not
-  entries. For example, in the line of entry 129 the print has a dot after the reference to ✱22·33.
+- **Dots of scope, commas, full stops, typeface and layout.** Differences in these alone are not entries. Marks that
+  belong to a mathematical sign, and stray brackets or stars in references, are. Examples of what is left
+  out: in the line of entry 129 the print has a dot after the reference to ✱22·33; it has a dot after "(x)" in ✱50·24
+  (pp. 350 and 351); and in line (3) of the demonstration of ✱52·601 (p. 367) it has three dots, not four, after "Hp . ⊃".
 
 The propositions named on this page were not compared with the print line by line, so there may be others.
 
@@ -356,13 +507,13 @@ demonstration just before. To agree with them it is the first "x = c" of the las
 ## Applying them
 
 [`changes.diff`](changes.diff) is made against [the corrected file that was sent](../vol1-corrected-source/78050-src.htm).
-From the root of this repository, this writes a copy with all 148 entries applied:
+From the root of this repository, this writes a copy with all 170 entries applied:
 
 ```sh
 patch -o 78050-src-with-additions.htm errata/vol1-corrected-source/78050-src.htm errata/vol1-additions/changes.diff
 ```
 
 [`scripts/apply_report_to_source.py`](../../scripts/apply_report_to_source.py), run with `--with-additions` on
-Project Gutenberg's original 78050-src.htm, gives the same 2,349,403 bytes, with sha256
-`34f2c49885d76f40ca5e852b68d7cc9ac79c4f0ea72bee3ca8914a28f12426e1`. That copy is not kept in this repository. None of
-the 39 lines is among the 107 the report changes, so the two sets can be applied in either order.
+Project Gutenberg's original 78050-src.htm, gives the same 2,349,410 bytes, with sha256
+`58cdd5dbb335507555501c6f9a298c962375d14d405b3662c5f4e634ad38c766`. That copy is not kept in this repository. None of
+the 61 lines is among the 107 the report changes, so the two sets can be applied in either order.
