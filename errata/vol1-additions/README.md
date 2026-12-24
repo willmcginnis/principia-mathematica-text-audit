@@ -1059,8 +1059,8 @@ places on these pages where the ebook differs, in ✱64·21, ✱64·5, ✱65·15
     ✱50·24 (pp. 350 and 351); and in line (3) of the demonstration of ✱52·601 (p. 367) it has three dots, not four, after
     "Hp . ⊃". In ✱55·53 (p. 392) the print has a full stop where the ebook has a raised point before the reference to
     ✱50·24. In the first line of the demonstration of ✱56·17 (p. 399) the print has a dot after ⊢ that the ebook lacks.
-    In the demonstrations of ✱64·32 and ✱64·33 (p. 432) the ebook has a raised point that the print does not have, after
-    the reference to ✱63·41·39 and before the "(1)".
+    On p. 432 the ebook has two raised points that the print does not have: after the reference to ✱63·41·39 in the
+    demonstration of ✱64·32, and before the "(1)" in that of ✱64·33.
   - Raised points in numbers. The print has a raised point where the ebook has a full stop in the bold number of ✱54·41
     (p. 378), in the reference to ✱13·12 in ✱54·43 (p. 379), in the reference to ✱56·1 in the last line of the
     demonstration of ✱56·27 (p. 400), in five bold numbers of the Summary of ✱62 (p. 414), in the fifteen bold numbers
