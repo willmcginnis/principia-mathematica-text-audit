@@ -39,6 +39,9 @@
 @@ -15093 +15093 @@
 -<b>*22·61.</b> \(\vdash:\alpha\subset\beta.\supset.\alpha\subset\beta\cup\gamma   \quad[\text{*22*44·58}]\)</p>
 +<b>*22·61.</b> \(\vdash:\alpha\subset\beta.\supset.\alpha\subset\beta\cup\gamma   \quad[\text{*22·44·58}]\)</p>
+@@ -16349 +16349 @@
+-<p class="nind"><b>*24*51</b>. \(\vdash\colon{\sim}\exists!\alpha.\equiv.\alpha=\Lambda\)</p>
++<p class="nind"><b>*24·51</b>. \(\vdash\colon{\sim}\exists!\alpha.\equiv.\alpha=\Lambda\)</p>
 @@ -16370 +16370 @@
 -which depends on <a href="#*23·351">*23·351</a>, which depends on <a href="#*10·251">*10·251</a>, which depends on
 +which depends on *22·351, which depends on <a href="#*10·251">*10·251</a>, which depends on
@@ -401,9 +404,52 @@
 @@ -29567 +29567 @@
 -\vdash.\text{*70·1}.&\supset\vdash\colon\text{Hp}.R\in\alpha\rightarrow\beta.\supset.\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\alpha\overleftarrow{R}ʻʻ\text{ᗡ}ʻRʻ\subset\beta.\alpha\subset\gamma.\beta\subset\delta.\\
 +\vdash.\text{*70·1}.&\supset\vdash\colon\text{Hp}.R\in\alpha\rightarrow\beta.\supset.\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\subset\alpha.\overleftarrow{R}ʻʻ\text{D}ʻR\subset\beta.\alpha\subset\gamma.\beta\subset\delta.\\
+@@ -29651 +29651 @@
+-\vdash.\text{*32·3}.&\vdash\colon\ldotp\text{Hp}.\supset:\overrightarrow{R}ʻy\in\alpha.\overrightarrow{S}ʻy\in\alpha.\supset.\{\text{sg}ʻ(R\dot{\cap}S)\}ʻy\in\alpha\cup\iotaʻ\Lambda &\qquad \text{(1)}\\
++\vdash.\text{*32·3}.\supset&\vdash\colon\ldotp\text{Hp}.\supset:\overrightarrow{R}ʻy\in\alpha.\overrightarrow{S}ʻy\in\alpha.\supset.\{\text{sg}ʻ(R\dot{\cap}S)\}ʻy\in\alpha\cup\iotaʻ\Lambda &\qquad \text{(1)}\\
+@@ -29655 +29655 @@
+-\vdash.\text{(1).(2).*4·4}.&\supset\vdash\colon\ldotp\text{Hp}.\supset:\overrightarrow{R}ʻy\in\alpha.\overrightarrow{S}ʻy\in\in\alpha\cup\iotaʻ\Lambda.\supset.\{\text{sg}ʻ(R\dot{\cap}S)\}ʻy\in\alpha\cup\iotaʻ\Lambda &\qquad \text{(3)}\\
++\vdash.\text{(1).(2).*4·4}.&\supset\vdash\colon\ldotp\text{Hp}.\supset:\overrightarrow{R}ʻy\in\alpha.\overrightarrow{S}ʻy\in\alpha\cup\iotaʻ\Lambda.\supset.\{\text{sg}ʻ(R\dot{\cap}S)\}ʻy\in\alpha\cup\iotaʻ\Lambda &\qquad \text{(3)}\\
+@@ -29658 +29658 @@
+-\vdash.\text{(3).(4).*4·4}.&\supset\vdash\colon\ldotp\text{Hp}.\supset:\overrightarrow{R}ʻy,\overrightarrow{S}ʻy\in\in\alpha\cup\iotaʻ\Lambda.\supset.\{sgʻ(R\dot{\cap}S)\}ʻy\in\alpha\cup\iotaʻ\Lambda:\\
++\vdash.\text{(3).(4).*4·4}.&\supset\vdash\colon\ldotp\text{Hp}.\supset:\overrightarrow{R}ʻy,\overrightarrow{S}ʻy\in\alpha\cup\iotaʻ\Lambda.\supset.\{sgʻ(R\dot{\cap}S)\}ʻy\in\alpha\cup\iotaʻ\Lambda:\\
+@@ -29734,3 +29734,3 @@
+-\vdash.\text{(3).*22·66}.&\supset\vdash:Rʻʻʻ\alpha\supset\alpha\cup\iotaʻ\Lambda.\supset.R_{{\in}}ʻʻ(\alpha\cup\iotaʻ\Lambda)\supset\alpha\cup\iotaʻ\Lambda\cup\iotaʻ\Lambda.\\
+-[\text{*22·56}]                     &\supset.R_{{\in}}ʻʻ(\alpha\cup\iotaʻ\Lambda)\supset\alpha\cup\iotaʻ\Lambda &\qquad \text{(4)}\\
+-\vdash.\text{(2).(4)}.   &\supset\vdash\supset\vdash:\text{Hp}.\supset.\{\text{sg}ʻ(R\mid S)\}ʻʻ\text{V}\supset\alpha\cup\iotaʻ\Lambda.\\
++\vdash.\text{(3).*22·66}.&\supset\vdash:Rʻʻʻ\alpha\subset\alpha\cup\iotaʻ\Lambda.\supset.R_{{\in}}ʻʻ(\alpha\cup\iotaʻ\Lambda)\subset\alpha\cup\iotaʻ\Lambda\cup\iotaʻ\Lambda.\\
++[\text{*22·56}]                     &\supset.R_{{\in}}ʻʻ(\alpha\cup\iotaʻ\Lambda)\subset\alpha\cup\iotaʻ\Lambda &\qquad \text{(4)}\\
++\vdash.\text{(2).(4)}.   &\supset\vdash:\text{Hp}.\supset.\{\text{sg}ʻ(R\mid S)\}ʻʻ\text{V}\subset\alpha\cup\iotaʻ\Lambda.\\
+@@ -29966 +29966 @@
+-<p class="nind"><b>*71·01.</b> \(\vdash.1\rightarrow \text{Cls}=\breve{R}(\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\subset 1) \quad[\text{*70·4}]\)</p>
++<p class="nind"><b>*71·01.</b> \(\vdash.1\rightarrow \text{Cls}=\hat{R}(\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\subset 1) \quad[\text{*70·4}]\)</p>
+@@ -29968 +29968 @@
+-<p class="nind"><b>*71·02.</b> \(\vdash.\text{Cls}\rightarrow 1=\breve{R}(\overleftarrow{R}ʻʻ\text{D}ʻR\subset 1) \quad[\text{*70·41}]\)</p>
++<p class="nind"><b>*71·02.</b> \(\vdash.\text{Cls}\rightarrow 1=\hat{R}(\overleftarrow{R}ʻʻ\text{D}ʻR\subset 1) \quad[\text{*70·41}]\)</p>
+@@ -29970 +29970 @@
+-<p class="nind"><b>*71·03.</b> \(\vdash.1\rightarrow 1=\breve{R}(\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\subset 1.\overleftarrow{R}ʻʻ\text{D}ʻR\subset 1) \quad[\text{*20·2.(*70·01)}]\)</p>
++<p class="nind"><b>*71·03.</b> \(\vdash.1\rightarrow 1=\hat{R}(\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\subset 1.\overleftarrow{R}ʻʻ\text{D}ʻR\subset 1) \quad[\text{*20·2.(*70·01)}]\)</p>
 @@ -30243 +30243 @@
 -[\text{Fact}] &\supset:uRy.ySx.vRz.zSx.\supset.y=z.uRy.vRv.\\
 +[\text{Fact}] &\supset:uRy.ySx.vRz.zSx.\supset.y=z.uRy.vRz.\\
+@@ -30409 +30409 @@
+-<p class="nind"><b>*71·41.</b> \(\vdash:R\in 1\rightarrow \text{Cls}.\supset.\text{D}ʻR=\hat{x}{(\exists y).x=Rʻy} \quad[\text{*33·11.*71·36}]\)</p>
++<p class="nind"><b>*71·41.</b> \(\vdash:R\in 1\rightarrow \text{Cls}.\supset.\text{D}ʻR=\hat{x}\{(\exists y).x=Rʻy\} \quad[\text{*33·11.*71·36}]\)</p>
+@@ -31174 +31174 @@
+-<p class="nind"><b>*72·27.</b> \(\vdash.\text{D}=\overrightarrow{{\in}\mid \text{D}}.\text{ᗡ}=\overrightarrow{{\in}·\text{ᗡ}} \quad[\text{*72·26.*33·12·121}]\)</p>
++<p class="nind"><b>*72·27.</b> \(\vdash.\text{D}=\overrightarrow{{\in}\mid \text{D}}.\text{ᗡ}=\overrightarrow{{\in}\mid \text{ᗡ}} \quad[\text{*72·26.*33·12·121}]\)</p>
+@@ -31214 +31214 @@
+-<p class="nind"><b>*72*32.</b>  \(\vdash\colon\ldotp  \lambda \subset  1 \rightarrow  \text{Cls}:P,\,Q \in \lambda.\exists !\text{ᗡ}ʻP \cap  \text{ᗡ}ʻQ.\supset_{P,Q}.P=Q:\supset.\dot{s}ʻ\lambda
++<p class="nind"><b>*72·32.</b>  \(\vdash\colon\ldotp  \lambda \subset  1 \rightarrow  \text{Cls}:P,\,Q \in \lambda.\exists !\text{ᗡ}ʻP \cap  \text{ᗡ}ʻQ.\supset_{P,Q}.P=Q:\supset.\dot{s}ʻ\lambda
+@@ -31527 +31527 @@
+-<p class="nind"><b>*72·61.</b>  \(\vdash:R\in 1\rightarrow \text{Cls}.\text{ᗡ}ʻSʻ\subset \text{D}ʻR.\supset.S\mid R\mid \breve{R}\mid \breve{S}=S\mid \breve{S} \quad[\text{*72·6.*34·27}]\)</p>
++<p class="nind"><b>*72·61.</b>  \(\vdash:R\in 1\rightarrow \text{Cls}.\text{ᗡ}ʻS\subset \text{D}ʻR.\supset.S\mid R\mid \breve{R}\mid \breve{S}=S\mid \breve{S} \quad[\text{*72·6.*34·27}]\)</p>
+@@ -31623 +31623 @@
+-<p>The above proposition is used in <a href="#*72·62">*72·62</a>.</p>
++<p>The above proposition is used in *73·62.</p>
+@@ -31774 +31774 @@
+-Such relation will be called a <i>correlator</i> of
++Such a relation will be called a <i>correlator</i> of
 @@ -32394 +32394 @@
 -\vdash.\text{*73·030}.&\supset\vdash:\text{Hp}.\supset.\text{D}ʻR\cap \text{D}ʻS=\Lambda.\text{ᗡ}ʻR\cap \text{ᗡ}ʻS=\Lambda.R,\,S\in 1\rightarrow 1.\\
 +\vdash.\text{*73·03}.&\supset\vdash:\text{Hp}.\supset.\text{D}ʻR\cap \text{D}ʻS=\Lambda.\text{ᗡ}ʻR\cap \text{ᗡ}ʻS=\Lambda.R,\,S\in 1\rightarrow 1.\\

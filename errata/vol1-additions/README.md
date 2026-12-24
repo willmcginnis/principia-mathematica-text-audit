@@ -1,21 +1,21 @@
-# Volume I: 151 entries added after the report
+# Volume I: 167 entries added after the report
 
-**These 151 entries have not been sent to Project Gutenberg. As entries, all of them are
+**These 167 entries have not been sent to Project Gutenberg. As entries, all of them are
 ["awaiting human check"](../../docs/GLOSSARY.md).** Project
 Gutenberg received the [107-entry report](../vol1.md#2-the-final-report-107-entries), the
 [corrected source file](../vol1-corrected-source/README.md) and the
-[diff against the original](../vol1-source-changes.diff). None of them includes these 151 changes.
+[diff against the original](../vol1-source-changes.diff). None of them includes these 167 changes.
 
-The entries continue the report's numbering, 108 to 258, and use its format: a context line that occurs exactly once
+The entries continue the report's numbering, 108 to 274, and use its format: a context line that occurs exactly once
 in 78050-src.htm, then "old ==> new", the change to make inside that line. Claude put them together and read each
 one on the page images. They are of two kinds:
 
 - **8 entries (108 to 114 and 124) are Whitehead and Russell's own published corrections**, which the ebook lacks or
   has only in part. They come from 7 published errata; entries 110 and 111 belong to the same one.
-- **143 entries (115 to 123 and 125 to 258) are transcription differences**, like those of the report: the ebook differs
+- **159 entries (115 to 123 and 125 to 274) are transcription differences**, like those of the report: the ebook differs
   from the 1910 print, and no published erratum covers the difference.
 
-[`changes.diff`](changes.diff) has the 149 lines they change. It applies on top of the corrected file that was sent
+[`changes.diff`](changes.diff) has the 165 lines they change. It applies on top of the corrected file that was sent
 ([below](#applying-them)).
 
 ## The published errata and the ebook
@@ -108,12 +108,12 @@ xR_ ==> xP_
 | 114 | R, p. 614 (DjVu page 636) | P, p. 586 |
 | 124 | R with a right arrow, p. 522 (DjVu page 544) | R without an arrow, p. 499 |
 
-The scan of the 1910 print is the one the report names. For all 151 entries the second edition was read in two scans:
+The scan of the 1910 print is the one the report names. For all 167 entries the second edition was read in two scans:
 one of a copy whose title page is dated 1925 ([Internet Archive](https://archive.org/details/dli.ernet.247278)) and
 one of the 1963 impression. Both have the readings given here, except that at entry 214 both have round brackets, not
 curly ones. Volume I is reset in that edition, so its page numbers differ.
 
-## Transcription differences (entries 115 to 123 and 125 to 258)
+## Transcription differences (entries 115 to 123 and 125 to 274)
 
 ### Beside the published corrections (entries 115 to 123 and 125)
 
@@ -1030,6 +1030,119 @@ the 27 places; no individual answer is published for them. As entries, all 27 ar
 places on these pages where the ebook differs, in ✱64·21, ✱64·5, ✱65·15 and ✱70·01, are entries 73 to 76 of
 [the report](../vol1.md#2-the-final-report-107-entries).
 
+### In ✱24 and ✱70 to ✱73 (entries 259 to 274)
+
+These came up in the work on the Lean formalization. Entry 259 is on p. 239, the page of entry 232. For the others,
+Claude read pp. 443 to 478 of the 1910 print in full beside the ebook's source: the rest of ✱70, ✱71, ✱72, and ✱73 as
+far as line (2) of the demonstration of ✱73·13. Six of the entries change a sign or brackets in the statement of a
+proposition: ✱71·01, ✱71·02, ✱71·03, ✱71·41, ✱72·27 and ✱72·61. Six are in the demonstrations of ✱70·51 and ✱70·6. Three
+correct the number of a proposition, and one adds a missing word. Claude read each line twice on the 1910 page image.
+The second edition agrees with the 1910 print at all 16. In the scan of the 1910 print the sign of entry 270 is a thin,
+broken stroke, like others on that page; in both scans of the second edition it is clear.
+
+```text
+259. *24·51, p. 239, HTML text, just before images/2326.svg
+<p class="nind"><b>*24*51</b>.
+*24*51 ==> *24·51
+(this corrects the bold proposition number, not the image: the ebook has a star for the raised point)
+
+260. *70·51, p. 443, images/5024.svg
+\vdash.\text{*32·3}.&\vdash\colon\ldotp\text{Hp}.\supset:
+.&\vdash ==> .\supset&\vdash
+(line (1) of Dem.; the ebook leaves out the first ⊃)
+
+261. *70·51, p. 443, images/5024.svg
+\overrightarrow{S}ʻy\in\in\alpha\cup\iotaʻ\Lambda.\supset.\{\text{sg}
+\in\in ==> \in
+(line (3) of Dem.; the ebook has ∈ twice)
+
+262. *70·51, p. 443, images/5024.svg
+\overrightarrow{R}ʻy,\overrightarrow{S}ʻy\in\in\alpha\cup
+\in\in ==> \in
+(the line after (4); the same)
+
+263. *70·6, p. 444, images/5035.svg
+\vdash:Rʻʻʻ\alpha\supset\alpha\cup\iotaʻ\Lambda.\supset.R_{{\in}}ʻʻ(\alpha\cup\iotaʻ\Lambda)\supset\alpha\cup\iotaʻ\Lambda\cup\iotaʻ\Lambda.\\
+\alpha\supset\alpha\cup\iotaʻ\Lambda.\supset.R_{{\in}}ʻʻ(\alpha\cup\iotaʻ\Lambda)\supset\alpha ==> \alpha\subset\alpha\cup\iotaʻ\Lambda.\supset.R_{{\in}}ʻʻ(\alpha\cup\iotaʻ\Lambda)\subset\alpha
+(Dem., the line citing *22·66; ⊃ for ⊂ twice. Entry 82 of the report corrects the same slip in the statement)
+
+264. *70·6, p. 444, images/5035.svg
+&\supset.R_{{\in}}ʻʻ(\alpha\cup\iotaʻ\Lambda)\supset\alpha\cup\iotaʻ\Lambda &\qquad \text{(4)}\\
+\Lambda)\supset\alpha ==> \Lambda)\subset\alpha
+(line (4) of Dem.; the same)
+
+265. *70·6, p. 444, images/5035.svg
+&\supset\vdash\supset\vdash:\text{Hp}.\supset.\{\text{sg}ʻ(R\mid S)\}ʻʻ\text{V}\supset\alpha
+\supset\vdash\supset\vdash:\text{Hp}.\supset.\{\text{sg}ʻ(R\mid S)\}ʻʻ\text{V}\supset\alpha ==> \supset\vdash:\text{Hp}.\supset.\{\text{sg}ʻ(R\mid S)\}ʻʻ\text{V}\subset\alpha
+(Dem., the line citing (2) and (4); the same after V, and at the beginning the ebook has "⊃ ⊢" twice)
+
+266. *71·01, p. 449, images/5089.svg
+\vdash.1\rightarrow \text{Cls}=\breve{R}(\overrightarrow{R}
+\breve{R} ==> \hat{R}
+(the print has a circumflex, for the class of all such R. Entry 76 of the report corrects the same slip in *70·01)
+
+267. *71·02, p. 449, images/5090.svg
+\vdash.\text{Cls}\rightarrow 1=\breve{R}(\overleftarrow{R}
+\breve{R} ==> \hat{R}
+(the same)
+
+268. *71·03, p. 449, images/5091.svg
+\vdash.1\rightarrow 1=\breve{R}(\overrightarrow{R}
+\breve{R} ==> \hat{R}
+(the same)
+
+269. *71·41, p. 456, images/5202.svg
+\text{D}ʻR=\hat{x}{(\exists y).x=Rʻy} \quad
+{(\exists y).x=Rʻy} ==> \{(\exists y).x=Rʻy\}
+(the print has curly brackets here; unescaped, they do not show)
+
+270. *72·27, p. 468, images/5357.svg
+\text{ᗡ}=\overrightarrow{{\in}·\text{ᗡ}}
+{\in}·\text{ᗡ} ==> {\in}\mid \text{ᗡ}
+(the print has the sign | of the relative product, as in the first half of the statement. The ebook has a raised point)
+
+271. *72·32, p. 468, HTML text, just before images/5367.svg
+<p class="nind"><b>*72*32.</b>
+*72*32 ==> *72·32
+(this corrects the bold proposition number, not the image, as entry 259 does)
+
+272. *72·61, p. 473, images/5432.svg
+\text{ᗡ}ʻSʻ\subset \text{D}ʻR
+ʻSʻ\subset ==> ʻS\subset
+(the ebook has a stray inverted comma after S)
+
+273. Remark after *72·8, p. 474, HTML text (no image)
+The above proposition is used in <a href="#*72·62">*72·62</a>.
+<a href="#*72·62">*72·62</a> ==> *73·62
+(the ebook has no link target at *73·62, so the new reading has no link)
+
+274. Summary of *73, paragraph before *73·142, p. 477, HTML text (no image)
+Such relation will be called a <i>correlator</i> of
+Such relation ==> Such a relation
+(the ebook leaves out the word "a")
+```
+
+| Entries | 1910 print, page and scan image | Second edition, page |
+|---|---|---|
+| 259 | p. 239 (DjVu page 261) | p. 225 |
+| 260 | p. 443 (DjVu page 465) | p. 423 |
+| 261, 262 | p. 443 (DjVu page 465) | p. 424 |
+| 263 to 265 | p. 444 (DjVu page 466) | p. 425 |
+| 266 to 268 | p. 449 (DjVu page 471) | p. 429 |
+| 269 | p. 456 (DjVu page 478) | p. 435 |
+| 270 | p. 468 (DjVu page 490) | p. 446 |
+| 271 | p. 468 (DjVu page 490) | p. 447 |
+| 272 | p. 473 (DjVu page 495) | p. 451 |
+| 273 | p. 474 (DjVu page 496) | p. 453 |
+| 274 | p. 477 (DjVu page 499) | p. 455 |
+
+Four of these 16 places (entries 259, 271, 273 and 274) are also among the 215 body rows, and four others (entries 266
+to 268 and 272) are among the 47 tier-2 rows, so they do not add to those counts in
+[docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-78050). None of the 16 was in the human check's
+sample. As entries, all 16 are awaiting human check. Nine more places on pp. 443 to 478 where the ebook differs are
+listed already: ✱70·461 to ✱70·62 and ✱72·25 are entries 77 to 84 of
+[the report](../vol1.md#2-the-final-report-107-entries), and the demonstration of ✱71·25 has entry 112.
+
 ### Known and not entries here
 
 - **✱40·24 and the statement of ✱40·61.** Entry 134 corrects the bar over R in the demonstration of ✱40·61, and the
@@ -1051,27 +1164,34 @@ places on these pages where the ebook differs, in ✱64·21, ✱64·5, ✱65·15
   first is one of the 215 body rows.
 - **Dots of scope, commas, full stops, typeface and layout.** Differences in these alone are not entries. The entries
   cover differences in mathematical signs and letters, in brackets, in the numbers of propositions and in the stars of
-  references, and also the stray "&" of entry 216; some known differences of these kinds are still to be entered. A
-  star missing before a bold proposition number is left out here, although entry 2 of the report corrected one, at
-  ✱1·5. Examples of what is left out:
+  references, and also the stray "&" of entry 216 and the missing word of entry 274; some known differences of these
+  kinds are still to be entered. A star missing before a bold proposition number is left out here, although entry 2 of
+  the report corrected one, at ✱1·5. A star that stands for the raised point inside a number is an entry (259 and 271 in
+  bold numbers), a full stop that stands for it is not. Examples of what is left out:
   - Stars of bold numbers: the ebook lacks the star before seven bold proposition numbers on p. 349.
   - Dots. In the line of entry 129 the print has a dot after the reference to ✱22·33; it has a dot after "(x)" in
     ✱50·24 (pp. 350 and 351); and in line (3) of the demonstration of ✱52·601 (p. 367) it has three dots, not four, after
     "Hp . ⊃". In ✱55·53 (p. 392) the print has a full stop where the ebook has a raised point before the reference to
     ✱50·24. In the first line of the demonstration of ✱56·17 (p. 399) the print has a dot after ⊢ that the ebook lacks.
     On p. 432 the ebook has two raised points that the print does not have: after the reference to ✱63·41·39 in the
-    demonstration of ✱64·32, and before the "(1)" in that of ✱64·33.
+    demonstration of ✱64·32, and before the "(1)" in that of ✱64·33. In the demonstration of ✱72·4 (p. 469) the
+    ebook has a dot after "≡", in the line citing ✱22·33, that the print does not have.
   - Raised points in numbers. The print has a raised point where the ebook has a full stop in the bold number of ✱54·41
     (p. 378), in the reference to ✱13·12 in ✱54·43 (p. 379), in the reference to ✱56·1 in the last line of the
     demonstration of ✱56·27 (p. 400), in five bold numbers of the Summary of ✱62 (p. 414), in the fifteen bold numbers
-    from ✱64·01 to ✱64·12 (p. 430), and in the references to ✱64·1 and ✱63·16 in ✱64·11 (p. 430).
+    from ✱64·01 to ✱64·12 (p. 430), in the references to ✱64·1 and ✱63·16 in ✱64·11 (p. 430), in the reference to
+    ✱71·23 in the demonstration of ✱71·233 (p. 452), in the bold number of ✱71·28 (p. 454), and in the references to
+    ✱71·166 in the demonstration of ✱71·57 (p. 459) and to ✱50·2 in that of ✱72·17 (p. 465).
   - Typeface. The ebook has an upright y in "where y is any member of β" (p. 383) and in "for the argument y" (p. 437),
     an upright a in "the presence of a" (p. 421), an italic V in ✱55·21 (p. 386) and under the dot in the Summary of ✱65
     (p. 434), an italic D, twice, in the first line of the demonstration of ✱56·19 (p. 399), and an upright "Dem." in
-    ✱65·3 (p. 436).
+    ✱65·3 (p. 436). On p. 414 it has two forms of the sign of membership, ∈ and ϵ, where the print has one. It has an
+    italic "sg" in the line of entry 262 (p. 443), an upright C in ✱70·57 (p. 444), an italic V in line (1) of the
+    demonstration of ✱70·6 (p. 444), an upright s in "Similarly s in ✱72·161" (p. 464) and an italic D in ✱72·931
+    (p. 475), and the number of ✱71·341 (p. 455) is not bold.
   - Layout. The ebook has fraction bars in the series for the sine (p. 437), where the print has oblique strokes. Its
-    markers for pp. 384, 385, 391, 393, 400, 411, 418, 420, 422, 423, 425, 430 and 436 stand before text that the print
-    has on the page before.
+    markers for pp. 384, 385, 391, 393, 400, 411, 418, 420, 422, 423, 425, 430, 436, 449, 455, 461, 463, 464, 465, 468
+    and 479 stand before text that the print has on the page before.
 
 This list is not complete. Not all the propositions named on this page were compared with the print line by line, and
 other differences in Volume I are known that are not entries yet.
@@ -1092,13 +1212,13 @@ demonstration just before. To agree with them it is the first "x = c" of the las
 ## Applying them
 
 [`changes.diff`](changes.diff) is made against [the corrected file that was sent](../vol1-corrected-source/78050-src.htm).
-From the root of this repository, this writes a copy with all 258 entries applied:
+From the root of this repository, this writes a copy with all 274 entries applied:
 
 ```sh
 patch -o 78050-src-with-additions.htm errata/vol1-corrected-source/78050-src.htm errata/vol1-additions/changes.diff
 ```
 
 [`scripts/apply_report_to_source.py`](../../scripts/apply_report_to_source.py), run with `--with-additions` on
-Project Gutenberg's original 78050-src.htm, gives the same 2,349,461 bytes, with sha256
-`4861eefccb2a90fcc79e01d110d1355aaaf8963f014336a0e4dcaaa52100860a`. That copy is not kept in this repository. None of
-the 149 lines is among the 107 the report changes, so the two sets can be applied in either order.
+Project Gutenberg's original 78050-src.htm, gives the same 2,349,427 bytes, with sha256
+`050c3dd3d0cf0fdcc25d660795b66a33813ffe25816ef500381103a76c443207`. That copy is not kept in this repository. None of
+the 165 lines is among the 107 the report changes, so the two sets can be applied in either order.
