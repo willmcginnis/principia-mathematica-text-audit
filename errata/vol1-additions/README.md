@@ -1,21 +1,21 @@
-# Volume I: 167 entries added after the report
+# Volume I: 181 entries added after the report
 
-**These 167 entries have not been sent to Project Gutenberg. As entries, all of them are
+**These 181 entries have not been sent to Project Gutenberg. As entries, all of them are
 ["awaiting human check"](../../docs/GLOSSARY.md).** Project
 Gutenberg received the [107-entry report](../vol1.md#2-the-final-report-107-entries), the
 [corrected source file](../vol1-corrected-source/README.md) and the
-[diff against the original](../vol1-source-changes.diff). None of them includes these 167 changes.
+[diff against the original](../vol1-source-changes.diff). None of them includes these 181 changes.
 
-The entries continue the report's numbering, 108 to 274, and use its format: a context line that occurs exactly once
+The entries continue the report's numbering, 108 to 288, and use its format: a context line that occurs exactly once
 in 78050-src.htm, then "old ==> new", the change to make inside that line. Claude put them together and read each
 one on the page images. They are of two kinds:
 
 - **8 entries (108 to 114 and 124) are Whitehead and Russell's own published corrections**, which the ebook lacks or
   has only in part. They come from 7 published errata; entries 110 and 111 belong to the same one.
-- **159 entries (115 to 123 and 125 to 274) are transcription differences**, like those of the report: the ebook differs
+- **173 entries (115 to 123 and 125 to 288) are transcription differences**, like those of the report: the ebook differs
   from the 1910 print, and no published erratum covers the difference.
 
-[`changes.diff`](changes.diff) has the 165 lines they change. It applies on top of the corrected file that was sent
+[`changes.diff`](changes.diff) has the 179 lines they change. It applies on top of the corrected file that was sent
 ([below](#applying-them)).
 
 ## The published errata and the ebook
@@ -108,12 +108,12 @@ xR_ ==> xP_
 | 114 | R, p. 614 (DjVu page 636) | P, p. 586 |
 | 124 | R with a right arrow, p. 522 (DjVu page 544) | R without an arrow, p. 499 |
 
-The scan of the 1910 print is the one the report names. For all 167 entries the second edition was read in two scans:
+The scan of the 1910 print is the one the report names. For all 181 entries the second edition was read in two scans:
 one of a copy whose title page is dated 1925 ([Internet Archive](https://archive.org/details/dli.ernet.247278)) and
 one of the 1963 impression. Both have the readings given here, except that at entry 214 both have round brackets, not
 curly ones. Volume I is reset in that edition, so its page numbers differ.
 
-## Transcription differences (entries 115 to 123 and 125 to 274)
+## Transcription differences (entries 115 to 123 and 125 to 288)
 
 ### Beside the published corrections (entries 115 to 123 and 125)
 
@@ -1143,6 +1143,107 @@ sample. As entries, all 16 are awaiting human check. Nine more places on pp. 443
 listed already: ✱70·461 to ✱70·62 and ✱72·25 are entries 77 to 84 of
 [the report](../vol1.md#2-the-final-report-107-entries), and the demonstration of ✱71·25 has entry 112.
 
+### In ✱73, ✱74 and ✱80 (entries 275 to 288)
+
+These came up in the work on the Lean formalization. For it Claude read pp. 479 to 518 of the 1910 print in full beside
+the ebook's source: the rest of ✱73, ✱74, the introduction to the next section, and ✱80. Four of the entries are in the
+statement of a proposition: ✱73·52, ✱73·8, ✱74·7 and ✱74·775. Eight are in demonstrations, and the other two correct the
+star of a reference. Claude read each line twice on the 1910 page image. The second edition agrees with the 1910 print
+at all 14.
+
+```text
+275. *73·35, p. 482, images/5543.svg
+\alpha=\hat{x}{(\exists y).xRy}:(\exists R).\beta=\hat{y}{(\exists x).xRy}:\\
+\hat{x}{(\exists y).xRy}:(\exists R).\beta=\hat{y}{(\exists x).xRy} ==> \hat{x}\{(\exists y).xRy\}:(\exists R).\beta=\hat{y}\{(\exists x).xRy\}
+(Dem., the line citing *10·5 and *33·11·111; the print has curly brackets here, twice; unescaped, they do not show)
+
+276. *73·52, p. 485, images/5570.svg
+\alpha\subset \text{Cls}ʻ\text{D}ʻR.\supset.(\breve{R})_{\in}ʻʻ
+\text{Cls}ʻ ==> \text{Cl}ʻ
+(the print has Cl, for the class of all sub-classes of D‘R, as the ebook has in the demonstration)
+
+277. *73·8, p. 487, images/5589.svg
+\vdash:(\text{ᗡ}ʻR\subset \beta.\beta\subset \text{D}ʻR.\kappa
+\vdash:( ==> \vdash:
+(the print has no bracket here, and the ebook does not close it. Printed p. 487; the ebook's page marker places this image on p. 486)
+
+278. *74·251, p. 492, images/5656.svg
+&[\text{**74·161·24}]
+**74 ==> *74
+(the reference; the ebook has the star twice)
+
+279. *74·53, p. 495, images/5686.svg
+\supset.y\in \text{ᗡ}ʻ{(Sʻʻ\beta)\upharpoonleft S}.\\
+{(Sʻʻ\beta)\upharpoonleft S} ==> \{(Sʻʻ\beta)\upharpoonleft S\}
+(1st line of Dem.; the print has curly brackets here; unescaped, they do not show)
+
+280. *74·53, p. 495, images/5686.svg
+\upharpoonleft S\}ʻy=y (&\qquad \text{(1)}\\
+y (& ==> y &
+(line (1) of Dem.; the print has no bracket after "= y", and the ebook does not close it)
+
+281. *74·7, p. 496, images/5697.svg
+\text{Cls}.P\mid Q=Pʻ\mid Q.\supset.P\upharpoonright \text{D}ʻQ=Pʻ\upharpoonright \text{D}ʻQ
+Pʻ\mid Q.\supset.P\upharpoonright \text{D}ʻQ=Pʻ\upharpoonright ==> P'\mid Q.\supset.P\upharpoonright \text{D}ʻQ=P'\upharpoonright
+(the statement; the print has P with an accent, P′, for a second relation. The ebook has an inverted comma, the sign that PM reads as "of," in both places)
+
+282. *74·7, p. 496, images/5698.svg
+\mid \breve{Q}=Pʻ\mid Q\mid \breve{Q}.\\
+Pʻ ==> P'
+(1st line of Dem.; the same. The ebook has the accent in the 2nd line)
+
+283. *74·775, p. 498, images/5722.svg
+\upharpoonright \lambda\in {(Q\Arrowvert \breve{R})ʻʻ\lambda}\overline{\text{ sm }}\lambda \quad[\text{*74·773}]
+{(Q\Arrowvert \breve{R})ʻʻ\lambda} ==> \{(Q\Arrowvert \breve{R})ʻʻ\lambda\}
+(the print has curly brackets here; unescaped, they do not show. The ebook has them in the Summary, p. 491)
+
+284. *80·74, p. 515, images/5932.svg
+={M\upharpoonright (\kappa\cup \lambda)}\upharpoonright -\lambda\\
+{M\upharpoonright (\kappa\cup \lambda)} ==> \{M\upharpoonright (\kappa\cup \lambda)\}
+(Dem., the line citing *35·31; the same)
+
+285. *80·83, p. 517, images/5950.svg
+\}\alpha.\lambda{(-\iotaʻ\Lambda)\upharpoonleft P_{\Delta}}\beta.\\
+{(-\iotaʻ\Lambda)\upharpoonleft P_{\Delta}} ==> \{(-\iotaʻ\Lambda)\upharpoonleft P_{\Delta}\}
+(Dem., the line after the one that cites *35·1 and *51·15; the same, before β. The ebook has the brackets before α)
+
+286. *80·91, p. 517, images/5955.svg
+\dot{s}ʻ\breve{Q}\{(\exists w).w\in \iotaʻy\cup \iotaʻz.
+\breve{Q} ==> \hat{Q}
+(Dem., the line after the one that cites *71·6 and *80·14; the print has a circumflex, for the class of all such Q. The ebook has the sign for the converse)
+
+287. *80·91, p. 517, images/5955.svg
+\dot{s}ʻ\breve{Q}\{Q=(Mʻy)\downarrow y.\lor.
+\breve{Q} ==> \hat{Q}
+(the next line; the same)
+
+288. Paragraph before *80·92, p. 518, HTML text (no image)
+<p>80·9·91 can be extended, by precisely similar proofs, to any finite
+80·9·91 ==> *80·9·91
+(the star before 80·9·91)
+```
+
+| Entries | 1910 print, page and scan image | Second edition, page |
+|---|---|---|
+| 275 | p. 482 (DjVu page 504) | p. 461 |
+| 276 | p. 485 (DjVu page 507) | p. 463 |
+| 277 | p. 487 (DjVu page 509) | p. 465 |
+| 278 | p. 492 (DjVu page 514) | p. 470 |
+| 279, 280 | p. 495 (DjVu page 517) | p. 472 |
+| 281, 282 | p. 496 (DjVu page 518) | p. 473 |
+| 283 | p. 498 (DjVu page 520) | p. 475 |
+| 284 | p. 515 (DjVu page 537) | p. 493 |
+| 285 | p. 517 (DjVu page 539) | p. 494 |
+| 286, 287 | p. 517 (DjVu page 539) | p. 495 |
+| 288 | p. 518 (DjVu page 540) | p. 495 |
+
+One of these 14 places (entry 288) is also among the 215 body rows, and two others (entries 276 and 277) are among the
+47 tier-2 rows, so they do not add to those counts in
+[docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-78050). None of the 14 was in the human check's
+sample. As entries, all 14 are awaiting human check. Three more places on pp. 479 to 518 where the ebook differs are
+listed already: ✱73·801 and ✱80·13 are entries 85 and 86 of [the report](../vol1.md#2-the-final-report-107-entries), and
+the demonstration of ✱73·701 has entry 145.
+
 ### Known and not entries here
 
 - **✱40·24 and the statement of ✱40·61.** Entry 134 corrects the bar over R in the demonstration of ✱40·61, and the
@@ -1161,10 +1262,12 @@ listed already: ✱70·461 to ✱70·62 and ✱72·25 are entries 77 to 84 of
   (p. 446) has ✱62·32, and the step needs it.
 - **✱94·63, line (1).** The ebook has nothing between R and S with the subscript "po", where the second edition has
   the sign | for the relative product. In the scan of the 1910 print there is only a faint trace of that sign.
-- **Two slips of the 1910 print that the ebook puts right.** In the demonstration of ✱54·41 (p. 378) the print cites
-  "11·11·35" without a star, and in that of ✱54·441 (p. 379) it leaves out the bracket after "[✱13·15". The ebook has
-  the star and the bracket. A change to the print's reading would bring the slips back, so neither is an entry. The
-  first is one of the 215 body rows.
+- **Three slips of the 1910 print that the ebook puts right.** In the demonstration of ✱54·41 (p. 378) the print cites
+  "11·11·35" without a star, in that of ✱54·441 (p. 379) it leaves out the bracket after "[✱13·15", and after ✱73·71
+  (p. 486) it cites "73·701·04" without a star. The ebook has the stars and the bracket. A change to the print's reading
+  would bring the slips back, so none of the three is an entry. The first and the third are among the 215 body rows.
+- **A link that leads to another proposition.** In the remark after ✱72·341 (p. 469) the ebook has the number ✱40·38, as
+  the print has, but its link leads to ✱40·37. The text agrees with the print, so this is not an entry.
 - **Dots of scope, commas, full stops, typeface and layout.** Differences in these alone are not entries. The entries
   cover differences in mathematical signs and letters, in brackets, in the numbers of propositions and in the stars of
   references, and in words (among the transcription differences, so far only the missing "a" of entry 274), and also
@@ -1178,23 +1281,28 @@ listed already: ✱70·461 to ✱70·62 and ✱72·25 are entries 77 to 84 of
     ✱50·24. In the first line of the demonstration of ✱56·17 (p. 399) the print has a dot after ⊢ that the ebook lacks.
     On p. 432 the ebook has two raised points that the print does not have: after the reference to ✱63·41·39 in the
     demonstration of ✱64·32, and before the "(1)" in that of ✱64·33. In the demonstration of ✱72·4 (p. 469) the
-    ebook has a dot after "≡", in the line citing ✱22·33, that the print does not have.
+    ebook has a dot after "≡", in the line citing ✱22·33, that the print does not have. In
+    ✱80·291 (p. 508) it has three dots after ⊢, not two, and in line (2) of the demonstration of ✱80·511 (p. 511) a dot
+    after "(1)" that the print does not have.
   - Raised points in numbers. The print has a raised point where the ebook has a full stop in the bold number of ✱54·41
     (p. 378), in the reference to ✱13·12 in ✱54·43 (p. 379), in the reference to ✱56·1 in the last line of the
     demonstration of ✱56·27 (p. 400), in five bold numbers of the Summary of ✱62 (p. 414), in the fifteen bold numbers
     from ✱64·01 to ✱64·12 (p. 430), in the references to ✱64·1 and ✱63·16 in ✱64·11 (p. 430), in the reference to
-    ✱71·23 in the demonstration of ✱71·233 (p. 452), in the bold number of ✱71·28 (p. 454), and in the references to
-    ✱71·166 in the demonstration of ✱71·57 (p. 459) and to ✱50·2 in that of ✱72·17 (p. 465).
+    ✱71·23 in the demonstration of ✱71·233 (p. 452), in the bold number of ✱71·28 (p. 454), in the references to
+    ✱71·166 in the demonstration of ✱71·57 (p. 459) and to ✱50·2 in that of ✱72·17 (p. 465), in the bold number of ✱74·15
+    (p. 491), and in the references to ✱37·1 in the demonstration of ✱74·52 (p. 494) and to ✱80·14 in that of ✱80·34
+    (p. 509).
   - Typeface. The ebook has an upright y in "where y is any member of β" (p. 383) and in "for the argument y" (p. 437),
     an upright a in "the presence of a" (p. 421), an italic V in ✱55·21 (p. 386) and under the dot in the Summary of ✱65
     (p. 434), an italic D, twice, in the first line of the demonstration of ✱56·19 (p. 399), and an upright "Dem." in
     ✱65·3 (p. 436). On p. 414 it has two forms of the sign of membership, ∈ and ϵ, where the print has one. It has an
     italic "sg" in the line of entry 262 (p. 443), an upright C in ✱70·57 (p. 444), an italic V in line (1) of the
     demonstration of ✱70·6 (p. 444), an upright s in "Similarly s in ✱72·161" (p. 464) and an italic D in ✱72·931
-    (p. 475), and the number of ✱71·341 (p. 455) is not bold.
+    (p. 475), twice in the demonstration of ✱73·13 (p. 479), in ✱73·131 (p. 479), in ✱73·231 (p. 480) and once on p. 503,
+    and an italic Cl in ✱74·131 (p. 491). The number of ✱71·341 (p. 455) is not bold.
   - Layout. The ebook has fraction bars in the series for the sine (p. 437), where the print has oblique strokes. Its
-    markers for pp. 384, 385, 391, 393, 400, 411, 418, 420, 422, 423, 425, 430, 436, 449, 455, 461, 463, 464, 465, 468
-    and 479 stand before text that the print has on the page before.
+    markers for pp. 384, 385, 391, 393, 400, 411, 418, 420, 422, 423, 425, 430, 436, 449, 455, 461, 463, 464, 465, 468,
+    479, 489, 503 and 507 stand before text that the print has on the page before, and it has no marker for p. 487.
 
 This list is not complete. Not all the propositions named on this page were compared with the print line by line, and
 other differences in Volume I are known that are not entries yet.
@@ -1215,13 +1323,13 @@ demonstration just before. To agree with them it is the first "x = c" of the las
 ## Applying them
 
 [`changes.diff`](changes.diff) is made against [the corrected file that was sent](../vol1-corrected-source/78050-src.htm).
-From the root of this repository, this writes a copy with all 274 entries applied:
+From the root of this repository, this writes a copy with all 288 entries applied:
 
 ```sh
 patch -o 78050-src-with-additions.htm errata/vol1-corrected-source/78050-src.htm errata/vol1-additions/changes.diff
 ```
 
 [`scripts/apply_report_to_source.py`](../../scripts/apply_report_to_source.py), run with `--with-additions` on
-Project Gutenberg's original 78050-src.htm, gives the same 2,349,427 bytes, with sha256
-`050c3dd3d0cf0fdcc25d660795b66a33813ffe25816ef500381103a76c443207`. That copy is not kept in this repository. None of
-the 165 lines is among the 107 the report changes, so the two sets can be applied in either order.
+Project Gutenberg's original 78050-src.htm, gives the same 2,349,429 bytes, with sha256
+`87fed385e9598021f4faa8a7cf58e3d7695ed47087c9d9bbb4d95f5e684dfcff`. That copy is not kept in this repository. None of
+the 179 lines is among the 107 the report changes, so the two sets can be applied in either order.

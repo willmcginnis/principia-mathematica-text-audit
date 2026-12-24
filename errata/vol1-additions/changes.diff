@@ -450,9 +450,49 @@
 @@ -31774 +31774 @@
 -Such relation will be called a <i>correlator</i> of
 +Such a relation will be called a <i>correlator</i> of
+@@ -32136 +32136 @@
+-[\text{*10·5.*33·11·111}] &\supset:(\exists R).\alpha=\hat{x}{(\exists y).xRy}:(\exists R).\beta=\hat{y}{(\exists x).xRy}:\\
++[\text{*10·5.*33·11·111}] &\supset:(\exists R).\alpha=\hat{x}\{(\exists y).xRy\}:(\exists R).\beta=\hat{y}\{(\exists x).xRy\}:\\
+@@ -32316 +32316 @@
+-<p class="nind"><b>*73·52.</b> \(\vdash:R\in 1\rightarrow \text{Cls}.\alpha\subset \text{Cls}ʻ\text{D}ʻR.\supset.(\breve{R})_{\in}ʻʻ\alpha\text{ sm }\alpha\)</p>
++<p class="nind"><b>*73·52.</b> \(\vdash:R\in 1\rightarrow \text{Cls}.\alpha\subset \text{Cl}ʻ\text{D}ʻR.\supset.(\breve{R})_{\in}ʻʻ\alpha\text{ sm }\alpha\)</p>
 @@ -32394 +32394 @@
 -\vdash.\text{*73·030}.&\supset\vdash:\text{Hp}.\supset.\text{D}ʻR\cap \text{D}ʻS=\Lambda.\text{ᗡ}ʻR\cap \text{ᗡ}ʻS=\Lambda.R,\,S\in 1\rightarrow 1.\\
 +\vdash.\text{*73·03}.&\supset\vdash:\text{Hp}.\supset.\text{D}ʻR\cap \text{D}ʻS=\Lambda.\text{ᗡ}ʻR\cap \text{ᗡ}ʻS=\Lambda.R,\,S\in 1\rightarrow 1.\\
+@@ -32441 +32441 @@
+-    \[\begin{align}\vdash:(\text{ᗡ}ʻR\subset \beta.\beta\subset \text{D}ʻR.\kappa = \hat{\alpha}(\alpha\subset \text{D}ʻR.\beta-\text{ᗡ}ʻR&\subset \alpha.\breve{R}ʻʻ\alpha\subset \alpha).\supset.\\
++    \[\begin{align}\vdash:\text{ᗡ}ʻR\subset \beta.\beta\subset \text{D}ʻR.\kappa = \hat{\alpha}(\alpha\subset \text{D}ʻR.\beta-\text{ᗡ}ʻR&\subset \alpha.\breve{R}ʻʻ\alpha\subset \alpha).\supset.\\
+@@ -32792 +32792 @@
+-&[\text{**74·161·24}]\end{align}\]</p>
++&[\text{*74·161·24}]\end{align}\]</p>
+@@ -32972,2 +32972,2 @@
+-\vdash.\text{*37·1.*33·131}.\supset\vdash:\text{Hp}.&\supset.y\in \text{ᗡ}ʻ{(Sʻʻ\beta)\upharpoonleft S}.\\
+-[\text{*72·241.*35·51}]& \supset.(\breve{S}\upharpoonright Sʻʻ\beta)ʻ\{(Sʻʻ\beta)\upharpoonleft S\}ʻy=y (&\qquad \text{(1)}\\
++\vdash.\text{*37·1.*33·131}.\supset\vdash:\text{Hp}.&\supset.y\in \text{ᗡ}ʻ\{(Sʻʻ\beta)\upharpoonleft S\}.\\
++[\text{*72·241.*35·51}]& \supset.(\breve{S}\upharpoonright Sʻʻ\beta)ʻ\{(Sʻʻ\beta)\upharpoonleft S\}ʻy=y &\qquad \text{(1)}\\
+@@ -33039 +33039 @@
+-<p class="nind"><b>*74·7.</b> \(\vdash:Q\in 1\rightarrow \text{Cls}.P\mid Q=Pʻ\mid Q.\supset.P\upharpoonright \text{D}ʻQ=Pʻ\upharpoonright \text{D}ʻQ\)</p>
++<p class="nind"><b>*74·7.</b> \(\vdash:Q\in 1\rightarrow \text{Cls}.P\mid Q=P'\mid Q.\supset.P\upharpoonright \text{D}ʻQ=P'\upharpoonright \text{D}ʻQ\)</p>
+@@ -33045 +33045 @@
+-\vdash.\text{*34·27}.\supset\vdash:\text{Hp}.&\supset.P\mid Q\mid \breve{Q}=Pʻ\mid Q\mid \breve{Q}.\\
++\vdash.\text{*34·27}.\supset\vdash:\text{Hp}.&\supset.P\mid Q\mid \breve{Q}=P'\mid Q\mid \breve{Q}.\\
+@@ -33168 +33168 @@
+-&(Q\Arrowvert \breve{R})\upharpoonright \lambda\in 1\rightarrow 1.(Q\Arrowvert \breve{R})\upharpoonright \lambda\in {(Q\Arrowvert \breve{R})ʻʻ\lambda}\overline{\text{ sm }}\lambda \quad[\text{*74·773}]\end{align}\]</p>
++&(Q\Arrowvert \breve{R})\upharpoonright \lambda\in 1\rightarrow 1.(Q\Arrowvert \breve{R})\upharpoonright \lambda\in \{(Q\Arrowvert \breve{R})ʻʻ\lambda\}\overline{\text{ sm }}\lambda \quad[\text{*74·773}]\end{align}\]</p>
+@@ -34389 +34389 @@
+-[\text{*35·31}]  & ={M\upharpoonright (\kappa\cup \lambda)}\upharpoonright -\lambda\\
++[\text{*35·31}]  & =\{M\upharpoonright (\kappa\cup \lambda)\}\upharpoonright -\lambda\\
+@@ -34527 +34527 @@
+-\vdash:\lambda\{(-\iotaʻ\Lambda)\upharpoonleft P_{\Delta}\}\alpha.\lambda{(-\iotaʻ\Lambda)\upharpoonleft P_{\Delta}}\beta.\\
++\vdash:\lambda\{(-\iotaʻ\Lambda)\upharpoonleft P_{\Delta}\}\alpha.\lambda\{(-\iotaʻ\Lambda)\upharpoonleft P_{\Delta}\}\beta.\\
+@@ -34576,2 +34576,2 @@
+-\vdash:\text{Hp}.\supset.M&=\dot{s}ʻ\breve{Q}\{(\exists w).w\in \iotaʻy\cup \iotaʻz.Q=(Mʻw)\downarrow w\}\\
+-[\text{*51·235}] &=\dot{s}ʻ\breve{Q}\{Q=(Mʻy)\downarrow y.\lor.Q=(Mʻz)\downarrow z\}\\
++\vdash:\text{Hp}.\supset.M&=\dot{s}ʻ\hat{Q}\{(\exists w).w\in \iotaʻy\cup \iotaʻz.Q=(Mʻw)\downarrow w\}\\
++[\text{*51·235}] &=\dot{s}ʻ\hat{Q}\{Q=(Mʻy)\downarrow y.\lor.Q=(Mʻz)\downarrow z\}\\
+@@ -34585 +34585 @@
+-<p>80·9·91 can be extended, by precisely similar proofs, to any finite
++<p>*80·9·91 can be extended, by precisely similar proofs, to any finite
 @@ -34843 +34843 @@
 -    \kappa.\supset.\text{D}ʻR-\overrightarrow{P}ʻy=\text{D}ʻR-\iotaʻ\overrightarrow{R}ʻy\)</p>
 +    \kappa.\supset.\text{D}ʻR-\overrightarrow{P}ʻy=\text{D}ʻR-\iotaʻRʻy\)</p>
