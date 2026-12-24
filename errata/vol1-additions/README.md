@@ -1032,8 +1032,8 @@ places on these pages where the ebook differs, in ✱64·21, ✱64·5, ✱65·15
 
 ### In ✱24 and ✱70 to ✱73 (entries 259 to 274)
 
-These came up in the work on the Lean formalization. Entry 259 is on p. 239, the page of entry 232. For the others,
-Claude read pp. 443 to 478 of the 1910 print in full beside the ebook's source: the rest of ✱70, ✱71, ✱72, and ✱73 as
+Entry 259 is on p. 239, the page of entry 232, and was already one of the 215 body rows. The others came up in the work
+on the Lean formalization. For them Claude read pp. 443 to 478 of the 1910 print in full beside the ebook's source: the rest of ✱70, ✱71, ✱72, and ✱73 as
 far as line (2) of the demonstration of ✱73·13. Six of the entries change a sign or brackets in the statement of a
 proposition: ✱71·01, ✱71·02, ✱71·03, ✱71·41, ✱72·27 and ✱72·61. Six are in the demonstrations of ✱70·51 and ✱70·6. Three
 correct the number of a proposition, and one adds a missing word. Claude read each line twice on the 1910 page image.
@@ -1156,6 +1156,9 @@ listed already: ✱70·461 to ✱70·62 and ✱72·25 are entries 77 to 84 of
 - **✱50·74, p. 355, the first line of *Dem.*, in the calculation numbered (1).** The ebook has "(R | I)" with a single
   bar, where the second edition (p. 339) has the double bar ‖, as the statement has. In the scan of the 1910 print one
   broken bar can be seen there, and only specks where a second one would be.
+- **✱72·26, p. 468: a row that is no difference.** One of the 215 body rows reads ✱62·52 in the demonstration, where
+  the ebook has ✱62·32. The digit is damaged in the scan of the 1910 print, but what is left is a 3. The second edition
+  (p. 446) has ✱62·32, and the step needs it.
 - **✱94·63, line (1).** The ebook has nothing between R and S with the subscript "po", where the second edition has
   the sign | for the relative product. In the scan of the 1910 print there is only a faint trace of that sign.
 - **Two slips of the 1910 print that the ebook puts right.** In the demonstration of ✱54·41 (p. 378) the print cites
@@ -1164,8 +1167,8 @@ listed already: ✱70·461 to ✱70·62 and ✱72·25 are entries 77 to 84 of
   first is one of the 215 body rows.
 - **Dots of scope, commas, full stops, typeface and layout.** Differences in these alone are not entries. The entries
   cover differences in mathematical signs and letters, in brackets, in the numbers of propositions and in the stars of
-  references, and also the stray "&" of entry 216 and the missing word of entry 274; some known differences of these
-  kinds are still to be entered. A star missing before a bold proposition number is left out here, although entry 2 of
+  references, and in words (so far only the missing "a" of entry 274), and also the stray "&" of entry 216; some known
+  differences of these kinds are still to be entered. A star missing before a bold proposition number is left out here, although entry 2 of
   the report corrected one, at ✱1·5. A star that stands for the raised point inside a number is an entry (259 and 271 in
   bold numbers), a full stop that stands for it is not. Examples of what is left out:
   - Stars of bold numbers: the ebook lacks the star before seven bold proposition numbers on p. 349.
