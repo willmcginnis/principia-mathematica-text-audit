@@ -1260,9 +1260,9 @@ the demonstration of ✱73·701 has entry 145.
 - **✱72·26, p. 468: a row that is no difference.** One of the 215 body rows reads ✱62·52 in the demonstration, where
   the ebook has ✱62·32. The digit is damaged in the scan of the 1910 print, but what is left is a 3. The second edition
   (p. 446) has ✱62·32, and the step needs it.
-- **✱73·14, p. 479: another such row.** It reads two dots after "≡" in the line of the demonstration that cites ✱4·73,
-  where the ebook has one. The scan of the 1910 print has one dot with a speck beside it, and the second edition
-  (p. 458) has one dot.
+- **✱73·14, p. 479: a dot-only row that is no difference.** One of the 74 rows of the body that differ only in dots
+  reads two dots after "≡" in the line of the demonstration that cites ✱4·73, where the ebook has one. The scan of the
+  1910 print has one dot with a speck beside it, and the second edition (p. 458) has one dot.
 - **✱94·63, line (1).** The ebook has nothing between R and S with the subscript "po", where the second edition has
   the sign | for the relative product. In the scan of the 1910 print there is only a faint trace of that sign.
 - **Three slips of the 1910 print that the ebook puts right.** In the demonstration of ✱54·41 (p. 378) the print cites
