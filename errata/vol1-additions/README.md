@@ -1033,8 +1033,8 @@ places on these pages where the ebook differs, in ✱64·21, ✱64·5, ✱65·15
 ### In ✱24 and ✱70 to ✱73 (entries 259 to 274)
 
 Entry 259 is on p. 239, the page of entry 232, and was already one of the 215 body rows. The others came up in the work
-on the Lean formalization. For them Claude read pp. 443 to 478 of the 1910 print in full beside the ebook's source: the rest of ✱70, ✱71, ✱72, and ✱73 as
-far as line (2) of the demonstration of ✱73·13. Six of the entries change a sign or brackets in the statement of a
+on the Lean formalization. For them Claude read pp. 443 to 478 of the 1910 print in full beside the ebook's source: the
+rest of ✱70, ✱71, ✱72, and ✱73 as far as line (2) of the demonstration of ✱73·13. Six of the entries change a sign or brackets in the statement of a
 proposition: ✱71·01, ✱71·02, ✱71·03, ✱71·41, ✱72·27 and ✱72·61. Six are in the demonstrations of ✱70·51 and ✱70·6. Three
 correct the number of a proposition, and one adds a missing word. Claude read each line twice on the 1910 page image.
 The second edition agrees with the 1910 print at all 16. In the scan of the 1910 print the sign of entry 270 is a thin,
@@ -1116,7 +1116,7 @@ The above proposition is used in <a href="#*72·62">*72·62</a>.
 <a href="#*72·62">*72·62</a> ==> *73·62
 (the ebook has no link target at *73·62, so the new reading has no link)
 
-274. Summary of *73, paragraph before *73·142, p. 477, HTML text (no image)
+274. Summary of *73, paragraph defining "correlator", p. 477, HTML text (no image)
 Such relation will be called a <i>correlator</i> of
 Such relation ==> Such a relation
 (the ebook leaves out the word "a")
@@ -1167,8 +1167,8 @@ listed already: ✱70·461 to ✱70·62 and ✱72·25 are entries 77 to 84 of
   first is one of the 215 body rows.
 - **Dots of scope, commas, full stops, typeface and layout.** Differences in these alone are not entries. The entries
   cover differences in mathematical signs and letters, in brackets, in the numbers of propositions and in the stars of
-  references, and in words (so far only the missing "a" of entry 274), and also the stray "&" of entry 216; some known
-  differences of these kinds are still to be entered. A star missing before a bold proposition number is left out here, although entry 2 of
+  references, and in words (among the transcription differences, so far only the missing "a" of entry 274), and also
+  the stray "&" of entry 216; some known differences of these kinds are still to be entered. A star missing before a bold proposition number is left out here, although entry 2 of
   the report corrected one, at ✱1·5. A star that stands for the raised point inside a number is an entry (259 and 271 in
   bold numbers), a full stop that stands for it is not. Examples of what is left out:
   - Stars of bold numbers: the ebook lacks the star before seven bold proposition numbers on p. 349.
