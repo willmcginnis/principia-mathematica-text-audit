@@ -39,6 +39,9 @@
 @@ -15093 +15093 @@
 -<b>*22·61.</b> \(\vdash:\alpha\subset\beta.\supset.\alpha\subset\beta\cup\gamma   \quad[\text{*22*44·58}]\)</p>
 +<b>*22·61.</b> \(\vdash:\alpha\subset\beta.\supset.\alpha\subset\beta\cup\gamma   \quad[\text{*22·44·58}]\)</p>
+@@ -16370 +16370 @@
+-which depends on <a href="#*23·351">*23·351</a>, which depends on <a href="#*10·251">*10·251</a>, which depends on
++which depends on *22·351, which depends on <a href="#*10·251">*10·251</a>, which depends on
 @@ -17173,2 +17173,2 @@
 -[\text{*31·131}] & \equiv.{\sim}{x(\text{Cnv}ʻP)y}.\\
 -[\text{*21·35}] & \equiv.x{\dot{-}(\text{Cnv}ʻP)}y &\qquad \text{(1)}\\
@@ -328,6 +331,76 @@
 @@ -27531 +27531 @@
 -<p class="nind"><b>*61·391.</b> \(\vdash:P,Q\in 2.\supset.\text{Rl}ʻ (P\unicode{x228d}Q)=\iotaʻ\dot{\Lambda}\cup \iotaʻ P\cup \iotaʻ Q\cup \iotaʻ (P\unicode{x228d}Q)\)</p>
 +<p class="nind"><b>*61·391.</b> \(\vdash:P,Q\in \dot{2}.\supset.\text{Rl}ʻ (P\unicode{x228d}Q)=\iotaʻ\dot{\Lambda}\cup \iotaʻ P\cup \iotaʻ Q\cup \iotaʻ (P\unicode{x228d}Q)\)</p>
+@@ -27587 +27587 @@
+-the new meaning "\(x\unicode{x03AD}\alpha\)," <i>i.e.</i> if we put
++the new meaning "\(x\in'\alpha\)," <i>i.e.</i> if we put
+@@ -27590,2 +27590,2 @@
+-&\unicode{x03AD} = \hat{x}\hat{\alpha}(x\in\alpha) \quad\text{Df},\\
+-\text{we have}\qquad &\vdash: x\unicode{x03AD}\alpha . \equiv . x\in\alpha.
++&\in' = \hat{x}\hat{\alpha}(x\in\alpha) \quad\text{Df},\\
++\text{we have}\qquad &\vdash: x\in'\alpha . \equiv . x\in\alpha.
+@@ -27786 +27786 @@
+-[\text{*34·1}]  &\qquad\qquad =\hat{x}{x(P\mid {\in})\beta}:\\
++[\text{*34·1}]  &\qquad\qquad =\hat{x}\{x(P\mid {\in})\beta\}:\\
+@@ -28251 +28251 @@
+-\vdash.\text{24·6}.  &\supset\vdash\colon\ldotp \alpha\subset t_{0}ʻ\beta.\supset:\alpha=t_{0}ʻ\beta.\lor.\exists !t_{0}ʻ\beta-\alpha &\qquad \text{(2)}\\
++\vdash.\text{*24·6}.  &\supset\vdash\colon\ldotp \alpha\subset t_{0}ʻ\beta.\supset:\alpha=t_{0}ʻ\beta.\lor.\exists !t_{0}ʻ\beta-\alpha &\qquad \text{(2)}\\
+@@ -28838 +28838 @@
+-\(t_{s}^{i}ʻ\alpha\) for \(\beta\), the above propositions give results
++\(t_{s'}^{i'}ʻ\alpha\) for \(\beta\), the above propositions give results
+@@ -28869 +28869 @@
+-<p class="nind"><b>*64·23.</b> \(\vdash.tʻR=tʻ\breve{s}ʻtʻR\)</p>
++<p class="nind"><b>*64·23.</b> \(\vdash.tʻR=tʻ\dot{s}ʻtʻR\)</p>
+@@ -28888,2 +28888,2 @@
+-[\text{*5·63}]   &\supset_{x}\colon\ldotp(\exists y).xQy\colon\ldotp\lor\colon\ldotp{\sim}(\exists y).xQy:(\exists y).{\sim}(xQy)\colon\ldotp\\
+-[\text{*3·26}]   &\supset_{x}\colon\ldotp(\exists y).xQy.\lor.{\sim}(\exists y).(xQy) &\qquad \text{(1)}\\
++[\text{*5·63}]   &\supset_{x}\colon\ldotp(\exists y).xQy\colon\ldotp\lor\colon\ldotp{\sim}(\exists y).xQy:(\exists y).{\sim}xQy\colon\ldotp\\
++[\text{*3·26}]   &\supset_{x}\colon\ldotp(\exists y).xQy.\lor.{\sim}(\exists y).xQy &\qquad \text{(1)}\\
+@@ -28942 +28942 @@
+-&\equiv.t^{22}ʻ\alpha=t^{22}ʻ\beta.\equiv.\alpha\in tʻ\beta.\equiv.tʻ\alpha=ʻ\beta\end{align}\]</p>
++&\equiv.t^{22}ʻ\alpha=t^{22}ʻ\beta.\equiv.\alpha\in tʻ\beta.\equiv.tʻ\alpha=tʻ\beta\end{align}\]</p>
+@@ -28965 +28965 @@
+-\vdash.\text{*64·11·313}.\supset\vdash:t_{11}ʻ\alpha=t_{22}ʻ\mu.&\equiv.t_{00}ʻ t_{1}ʻ\alpha=t_{00}ʻt_{2}ʻ\mu.\\
++\vdash.\text{*64·311·313}.\supset\vdash:t_{11}ʻ\alpha=t_{22}ʻ\mu.&\equiv.t_{00}ʻ t_{1}ʻ\alpha=t_{00}ʻt_{2}ʻ\mu.\\
+@@ -29095 +29095 @@
+-type of \(tʻx\). Thus <i>e.g.</i> "\(\Lambda_{x}\)" will be everything
++type of \(tʻx\). Thus <i>e.g.</i> "\(\text{V}_{x}\)" will be everything
+@@ -29098 +29098 @@
+-type, such as \(\Lambda\) or \(\dot{V}\), \(R_{x}\) will denote
++type, such as \(\dot{\Lambda}\) or \(\dot{V}\), \(R_{x}\) will denote
+@@ -29100 +29100 @@
+-\(x\); \(R_{x,y}\) will denote what \(R\) becomes when its domain and
++\(x\); \(R_{(x,y)}\) will denote what \(R\) becomes when its domain and
+@@ -29104 +29104 @@
+-meanings for \(R(x)\) and \(R_{x,y}\). Throughout this number, \(R\)
++meanings for \(R(x)\) and \(R(x_{y})\). Throughout this number, \(R\)
+@@ -29139 +29139 @@
+-\(tʻc x\cap 1\) is typically definite when \(x\) is given, whereas 1
++\(tʻx\cap 1\) is typically definite when \(x\) is given, whereas 1
+@@ -29216 +29216 @@
+-[\text{*35·102.(*65·11)}]                   \equiv.\alpha{\overrightarrow R\{_{(x_{y})}}\}w:\supset\vdash.\text{Prop}\\
++[\text{*35·102.(*65·11)}]                   \equiv.\alpha\{\overrightarrow{R}(x_{y})\}w:\supset\vdash.\text{Prop}\\
+@@ -29250 +29250 @@
+-[\text{*65·01)}]                  &=(Rʻʻ\mu)_{\beta} &\qquad \text{(2)}\\
++[\text{(*65·01)}]                  &=(Rʻʻ\mu)_{\beta} &\qquad \text{(2)}\\
+@@ -29548,7 +29548,7 @@
+-[\text{*70·12}]  &\equiv:(\exists R).\overrightarrow{R}ʻʻ\text{V}\subset\alpha\cup\iotaʻ\Lambda.\overleftarrow{R}ʻʻ\subset\beta\cup\iotaʻ\Lambda.Q=\text{Cnv}ʻR:\\
+-[\text{*32·24·241}]   &\equiv:(\exists R).(\text{gs}ʻ\text{Cnv}ʻR)ʻʻ\subset\alpha\cup\iotaʻ\Lambda.\\
+-&(\text{gs}ʻ\text{Cnv}ʻR)ʻʻ\subset\beta\cup\iotaʻ\Lambda.Q=\text{Cnv}ʻR:\\
+-[\text{*13·193}]      &\equiv:(\exists R).(\text{gs}ʻQ)ʻʻ\subset\alpha\cup\iotaʻ\Lambda.\\
+-&(\text{gs}ʻQ)ʻʻ\subset\beta\cup\iotaʻ\Lambda.Q=\text{Cnv}ʻR:\\
+-[\text{*32·23·231.*10·35}]&\equiv:\overleftarrow{Q}ʻʻ\subset\alpha\cup\iotaʻ\Lambda.\overrightarrow{Q}ʻʻ\subset\beta\cup\iotaʻ\Lambda:(\exists R).Q=\text{Cnv}ʻR:\\
+-[\text{*31·33.*10·24}]    &\equiv:\overleftarrow{Q}ʻʻ\subset\alpha\cup\iotaʻ\Lambda.\overrightarrow{Q}ʻʻ\subset\beta\cup\iotaʻ\Lambda:\\
++[\text{*70·12}]  &\equiv:(\exists R).\overrightarrow{R}ʻʻ\text{V}\subset\alpha\cup\iotaʻ\Lambda.\overleftarrow{R}ʻʻ\text{V}\subset\beta\cup\iotaʻ\Lambda.Q=\text{Cnv}ʻR:\\
++[\text{*32·24·241}]   &\equiv:(\exists R).(\text{gs}ʻ\text{Cnv}ʻR)ʻʻ\text{V}\subset\alpha\cup\iotaʻ\Lambda.\\
++&(\text{sg}ʻ\text{Cnv}ʻR)ʻʻ\text{V}\subset\beta\cup\iotaʻ\Lambda.Q=\text{Cnv}ʻR:\\
++[\text{*13·193}]      &\equiv:(\exists R).(\text{gs}ʻQ)ʻʻ\text{V}\subset\alpha\cup\iotaʻ\Lambda.\\
++&(\text{sg}ʻQ)ʻʻ\text{V}\subset\beta\cup\iotaʻ\Lambda.Q=\text{Cnv}ʻR:\\
++[\text{*32·23·231.*10·35}]&\equiv:\overleftarrow{Q}ʻʻ\text{V}\subset\alpha\cup\iotaʻ\Lambda.\overrightarrow{Q}ʻʻ\text{V}\subset\beta\cup\iotaʻ\Lambda:(\exists R).Q=\text{Cnv}ʻR:\\
++[\text{*31·33.*10·24}]    &\equiv:\overleftarrow{Q}ʻʻ\text{V}\subset\alpha\cup\iotaʻ\Lambda.\overrightarrow{Q}ʻʻ\text{V}\subset\beta\cup\iotaʻ\Lambda:\\
+@@ -29567 +29567 @@
+-\vdash.\text{*70·1}.&\supset\vdash\colon\text{Hp}.R\in\alpha\rightarrow\beta.\supset.\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\alpha\overleftarrow{R}ʻʻ\text{ᗡ}ʻRʻ\subset\beta.\alpha\subset\gamma.\beta\subset\delta.\\
++\vdash.\text{*70·1}.&\supset\vdash\colon\text{Hp}.R\in\alpha\rightarrow\beta.\supset.\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\subset\alpha.\overleftarrow{R}ʻʻ\text{D}ʻR\subset\beta.\alpha\subset\gamma.\beta\subset\delta.\\
 @@ -30243 +30243 @@
 -[\text{Fact}] &\supset:uRy.ySx.vRz.zSx.\supset.y=z.uRy.vRv.\\
 +[\text{Fact}] &\supset:uRy.ySx.vRz.zSx.\supset.y=z.uRy.vRz.\\
