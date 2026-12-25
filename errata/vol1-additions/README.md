@@ -1246,12 +1246,13 @@ the demonstration of ✱73·701 has entry 145.
 
 ### In the Summary of ✱30 and in ✱32 to ✱38 (entries 289 to 327)
 
-These were not found by comparing the ebook with the print sign by sign. An AI model read every demonstration in ✱30 to
-✱71 for lines that are false, for the most part in the ebook's text. Claude then read each line it named on the page
-image, to see whether the slip is the print's or the ebook's. Twenty-nine of the 39 entries are at places that reading
-named: some are false lines, the others are slips it noted on the way. The other ten, entries 289 to 295, 297, 300 and
-308, are in the same numbers. They were known from earlier readings or were seen on the same pages, and were checked
-together with the rest. The program that found entries 194 to 199 had found 28 of the 39 before.
+Most of these did not come from comparing the ebook with the print sign by sign. An AI model read every demonstration in
+✱30 to ✱71 for lines that are false, for the most part in the ebook's text. Claude then read each line it named on the
+page image, to see whether the slip is the print's or the ebook's. Twenty-nine of the 39 entries are at places that
+reading named: some are false lines, the others are slips it noted on the way. The other ten, entries 289 to 295, 297,
+300 and 308, are in the same numbers. They were known from earlier comparisons or were seen on the same pages, and were
+checked together with the rest. The program that found entries 194 to 199 had found 28 of the 39 before, 20 of them among
+the twenty-nine.
 
 Fourteen of the entries are in the statement of a proposition, two are in definitions, 15 are in demonstrations and
 eight are in paragraphs and remarks between the propositions. Claude read each line on the 1910 page image once in its
