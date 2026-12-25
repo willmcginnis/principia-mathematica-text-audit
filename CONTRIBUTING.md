@@ -49,7 +49,7 @@ No page outside CHANGELOG.md carries a date in a heading or in running text. A t
 correspondence table on [errata/vol1.md](errata/vol1.md), in a column headed "Measured", or as a source file's
 Last-Modified date alongside its byte size and SHA-256 digest. A page range, such as "pp. 1910-12", is not a date.
 A year alone, such as an edition's year, is not a date. When a page or section moves, links to it are
-updated; nothing is kept at the old place for older links.
+updated, and nothing stays behind where it was.
 [`scripts/doc_hygiene.py`](scripts/doc_hygiene.py) checks the pages for notes recording an edit, for dates outside
 those tables and for a principle stated away from its home without a link to it; it runs on every push and pull
 request.
