@@ -3,6 +3,24 @@
 @@ -1591 +1591 @@
 -other. This will be the case—so our axiom allow us to infer—if both
 +other. This will be the case—so our axiom allows us to infer—if both
+@@ -9594 +9594 @@
+-\vdash.\text{(1).*9·1.(*9·06)}. &\supset \vdash\colon\ldotp p\supset q.\supset :(\exists x):p\lor \phi x.\supset .q\lor \phi y &\qquad \text{(1)}\\
++\vdash.\text{(1).*9·1.(*9·06)}. &\supset \vdash\colon\ldotp p\supset q.\supset :(\exists x):p\lor \phi x.\supset .q\lor \phi y &\qquad \text{(2)}\\
+@@ -10775 +10775 @@
+-analogue of <a href="#*10·21">*10·21</a>. *11·33·34·341 are respectively the analogues of
++analogue of <a href="#*10·27">*10·27</a>. *11·33·34·341 are respectively the analogues of
+@@ -10859 +10859 @@
+-<b>*11·11.</b> If \(\phi(x,y)\) is true whatever possible arguments
++<b>*11·11.</b> If \(\phi(z,w)\) is true whatever possible arguments
+@@ -12654 +12654 @@
+-[\text{*4·3.*13·6.*11·11·341}] &\equiv:(\exists b,c):\psi x.\equiv_{x}.x=c:\phi x.\equiv_{x}.x=b:c=b:\\
++[\text{*4·3.*13·16.*11·11·341}] &\equiv:(\exists b,c):\psi x.\equiv_{x}.x=c:\phi x.\equiv_{x}.x=b:c=b:\\
+@@ -12673 +12673 @@
+-[\text{*3·27.*13·195}] &\supset\colon\ldotp a=({℩}x)(\phi x)\colon\colon \supset\vdash.\text{Prop}
++[\text{*3·27.*13·195}] &\supset\colon\ldotp a=({℩}x)(\psi x)\colon\colon \supset\vdash.\text{Prop}
+@@ -12718 +12718 @@
+-[\text{*13·195}] &\supset \colon\ldotp  \phi x . \equiv_{x} . x \equiv b &&\qquad \text{(1)}\\
++[\text{*13·195}] &\supset \colon\ldotp  \phi x . \equiv_{x} . x = b &&\qquad \text{(1)}\\
 @@ -13307 +13307 @@
 -\(\phi!\hat{z}\), which is defined whenever \(f\{\phi!\hat{z}\}\)
 +\(\psi\hat{z}\), which is defined whenever \(f\{\phi!\hat{z}\}\)
@@ -33,18 +51,75 @@
 @@ -13377 +13377 @@
 -"\(\hat{\alpha}\{(\exists\phi).\alpha=\hat{z}!(\phi!z)\}\)," wherever
 +"\(\hat{\alpha}\{(\exists\phi).\alpha=\hat{z}(\phi!z)\}\)," wherever
+@@ -14353 +14353 @@
+-<b>*21·3.</b> \(\vdash:x{\hat{x}\hat{y}\psi(x,y)}y.\equiv.\psi(x,y)\)</p>
++<b>*21·3.</b> \(\vdash:x\{\hat{x}\hat{y}\psi(x,y)\}y.\equiv.\psi(x,y)\)</p>
+@@ -14743 +14743 @@
+-<p>II <i>b</i>. in *24·26, namely "\(\vdash . a \cap \text{V} = \alpha\)"</p>
++<p>II <i>b</i>. in *24·26, namely "\(\vdash . \alpha \cap \text{V} = \alpha\)"</p>
+@@ -14745 +14745 @@
+-<p>III <i>a</i>. in *22·57, namely "\(\vdash . a \cup \beta = \beta \cup \alpha\)"</p>
++<p>III <i>a</i>. in *22·57, namely "\(\vdash . \alpha \cup \beta = \beta \cup \alpha\)"</p>
 @@ -15060 +15060 @@
 -[\text{*10*22}]      &\equiv\colon\ldotp(x)\colon\ldotp x\in\alpha.\supset.x\in\gamma:x\in\beta.\supset.x\in\gamma\colon\ldotp\\
 +[\text{*10·22}]      &\equiv\colon\ldotp(x)\colon\ldotp x\in\alpha.\supset.x\in\gamma:x\in\beta.\supset.x\in\gamma\colon\ldotp\\
 @@ -15093 +15093 @@
 -<b>*22·61.</b> \(\vdash:\alpha\subset\beta.\supset.\alpha\subset\beta\cup\gamma   \quad[\text{*22*44·58}]\)</p>
 +<b>*22·61.</b> \(\vdash:\alpha\subset\beta.\supset.\alpha\subset\beta\cup\gamma   \quad[\text{*22·44·58}]\)</p>
+@@ -15660 +15660 @@
+-\(\alpha\) or not-\(\alpha\)" (\(\alpha\cap - \alpha = \text{V})\).</p>
++\(\alpha\) or not-\(\alpha\)" (\(\alpha\cup - \alpha = \text{V})\).</p>
+@@ -15662,2 +15662,2 @@
+-<p class="nind"><b>*24·23·24·26·27</b> give the properties of \(\text{V}\) and
+-\(\Lambda\) with respect to addition and multiplication, namely:
++<p class="nind"><b>*24·23·24·26·27</b> give the properties of \(\Lambda\) and
++\(\text{V}\) with respect to addition and multiplication, namely:
+@@ -15720 +15720 @@
+-<p class="nind"><b>*24·03.</b> \(\exists!\alpha.=.(\exists x).x \in \alpha   \quad\text{Df} \quad\text{Df}\)</p>
++<p class="nind"><b>*24·03.</b> \(\exists!\alpha.=.(\exists x).x \in \alpha   \quad\text{Df}\)</p>
+@@ -15734 +15734 @@
+-&[\text{*24·01)}] &\equiv\colon\hat{z}(\phi z)=\text{V}\colon\ldotp\supset\vdash.\text{Prop}
++&[\text{(*24·01)}] &\equiv\colon\hat{z}(\phi z)=\text{V}\colon\ldotp\supset\vdash.\text{Prop}
+@@ -15769 +15769 @@
+-&[\text{*4·12}]  &\supset\vdash\colon x{\sim}\in\text{V}.\equiv.x\in\text{V}   \qquad \text{(1)}\\
++&[\text{*4·12}]  &\supset\vdash\colon x{\sim}\in\Lambda.\equiv.x\in\text{V}   \qquad \text{(1)}\\
+@@ -15871 +15871 @@
+-\vdash\colon\ldotp x \in \alpha.\supset.x \in \beta:&\equiv:{\sim}(x \in \alpha.x{\sim}\beta)\colon\\
++\vdash\colon\ldotp x \in \alpha.\supset.x \in \beta:&\equiv:{\sim}(x \in \alpha.x{\sim}\in\beta)\colon\\
+@@ -16080 +16080 @@
+-[\text{*24·411}]  \equiv.\alpha\subset\gamma\colon\supset\vdash.\text{Prop}
++[\text{*24·41}]  \equiv.\alpha\subset\gamma\colon\supset\vdash.\text{Prop}
+@@ -16106,4 +16106,4 @@
+-[\text{*22·68}] &=(\alpha\cap\gamma)\cup(\gamma\cap\beta)\cup(\alpha - \gamma)\cup(\gamma - \gamma)\\
+-[\text{*24·21}] &=(\alpha\cap\gamma)\cup(\gamma\cap\beta)\cup(\alpha - \gamma)\cup\Lambda\\
+-[\text{*24·24}]                 &=(\alpha\cap\gamma)\cup(\gamma\cap\beta)\cup(\alpha - \gamma)\\
+-[\text{*22·51·57}] &=(\alpha\cap\gamma)\cup(\alpha - \gamma)\cup(\beta\cap - \gamma).\supset\vdash.\text{Prop}
++[\text{*22·68}] &=(\alpha\cap\beta)\cup(\gamma\cap\beta)\cup(\alpha - \gamma)\cup(\gamma - \gamma)\\
++[\text{*24·21}] &=(\alpha\cap\beta)\cup(\gamma\cap\beta)\cup(\alpha - \gamma)\cup\Lambda\\
++[\text{*24·24}]                 &=(\alpha\cap\beta)\cup(\gamma\cap\beta)\cup(\alpha - \gamma)\\
++[\text{*22·51·57}] &=(\alpha\cap\beta)\cup(\alpha - \gamma)\cup(\beta\cap\gamma).\supset\vdash.\text{Prop}
+@@ -16190,3 +16190,3 @@
+-[\text{*3·47}]    &\supset\vdash\colon\xi\subset\alpha.\xi'\subset\alpha.\supset.\xi\cap\alpha=\xi.xi'\cap\alpha=\xi' &\qquad \text{(3)}\\
+-\vdash.\text{*22·48}.  &\supset\vdash\colon\eta\subset\beta.\supset.\eta\cap\alpha\supset\alpha\cap\beta\colon\\
+-[\text{*22·55}]   &\supset\vdash\colon\eta\subset\beta.\alpha\cap\beta=\lor.\supset.\eta\cap\alpha\subset\Lambda\\
++[\text{*3·47}]    &\supset\vdash\colon\xi\subset\alpha.\xi'\subset\alpha.\supset.\xi\cap\alpha=\xi.\xi'\cap\alpha=\xi' &\qquad \text{(3)}\\
++\vdash.\text{*22·48}.  &\supset\vdash\colon\eta\subset\beta.\supset.\eta\cap\alpha\subset\alpha\cap\beta\colon\\
++[\text{*22·55}]   &\supset\vdash\colon\eta\subset\beta.\alpha\cap\beta=\Lambda.\supset.\eta\cap\alpha\subset\Lambda\\
+@@ -16199 +16199 @@
+-\vdash.\text{(2).(6).(7)}.&\supset\vdash\colon\ldotp\text{Hp}\colon\xi\cup\eta=\xi'\cup\eta'.\supset.\xi=\xi' &\qquad \text{(8)}\\
++\vdash.\text{(2).(6).(7)}.&\supset\vdash\colon\ldotp\text{Hp}.\supset\colon\xi\cup\eta=\xi'\cup\eta'.\supset.\xi=\xi' &\qquad \text{(8)}\\
+@@ -16296 +16296 @@
+-\vdash.\text{*22·84.*24·17}. \supset\vdash\colon\text{Hp}.&\supset.- \beta\cup - \gamma=\lor.\\
++\vdash.\text{*22·84.*24·17}. \supset\vdash\colon\text{Hp}.&\supset.- \beta\cup - \gamma=\text{V}.\\
 @@ -16349 +16349 @@
 -<p class="nind"><b>*24*51</b>. \(\vdash\colon{\sim}\exists!\alpha.\equiv.\alpha=\Lambda\)</p>
 +<p class="nind"><b>*24·51</b>. \(\vdash\colon{\sim}\exists!\alpha.\equiv.\alpha=\Lambda\)</p>
 @@ -16370 +16370 @@
 -which depends on <a href="#*23·351">*23·351</a>, which depends on <a href="#*10·251">*10·251</a>, which depends on
 +which depends on *22·351, which depends on <a href="#*10·251">*10·251</a>, which depends on
+@@ -16422 +16422 @@
+-\vdash.\text{*22·41.Transp}.    &\supset\vdash\colon\ldotp\text{Hp}.\supset:\alpha\neq\beta.\supset.{\sim}(\beta\supset\alpha).\\
++\vdash.\text{*22·41.Transp}.    &\supset\vdash\colon\ldotp\text{Hp}.\supset:\alpha\neq\beta.\supset.{\sim}(\beta\subset\alpha).\\
 @@ -16812,3 +16812,3 @@
 -<p>In the hypothesis, \(\exists!Rʻy\) might be replaced by
 -\(\exists!Rʻz\), but one or other of them is essential. For, by <a href="#*14·21">*14·21</a>,
@@ -609,21 +684,242 @@
 @@ -34585 +34585 @@
 -<p>80·9·91 can be extended, by precisely similar proofs, to any finite
 +<p>*80·9·91 can be extended, by precisely similar proofs, to any finite
+@@ -34686 +34686 @@
+-[\text{*30·32.*3·11}] &\supset.xR(\breve{R}ʻx).\\
++[\text{*30·32.*31·11}] &\supset.xR(\breve{R}ʻx).\\
 @@ -34843 +34843 @@
 -    \kappa.\supset.\text{D}ʻR-\overrightarrow{P}ʻy=\text{D}ʻR-\iotaʻ\overrightarrow{R}ʻy\)</p>
 +    \kappa.\supset.\text{D}ʻR-\overrightarrow{P}ʻy=\text{D}ʻR-\iotaʻRʻy\)</p>
+@@ -34903 +34903 @@
+-[\text{*24·41}]  &\qquad\qquad\quad = \mu   &\qquad \text{(2)}\\
++[\text{*24·41}]  &\qquad\qquad\quad = \mu   &\qquad \text{(3)}\\
+@@ -35007 +35007 @@
+-\vdash.\text{35·441·65}.&\supset\vdash:\text{Hp}.\supset.Q\upharpoonright \lambda\in 1\rightarrow \text{Cls}.Q\upharpoonright \lambda\unicode{x2abd}Q.\text{ᗡ}ʻ(Q\upharpoonright \lambda)=\lambda.\\
++\vdash.\text{*35·441·65}.&\supset\vdash:\text{Hp}.\supset.Q\upharpoonright \lambda\in 1\rightarrow \text{Cls}.Q\upharpoonright \lambda\unicode{x2abd}Q.\text{ᗡ}ʻ(Q\upharpoonright \lambda)=\lambda.\\
+@@ -35233 +35233 @@
+-<p>The following propositions (*82·4·41·411·42) are lemmas for <a href="#*82·43">*83·43</a>,
++<p>The following propositions (*82·4·41·411·42) are lemmas for <a href="#*82·43">*82·43</a>,
+@@ -35427 +35427 @@
+-<p>We have next a set of propositions (<a href="#*83·5">*83·5</a>—<a href="#*83·58">*·58</a>) on changing the
++<p>We have next a set of propositions (<a href="#*83·5">*83·5</a>—<a href="#*83·58">·58</a>) on changing the
+@@ -35556 +35556 @@
+-[\text{*35·65}] &\supset\vdash.\iotaʻʻ\alpha=\text{ᗡ}ʻ(\breve{\iota}\upharpoonright ʻʻ\alpha) &\qquad \text{(3)}\\
++[\text{*35·65}] &\supset\vdash.\iotaʻʻ\alpha=\text{ᗡ}ʻ(\breve{\iota}\upharpoonright \iotaʻʻ\alpha) &\qquad \text{(3)}\\
+@@ -35610 +35610 @@
+-<p class="nind"><b>*83·52.</b> \(\vdash:R\in {\in}_{\Delta}ʻ\kappa.\alpha\in \kappa.x\in \alpha.\supset.{R\dot{-}(Rʻ\alpha)\downarrow \alpha}\unicode{x228d}x\downarrow \alpha\in {\in}_{\Delta}ʻ\kappa
++<p class="nind"><b>*83·52.</b> \(\vdash:R\in {\in}_{\Delta}ʻ\kappa.\alpha\in \kappa.x\in \alpha.\supset.\{R\dot{-}(Rʻ\alpha)\downarrow \alpha\}\unicode{x228d}x\downarrow \alpha\in {\in}_{\Delta}ʻ\kappa
+@@ -35914,2 +35914,2 @@
+-[\text{*24·481}] &\supset:\mu\cup sʻ\lambda=u\cup sʻ\lambda.\equiv.\mu=\nu:\\
+-[\text{*38·11}]  &\supset:(\cup sʻ\lambda)ʻ\mu=(\cup sʻ\lambda)ʻu.\equiv.\mu=\nu &\qquad \text{(2)}\\
++[\text{*24·481}] &\supset:\mu\cup sʻ\lambda=\nu\cup sʻ\lambda.\equiv.\mu=\nu:\\
++[\text{*38·11}]  &\supset:(\cup sʻ\lambda)ʻ\mu=(\cup sʻ\lambda)ʻ\nu.\equiv.\mu=\nu &\qquad \text{(2)}\\
+@@ -35958 +35958 @@
+-<p>*83·9·904 leads to an inductive proof (to be given later) of
++<p>*83·9·904 lead to an inductive proof (to be given later) of
+@@ -36412 +36412 @@
+-<p class="nind"><b><a id="*84·5">*84·5</a>.</b> \(\vdash:R\in \text{Cls}\rightarrow 1.\supset.\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\in \text{Cls}^{2}\,\text{excl}\)</p>
++<p class="nind"><b><a id="*84·5">*84·5</a>.</b> \(\vdash:R\in \text{Cls}\rightarrow 1.\supset.\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\in \text{Cls ex}^{2}\,\text{excl}\)</p>
+@@ -36425 +36425 @@
+-[\text{*84·134}]  &\supset\colon\ldotp \overrightarrow{R}ʻʻ\text{ᗡ}ʻR\in \text{Cls}^{2}\,\text{excl}\colon\colon \supset\vdash.\text{Prop}
++[\text{*84·134}]  &\supset\colon\ldotp \overrightarrow{R}ʻʻ\text{ᗡ}ʻR\in \text{Cls ex}^{2}\,\text{excl}\colon\colon \supset\vdash.\text{Prop}
+@@ -36431 +36431 @@
+-\(\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\in\text{Cls}^{2}\,\text{excl}\)
++\(\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\in\text{Cls ex}^{2}\,\text{excl}\)
+@@ -36439 +36439 @@
+-\(\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\in \text{Cls}^{2}\,\text{excl}\).</p>
++\(\overrightarrow{R}ʻʻ\text{ᗡ}ʻR\in \text{Cls ex}^{2}\,\text{excl}\).</p>
+@@ -36459 +36459 @@
+-<p class="nind"><b>*84·52.</b> \(\vdash:R\upharpoonright \kappa\in \text{Cls}\rightarrow 1.\kappa\subset \text{ᗡ}ʻR.\supset.\overrightarrow{R}ʻʻ\kappa\in \text{Cls}^{2}\,\text{excl}\)</p>
++<p class="nind"><b>*84·52.</b> \(\vdash:R\upharpoonright \kappa\in \text{Cls}\rightarrow 1.\kappa\subset \text{ᗡ}ʻR.\supset.\overrightarrow{R}ʻʻ\kappa\in \text{Cls ex}^{2}\,\text{excl}\)</p>
+@@ -36691 +36691 @@
+-<p class="nind"><b>*85·53.</b> \(\vdash.P_{\Delta}ʻ\alpha=\breve{s}ʻʻDʻʻ{\in}_{\Delta}ʻP\unicode{x21A7}ʻʻ\alpha\)</p>
++<p class="nind"><b>*85·53.</b> \(\vdash.P_{\Delta}ʻ\alpha=\dot{s}ʻʻDʻʻ{\in}_{\Delta}ʻP\unicode{x21A7}ʻʻ\alpha\)</p>
+@@ -36702 +36702 @@
+-    \(\vdash.{\in}\unicode{x21A7}ʻʻ\kappa\in\text{Cls}^{2}\text{excl}.{\in}_{\Delta}ʻ\kappa=\breve{s}ʻʻ\text{D}ʻʻ{\in}_{\Delta}ʻ{\in}\unicode{x21A7}ʻʻ\kappa.{\in}_{\Delta}ʻ\kappa\text{
++    \(\vdash.{\in}\unicode{x21A7}ʻʻ\kappa\in\text{Cls}^{2}\text{excl}.{\in}_{\Delta}ʻ\kappa=\dot{s}ʻʻ\text{D}ʻʻ{\in}_{\Delta}ʻ{\in}\unicode{x21A7}ʻʻ\kappa.{\in}_{\Delta}ʻ\kappa\text{
+@@ -36903 +36903 @@
+-[\text{*41·44}]                &\supset:\text{ᗡ}ʻ\dot{s}\text{D}ʻX=sʻ\kappa\colon\ldotp\supset\vdash.\text{Prop}
++[\text{*41·44}]                &\supset:\text{ᗡ}ʻ\dot{s}ʻ\text{D}ʻX=sʻ\kappa\colon\ldotp\supset\vdash.\text{Prop}
+@@ -36966 +36966 @@
+-\text{Similarly}  &\supset\vdash\colon\ldotp\text{Hp(2)}.\supset:z\in\alpha.\supset_{z}.Nʻz\unicode{x2abd}Mʻz &\qquad \text{(4)}\\
++\text{Similarly}  &\vdash\colon\ldotp\text{Hp(2)}.\supset:z\in\alpha.\supset_{z}.Nʻz\unicode{x2abd}Mʻz &\qquad \text{(4)}\\
+@@ -36989 +36989 @@
+-&M,N\in P_{\Delta}ʻ\alpha .\dot{s}\text{D}ʻ M=\dot{s}ʻ \text{D}ʻ N.\supset .M=N \quad[\text{*41·43.*33·32.*85·31}]\end{align}\]</p>
++&M,N\in P_{\Delta}ʻ\alpha .\dot{s}ʻ \text{D}ʻ M=\dot{s}ʻ \text{D}ʻ N.\supset .M=N \quad[\text{*41·43.*33·32.*85·31}]\end{align}\]</p>
+@@ -37070 +37070 @@
+-\vdash.\text{*53·11·32}.&\supset\vdash.sʻ(\iotaʻ\kappa\cup\iotaʻ\lambda)=\kappa\cup\lambda.{\in}_{\Delta}ʻʻ(\iotaʻ\kappa\cup\iotaʻ\lambda)=(\iotaʻ{\in}_{\Delta}ʻ\kappa\cup\iotaʻ{\in}_{\Delta}ʻ\lambda  &\qquad \text{(3)}\\
++\vdash.\text{*53·11·32}.&\supset\vdash.sʻ(\iotaʻ\kappa\cup\iotaʻ\lambda)=\kappa\cup\lambda.{\in}_{\Delta}ʻʻ(\iotaʻ\kappa\cup\iotaʻ\lambda)=\iotaʻ{\in}_{\Delta}ʻ\kappa\cup\iotaʻ{\in}_{\Delta}ʻ\lambda  &\qquad \text{(3)}\\
+@@ -37099 +37099 @@
+-<p class="nind"><b>*85·51.</b> \(\vdash .P_{\Delta}ʻ\iotaʻx=\downarrow xʻʻ\overrightarrow{P}ʻ x=P \unicode{x21A7} \quad[\text{*80·45.(*85·5)}]\)</p>
++<p class="nind"><b>*85·51.</b> \(\vdash .P_{\Delta}ʻ\iotaʻx=\downarrow xʻʻ\overrightarrow{P}ʻ x=P \unicode{x21A7} x \quad[\text{*80·45.(*85·5)}]\)</p>
+@@ -37294 +37294 @@
+-&\beta\in\lambda.\supset_{\beta}.(\breve{s}ʻ\text{D}ʻR)\upharpoonright \beta=RʻTʻ\beta\end{align}\]</p>
++&\beta\in\lambda.\supset_{\beta}.(\dot{s}ʻ\text{D}ʻR)\upharpoonright \beta=RʻTʻ\beta\end{align}\]</p>
+@@ -37300 +37300 @@
+-\vdash.\text{*14·21}.   &\supset\vdash\colon\ldotp \text{Hp}.\supset:\beta\in\lambda.\supset.\exists!Tʻ\beta: &\qquad \text{(1)}\\
++\vdash.\text{*14·21}.   &\supset\vdash\colon\ldotp \text{Hp}.\supset:\beta\in\lambda.\supset.\text{E}!Tʻ\beta: &\qquad \text{(1)}\\
+@@ -37303,7 +37303,7 @@
+-\vdash.\text{(1).*83·22}.&\supset\vdash\colon\ldotp \text{Hp}.\supset:\beta\in\lambda.\supset.\exists!RʻTʻ\beta.\\
+-[\text{*33·43.*41·13}]           &\supset.RʻTʻ\beta\unicode{x2abd}\breve{s}ʻDʻR.\\
+-[\text{*35·461}]                 &\supset.(RʻTʻ\beta)\upharpoonright \beta \upharpoonright (\breve{s}ʻDʻR)\upharpoonright \beta.\\
+-[\text{(3)}]                     &\supset.RʻTʻ\beta\unicode{x2abd}(\breve{s}ʻ\text{D}ʻR)\upharpoonright \beta &\qquad \text{(4)}\\
+-\vdash.\text{(1).*37·6.*83·23}.&\supset\vdash\colon\ldotp \text{Hp}.\supset:DʻR=\breve{M}\{(\exists \gamma).\gamma\in\lambda.M=RʻTʻ\gamma\}:\\
+-[\text{*41·11.*13·195}]         &\supset:x(\breve{s}ʻ\text{D}ʻR)y.\equiv.(\exists \gamma).\gamma\in\lambda.x(RʻTʻ\gamma)y:\\
+-[\text{*35·101}]     &\supset:x{(\breve{s}ʻ\text{D}ʻR)\upharpoonright \beta}y.\equiv.(\exists \gamma).\gamma\in\lambda.x(RʻTʻ\gamma)y.y\in\beta &\qquad \text{(5)}\\
++\vdash.\text{(1).*83·22}.&\supset\vdash\colon\ldotp \text{Hp}.\supset:\beta\in\lambda.\supset.\text{E}!RʻTʻ\beta.\\
++[\text{*33·43.*41·13}]           &\supset.RʻTʻ\beta\unicode{x2abd}\dot{s}ʻDʻR.\\
++[\text{*35·461}]                 &\supset.(RʻTʻ\beta)\upharpoonright \beta \unicode{x2abd} (\dot{s}ʻDʻR)\upharpoonright \beta.\\
++[\text{(3)}]                     &\supset.RʻTʻ\beta\unicode{x2abd}(\dot{s}ʻ\text{D}ʻR)\upharpoonright \beta &\qquad \text{(4)}\\
++\vdash.\text{(1).*37·6.*83·23}.&\supset\vdash\colon\ldotp \text{Hp}.\supset:DʻR=\hat{M}\{(\exists \gamma).\gamma\in\lambda.M=RʻTʻ\gamma\}:\\
++[\text{*41·11.*13·195}]         &\supset:x(\dot{s}ʻ\text{D}ʻR)y.\equiv.(\exists \gamma).\gamma\in\lambda.x(RʻTʻ\gamma)y:\\
++[\text{*35·101}]     &\supset:x\{(\dot{s}ʻ\text{D}ʻR)\upharpoonright \beta\}y.\equiv.(\exists \gamma).\gamma\in\lambda.x(RʻTʻ\gamma)y.y\in\beta &\qquad \text{(5)}\\
+@@ -37314 +37314 @@
+-&x{(\breve{s}ʻ\text{D}ʻR)\upharpoonright \beta}y.\equiv.(\exists \gamma).\beta,\gamma\in\lambda.x(RʻTʻ\gamma)y.y\in\beta.y\in\gamma.\\
++&x\{(\dot{s}ʻ\text{D}ʻR)\upharpoonright \beta\}y.\equiv.(\exists \gamma).\beta,\gamma\in\lambda.x(RʻTʻ\gamma)y.y\in\beta.y\in\gamma.\\
+@@ -37357 +37357 @@
+-&(P).\exists!P_{\Delta}ʻ\text{ᗡ}ʻ\\
++&(P).\exists!P_{\Delta}ʻ\text{ᗡ}ʻP\\
+@@ -37383 +37383 @@
+-\text{Rel Mult}=\breve{P}\{\exists!P_{\Delta}ʻ\text{ᗡ}ʻP\} \quad\text{Df}.
++\text{Rel Mult}=\hat{P}\{\exists!P_{\Delta}ʻ\text{ᗡ}ʻP\} \quad\text{Df}.
+@@ -37389 +37389 @@
+-\text{Cls}^{2} \text{Mult}=\breve{\kappa}\{\exists!{\in}_{\Delta}ʻ\kappa\} \quad\text{Df}.
++\text{Cls}^{2} \text{Mult}=\hat{\kappa}\{\exists!{\in}_{\Delta}ʻ\kappa\} \quad\text{Df}.
+@@ -37473 +37473 @@
+-\vdash\colon\ldotp\lambda \subset \text{ᗡ}ʻP\ldotp \supset _{\lambda }.\supset. \exists !P_{\Delta }ʻ\lambda :\supset \ldotp \exists !P_{\Delta }ʻ\text{ᗡ}ʻP\ldotp\\
++\vdash\colon\ldotp\lambda \subset \text{ᗡ}ʻP\ldotp \supset _{\lambda }. \exists !P_{\Delta }ʻ\lambda :\supset \ldotp \exists !P_{\Delta }ʻ\text{ᗡ}ʻP\ldotp\\
+@@ -37585,2 +37585,2 @@
+-\vdash.\text{*88·26.*5·74}.\supset\vdash\colon\colon &\kappa\in \text{Cls}^{2}\,\text{excl}.\supset_{\kappa}.\kappa\in \text{Cls}^{2}\,\text{Mult}:\equiv\colon\ldotp \\
+-&\kappa\in \text{Cls}^{2}\,\text{excl}.\supset_{\kappa}:(\exists \mu):\alpha\in \kappa.\supset_{\alpha}.\mu\cap \alpha\in 1\colon\ldotp \\
++\vdash.\text{*88·26.*5·74}.\supset\vdash\colon\colon &\kappa\in \text{Cls ex}^{2}\,\text{excl}.\supset_{\kappa}.\kappa\in \text{Cls}^{2}\,\text{Mult}:\equiv\colon\ldotp \\
++&\kappa\in \text{Cls ex}^{2}\,\text{excl}.\supset_{\kappa}:(\exists \mu):\alpha\in \kappa.\supset_{\alpha}.\mu\cap \alpha\in 1\colon\ldotp \\
+@@ -37605,2 +37605,2 @@
+-[\text{*84·13}] &\supset\vdash:\kappa\in \text{Cls}^{2}\,\text{excl}.\supset.\kappa\subset\text{Cl ex}ʻsʻ\kappa &\qquad \text{(2)}\\
+-\vdash.\text{(2).*80·6}.&\supset\vdash:\kappa\in \text{Cls}^{2}\,\text{excl}.R\in {\in}_{\Delta}ʻ\text{Cl ex}ʻsʻ\kappa.\supset.R\upharpoonright \kappa\in \in _{\Delta}ʻ\kappa
++[\text{*84·13}] &\supset\vdash:\kappa\in \text{Cls ex}^{2}\,\text{excl}.\supset.\kappa\subset\text{Cl ex}ʻsʻ\kappa &\qquad \text{(2)}\\
++\vdash.\text{(2).*80·6}.&\supset\vdash:\kappa\in \text{Cls ex}^{2}\,\text{excl}.R\in {\in}_{\Delta}ʻ\text{Cl ex}ʻsʻ\kappa.\supset.R\upharpoonright \kappa\in \in _{\Delta}ʻ\kappa
+@@ -37608 +37608 @@
+-\vdash.\text{(3).*10·11·28·35}.&\supset\vdash:\kappa\in \text{Cls}^{2}\,\text{excl}.\exists !{\in}_{\Delta}ʻ\text{Cl ex}ʻsʻ\kappa.\supset_{\kappa}.\exists
++\vdash.\text{(3).*10·11·28·35}.&\supset\vdash:\kappa\in \text{Cls ex}^{2}\,\text{excl}.\exists !{\in}_{\Delta}ʻ\text{Cl ex}ʻsʻ\kappa.\supset_{\kappa}.\exists
+@@ -37610 +37610 @@
+-[\text{*10·1}]\supset\vdash\colon\ldotp (\alpha).\exists !{\in}_{\Delta}ʻ\text{Cl ex}ʻ\alpha.&\supset:\kappa\in \text{Cls}^{2}\,\text{excl}.\supset_{\kappa}.\exists
++[\text{*10·1}]\supset\vdash\colon\ldotp (\alpha).\exists !{\in}_{\Delta}ʻ\text{Cl ex}ʻ\alpha.&\supset:\kappa\in \text{Cls ex}^{2}\,\text{excl}.\supset_{\kappa}.\exists
+@@ -37629 +37629 @@
+-& \kappa\in \text{Cls}^{2}\,\text{excl}.\supset.\in \upharpoonright \kappa\in \text{Rel Mult}.\\
++& \kappa\in \text{Cls ex}^{2}\,\text{excl}.\supset.\in \upharpoonright \kappa\in \text{Rel Mult}.\\
+@@ -37648 +37648 @@
+-\vdash.\text{(2).*84·13.*85·55}.&\supset\vdash.P\unicode{x21A7}ʻʻ\text{ᗡ}ʻP\in \text{Cls}^{2}\,\text{excl}.\\
++\vdash.\text{(2).*84·13.*85·55}.&\supset\vdash.P\unicode{x21A7}ʻʻ\text{ᗡ}ʻP\in \text{Cls ex}^{2}\,\text{excl}.\\
+@@ -37815 +37815 @@
+-\vdash.\text{*21·3.*10·281.*33·131}.&\supset\vdash\colon\ldotp P=\hat{x}\hat{\alpha}{x\in \text{ᗡ}ʻR.\alpha=\overrightarrow{R}ʻx\cup \iotaʻx}.\supset:\\
++\vdash.\text{*21·3.*10·281.*33·131}.&\supset\vdash\colon\ldotp P=\hat{x}\hat{\alpha}\{x\in \text{ᗡ}ʻR.\alpha=\overrightarrow{R}ʻx\cup \iotaʻx\}.\supset:\\
+@@ -37817 +37817 @@
+-\vdash.\text{(1).*88·45}.&\supset\vdash:\text{Hp}.\supset.\hat{x}\hat{\alpha}{x\in \text{ᗡ}ʻR.\alpha=\overrightarrow{R}ʻx\cup \iotaʻx}\in {\in}_{\Delta}ʻ\lambda.\\
++\vdash.\text{(1).*88·45}.&\supset\vdash:\text{Hp}.\supset.\hat{x}\hat{\alpha}\{x\in \text{ᗡ}ʻR.\alpha=\overrightarrow{R}ʻx\cup \iotaʻx\}\in {\in}_{\Delta}ʻ\lambda.\\
 @@ -38177 +38177 @@
 -\text{and} &pʻ\text{ᗡ}ʻʻ\text{Pot}ʻ(R\mid S)\text{ sm } pʻ\text{ᗡ}ʻʻ(S\mid R).
 +\text{and} &pʻ\text{ᗡ}ʻʻ\text{Pot}ʻ(R\mid S)\text{ sm } pʻ\text{ᗡ}ʻʻ\text{Pot}ʻ(S\mid R).
+@@ -38564 +38564 @@
+-<p class="nind"><b>*90·163</b> \(\vdash \ldotp \breve{R}ʻʻ\overleftarrow{R}_{\unicode{x2217}}ʻx\subset \overleftarrow{R}_{\unicode{x2217}}ʻx \quad[\text{*37·301.·32·19.*90·16}]\)</p>
++<p class="nind"><b>*90·163</b> \(\vdash \ldotp \breve{R}ʻʻ\overleftarrow{R}_{\unicode{x2217}}ʻx\subset \overleftarrow{R}_{\unicode{x2217}}ʻx \quad[\text{*37·301.*32·19.*90·16}]\)</p>
+@@ -39187 +39187 @@
+-\vdash. \text{*91·2.(*91·04)}. \supset \vdash \ldotp \text{Potid}ʻR&=\iota ʻ(I\upharpoonright CʻR)\cup \overrightarrow{R}_{\text{ts}}ʻ\{(I\upharpoonright CʻR)\mid R\}\\
++\vdash. \text{*91·22.(*91·04)}. \supset \vdash \ldotp \text{Potid}ʻR&=\iota ʻ(I\upharpoonright CʻR)\cup \overrightarrow{R}_{\text{ts}}ʻ\{(I\upharpoonright CʻR)\mid R\}\\
+@@ -39222 +39222 @@
+-\(\mu\) for \(\hat{S}{(Q\mid S)R_{\text{ts}}(Q\mid P)},\) (1) becomes
++\(\mu\) for \(\hat{S}\{(Q\mid S)R_{\text{ts}}(Q\mid P)\},\) (1) becomes
+@@ -39309 +39309 @@
+-\vdash.\text{(1).(2).*91·17}\, \frac{\text{D}ʻS\subset \text{D}ʻR.\text{ᗡ}ʻS\subset \text{ᗡ}ʻR}{\phi S} .\supset\vdash.\text{Prop}
++\vdash.\text{(1).(2).*91·171}\, \frac{\text{D}ʻS\subset \text{D}ʻR.\text{ᗡ}ʻS\subset \text{ᗡ}ʻR}{\phi S} .\supset\vdash.\text{Prop}
+@@ -39640 +39640 @@
+-[\text{*43·421}]  &\unicode{x2abd}(\dot{s}ʻ\mid Rʻʻ\text{Potid}ʻR\\
++[\text{*43·421}]  &\unicode{x2abd}\dot{s}ʻ\mid Rʻʻ\text{Potid}ʻR\\
+@@ -39642 +39642 @@
+-[\text{(*91·05}] &\unicode{x2abd}R_{\text{po}}.\supset\vdash.\text{Prop}
++[\text{(*91·05)}] &\unicode{x2abd}R_{\text{po}}.\supset\vdash.\text{Prop}
+@@ -39803 +39803 @@
+-\vdash.\text{*91·343}. &\supset\vdash\colon\ldotp Q\in \text{Pot}ʻR.\supset:S\in \text{Pot}ʻR.\supset_{S}\mid Q\in \text{Pot}ʻR &\qquad \text{(2)}\\
++\vdash.\text{*91·343}. &\supset\vdash\colon\ldotp Q\in \text{Pot}ʻR.\supset:S\in \text{Pot}ʻR.\supset_{S}.S\mid Q\in \text{Pot}ʻR &\qquad \text{(2)}\\
+@@ -40250 +40250 @@
+-<p class="nind"><b>*92·191.</b> \[\begin{align}\vdash:R\in \text{Cls}\rightarrow 1.\text{D}ʻR\subset \text{ᗡ}ʻR.P\mid Q &\in \text{Potid}ʻR.\supset:\\
++<p class="nind"><b>*92·191.</b> \[\begin{align}\vdash:R\in \text{Cls}\rightarrow 1.\text{D}ʻR\subset \text{ᗡ}ʻR.P,\,Q &\in \text{Potid}ʻR.\supset:\\
 @@ -40607 +40607 @@
 -<p class="nind"><b><a id="*93·12">*92·12</a>.</b> \(\vdash.\overrightarrow{B}ʻ\breve{P}=\text{ᗡ}ʻP-\text{D}ʻP=CʻP-\text{D}ʻP \quad[\text{*93·101·103.*33·2·21·22}]\)</p>
 +<p class="nind"><b><a id="*93·12">*93·12</a>.</b> \(\vdash.\overrightarrow{B}ʻ\breve{P}=\text{ᗡ}ʻP-\text{D}ʻP=CʻP-\text{D}ʻP \quad[\text{*93·101·103.*33·2·21·22}]\)</p>
 @@ -40635 +40635 @@
 -<p class="nind"><b><a id="*93·2">*92·2</a>.</b> \[\begin{align}&\vdash:\alpha\in \text{gen}ʻP.\equiv.(\exists T).T\in \text{Potid}ʻP.\alpha=\overrightarrow{\text{min}}_{P}ʻ\text{ᗡ}ʻT\\
 +<p class="nind"><b><a id="*93·2">*93·2</a>.</b> \[\begin{align}&\vdash:\alpha\in \text{gen}ʻP.\equiv.(\exists T).T\in \text{Potid}ʻP.\alpha=\overrightarrow{\text{min}}_{P}ʻ\text{ᗡ}ʻT\\
+@@ -40755 +40755 @@
+-\vdash.\text{(1).(2)}.&\supset\vdash\colon\colon x\in CʻP.\supset\colon\ldotp x~\in sʻ\text{gen}ʻP.\equiv:\\
++\vdash.\text{(1).(2)}.&\supset\vdash\colon\colon x\in CʻP.\supset\colon\ldotp x{\sim}\in sʻ\text{gen}ʻP.\equiv:\\
+@@ -40828 +40828 @@
+-    \[\begin{align}&\vdash\vdash\colon\ldotp P\in 1\rightarrow \text{Cls}.\supset:\alpha\in \text{gen}ʻP.\equiv.(\exists T).T\in \text{Potid}ʻP.\alpha=\breve{T}ʻʻ\overrightarrow{B}ʻP\\
++    \[\begin{align}&\vdash\colon\ldotp P\in 1\rightarrow \text{Cls}.\supset:\alpha\in \text{gen}ʻP.\equiv.(\exists T).T\in \text{Potid}ʻP.\alpha=\breve{T}ʻʻ\overrightarrow{B}ʻP\\
+@@ -40831 +40831 @@
+-<p class="nind"><b>*93·33.</b> \[\begin{align}&\vdash\vdash:P\in 1\rightarrow \text{Cls}.\alpha\in \text{gen}ʻP.\supset.\breve{P}ʻʻ\alpha\in \text{gen}ʻP\\
++<p class="nind"><b>*93·33.</b> \[\begin{align}&\vdash:P\in 1\rightarrow \text{Cls}.\alpha\in \text{gen}ʻP.\supset.\breve{P}ʻʻ\alpha\in \text{gen}ʻP\\
 @@ -40860 +40860 @@
 -[\text{*91·55}]  &\equiv:(\exists x).x\in \overrightarrow{B}ʻP.xR_{\unicode{x2217}}y:\\
 +[\text{*91·55}]  &\equiv:(\exists x).x\in \overrightarrow{B}ʻP.xP_{\unicode{x2217}}y:\\
+@@ -40893 +40893 @@
+-    \(\vdash: P \in  1 \rightarrow  \text{Cls}.\text{ᗡ}ʻP \subset  \text{D}ʻP. \exists !\overrightarrow{B}ʻP. T \in  \text{Potid}ʻP.\supset.\exists !\overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻT\)</p>
++    \(\vdash: P \in  1 \rightarrow  \text{Cls}.\text{ᗡ}ʻP \subset  \text{D}ʻP. \exists !\overrightarrow{B}ʻP. T \in  \text{Potid}ʻP.\supset.\exists !\overrightarrow{\text{min}}_{P}ʻ\text{ᗡ}ʻT\)</p>
+@@ -40899,4 +40899,4 @@
+-\vdash . \text{*93·13} . \supset\vdash : \text{Hp} .&\supset.\exists ! \overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻ(I\upharpoonright  CʻP) &\qquad \text{(1)}\\
+-\vdash . \text{*93·113 .*33*181}. \supset\vdash\colon\ldotp  \text{Hp}. &\supset : \overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻT \subset  \text{D}ʻP :\\
+-[\text{*37·431}] &\supset: \exists ! \overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻT .\supset.\exists ! \breve{P}ʻʻ\overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻT.\\
+-[\text{*93·31}]  & \supset. \exists !\overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻ (T \mid  P) &\qquad \text{(2)}\\
++\vdash . \text{*93·13} . \supset\vdash : \text{Hp} .&\supset.\exists ! \overrightarrow{\text{min}}_{P}ʻ\text{ᗡ}ʻ(I\upharpoonright  CʻP) &\qquad \text{(1)}\\
++\vdash . \text{*93·113 .*33·181}. \supset\vdash\colon\ldotp  \text{Hp}. &\supset : \overrightarrow{\text{min}}_{P}ʻ\text{ᗡ}ʻT \subset  \text{D}ʻP :\\
++[\text{*37·431}] &\supset: \exists ! \overrightarrow{\text{min}}_{P}ʻ\text{ᗡ}ʻT .\supset.\exists ! \breve{P}ʻʻ\overrightarrow{\text{min}}_{P}ʻ\text{ᗡ}ʻT.\\
++[\text{*93·31}]  & \supset. \exists !\overrightarrow{\text{min}}_{P}ʻ\text{ᗡ}ʻ (T \mid  P) &\qquad \text{(2)}\\
+@@ -41106 +41106 @@
+-and we obtain (<a href="#*73·87">*73·87</a>) \(\text{ᗡ}ʻS \text{ sm } \text{D}ʻS\), and
++and we obtain (<a href="#*73·87">*73·87</a>) \(\text{ᗡ}ʻS \text{ sm } \text{D}ʻR\), and
 @@ -41447 +41447 @@
 -\vdash. \text{*91·5020}. &\supset\vdash . R\mid S \unicode{x2abd} R_{\text{po}} S_{\text{po}} &\qquad \text{(1)}\\
 +\vdash. \text{*91·502}. &\supset\vdash . R\mid S \unicode{x2abd} R_{\text{po}} S_{\text{po}} &\qquad \text{(1)}\\
+@@ -41946 +41946 @@
+-\vdash.\text{(3)}.&\supset\colon\ldotp \text{Hp}.\text{Hp(1)}.\supset:\phi M.\supset.\phi(P\mid M\mid Q) &\qquad \text{(4)}\\
++\vdash.\text{(3)}.&\supset\vdash\colon\ldotp \text{Hp}.\text{Hp(1)}.\supset:\phi M.\supset.\phi(P\mid M\mid Q) &\qquad \text{(4)}\\
+@@ -42251 +42251 @@
+-\text{Put} \quad (I_{R}ʻx = \overleftarrow{R}_{\unicode{x2217}}ʻx \cap \hat{z}(z R_{\text{po}} z) \quad \text{Dft}
++\text{Put} \quad I_{R}ʻx = \overleftarrow{R}_{\unicode{x2217}}ʻx \cap \hat{z}(z R_{\text{po}} z) \quad \text{Dft}
+@@ -42254 +42254 @@
+-J_{R}ʻx = \overleftarrow{R}_{\unicode{x2217}}ʻx \cup \hat{z}\{{\sim}(z R_{\text{po}} z)\} \quad \text{Dft}
++J_{R}ʻx = \overleftarrow{R}_{\unicode{x2217}}ʻx \cap \hat{z}\{{\sim}(z R_{\text{po}} z)\} \quad \text{Dft}
+@@ -42261 +42261 @@
+-R \in \text{Cls} \rightarrow 1 .\supset. J_{R}ʻx \supset pʻ\overrightarrow{R}_{\text{po}}ʻʻI_{R}ʻx\text{.}
++R \in \text{Cls} \rightarrow 1 .\supset. J_{R}ʻx \subset pʻ\overrightarrow{R}_{\text{po}}ʻʻI_{R}ʻx\text{.}
+@@ -42351 +42351 @@
+-that if either \(xR_{\text{po}}x\) (in which case \(J_{R}ʻx={po})\)
++that if either \(xR_{\text{po}}x\) (in which case \(J_{R}ʻx=\Lambda)\)
+@@ -42524 +42524 @@
+-    \text{D}ʻR.\text{ᗡ}ʻ{(\overleftarrow{R}_{\unicode{x2217}}ʻx)\upharpoonleft R}=\overleftarrow{R}_{\text{po}}ʻx\)</p>
++    \text{D}ʻR.\text{ᗡ}ʻ\{(\overleftarrow{R}_{\unicode{x2217}}ʻx)\upharpoonleft R\}=\overleftarrow{R}_{\text{po}}ʻx\)</p>
+@@ -42708 +42708 @@
+-\vdash.\text{*91·504.*93·1}.\supset\vdash:xBR.\supset.~(zR_{\text{po}}x) &\qquad \text{(3)}\\
++\vdash.\text{*91·504.*93·1}.\supset\vdash:xBR.\supset.{\sim}(zR_{\text{po}}x) &\qquad \text{(3)}\\
+@@ -43196 +43196 @@
+-\vdash.\text{(5).(6)}.&\supset\colon\ldotp \text{Hp}.\supset:w=\breve{R}ʻ\text{max}_{R}ʻJ_{R}ʻx.\equiv.\overrightarrow{S}ʻw\in 2 &\qquad \text{(7)}\\
++\vdash.\text{(5).(6)}.&\supset\vdash\colon\ldotp \text{Hp}.\supset:w=\breve{R}ʻ\text{max}_{R}ʻJ_{R}ʻx.\equiv.\overrightarrow{S}ʻw\in 2 &\qquad \text{(7)}\\
+@@ -43310 +43310 @@
+-[\text{*93·104}] &\supset:x\in {\sim}\overrightarrow{B}ʻR.\supset.\alpha\cap \overrightarrow{R}_{\unicode{x2217}}ʻx=\Lambda &\qquad \text{(2)}\\
++[\text{*93·104}] &\supset:x\in \overrightarrow{B}ʻR.\supset.\alpha\cap \overrightarrow{R}_{\unicode{x2217}}ʻx=\Lambda &\qquad \text{(2)}\\
+@@ -43332 +43332 @@
+-<p>The proposition is used in *122·23.</p>
++<p>This proposition is used in *122·23.</p>
+@@ -43777 +43777 @@
+-\vdash.\text{*35·62.*33·431}.&\supset\vdash.\text{D}ʻ{(\overrightarrow{B}ʻR)\upharpoonleft \text{Cnv}ʻ\overleftarrow{R}_{\unicode{x2217}}}=\overrightarrow{B}ʻR &\qquad \text{(3)}\\
++\vdash.\text{*35·62.*33·431}.&\supset\vdash.\text{D}ʻ\{(\overrightarrow{B}ʻR)\upharpoonleft \text{Cnv}ʻ\overleftarrow{R}_{\unicode{x2217}}\}=\overrightarrow{B}ʻR &\qquad \text{(3)}\\
+@@ -43827,2 +43827,2 @@
+-&\text{Cnv}ʻ{(\overleftarrow{R}_{\unicode{x2217}}\upharpoonright
+-    \overrightarrow{B}ʻR)\mid T}\in {\in}_{\Delta}ʻ\overleftarrow{R}_{\unicode{x2217}}ʻʻ\overrightarrow{B}ʻR.\text{ᗡ}ʻ\{(\overleftarrow{R}_{\unicode{x2217}}\upharpoonright
++&\text{Cnv}ʻ\{(\overleftarrow{R}_{\unicode{x2217}}\upharpoonright
++    \overrightarrow{B}ʻR)\mid T\}\in {\in}_{\Delta}ʻ\overleftarrow{R}_{\unicode{x2217}}ʻʻ\overrightarrow{B}ʻR.\text{ᗡ}ʻ\{(\overleftarrow{R}_{\unicode{x2217}}\upharpoonright
+@@ -43951 +43951 @@
+-<p class="nind"><b>*97·41.</b> \[\begin{align}\vdash:R\in \text{Cls}\rightarrow 1.x\in {\sim}\overrightarrow{B}ʻR.T\in \text{Pot}ʻR.&\overrightarrow{B}ʻ\breve{R} = \breve{T}ʻʻ\overrightarrow{B}ʻR.\supset.\\
++<p class="nind"><b>*97·41.</b> \[\begin{align}\vdash:R\in \text{Cls}\rightarrow 1.x\in \overrightarrow{B}ʻR.T\in \text{Pot}ʻR.&\overrightarrow{B}ʻ\breve{R} = \breve{T}ʻʻ\overrightarrow{B}ʻR.\supset.\\
+@@ -43977 +43977 @@
+-[\text{*10·11·21·23}] &\supset:(\exists S).S\in \text{Potid}ʻR.\breve{S}ʻx\in \overrightarrow{B}ʻ\breve{R}.\supset.\breve{T}ʻx\in \overrightarrow{B}ʻ\breve{R}:\\
++[\text{*10·11·21·23}] &\supset:(\exists S).S\in \text{Pot}ʻR.\breve{S}ʻx\in \overrightarrow{B}ʻ\breve{R}.\supset.\breve{T}ʻx\in \overrightarrow{B}ʻ\breve{R}:\\

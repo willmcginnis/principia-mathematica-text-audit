@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="492" viewBox="0 0 880 492" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title>Where each list stands</title>
-<desc>Bar chart: the audit status of rows in each list; lists of one volume overlap and are not added together. Vol I, draft report entries and draft additions, checked one by one: 113 (107 sent upstream, after a person confirmed each; 6 checked one by one, not confirmed (held or removed)). Vol I, entries added after the report: 221 (221 read by AI models, awaiting human check). Vol I, body rows: 215 (215 covered by the precision sample). Vol I, Introduction rows: 53 (53 covered by the precision sample). Vol I, tier-2 rows and crop-check picks: 51 (51 read by AI models, awaiting human check). Vol II, candidates: 156 (147 covered by the precision sample; 9 read by AI models, awaiting human check). Vol II, published errata that appear not to have been applied: 3 (3 read by AI models, awaiting human check). Vol II, set aside: 73 (73 set aside by the pipeline, with a reason). Vol III, candidates: 161 (159 covered by the precision sample; 2 read by AI models, awaiting human check). Vol III, set aside: 33 (33 set aside by the pipeline, with a reason). The counts are also in the table below.</desc>
+<desc>Bar chart: the audit status of rows in each list; lists of one volume overlap and are not added together. Vol I, draft report entries and draft additions, checked one by one: 113 (107 sent upstream, after a person confirmed each; 6 checked one by one, not confirmed (held or removed)). Vol I, entries added after the report: 327 (327 read by AI models, awaiting human check). Vol I, body rows: 215 (215 covered by the precision sample). Vol I, Introduction rows: 53 (53 covered by the precision sample). Vol I, tier-2 rows and crop-check picks: 51 (51 read by AI models, awaiting human check). Vol II, candidates: 156 (147 covered by the precision sample; 9 read by AI models, awaiting human check). Vol II, published errata that appear not to have been applied: 3 (3 read by AI models, awaiting human check). Vol II, set aside: 73 (73 set aside by the pipeline, with a reason). Vol III, candidates: 161 (159 covered by the precision sample; 2 read by AI models, awaiting human check). Vol III, set aside: 33 (33 set aside by the pipeline, with a reason). The counts are also in the table below.</desc>
 <rect x="0.0" y="0.0" width="880.0" height="492.0" rx="0" fill="#0d1117"/>
 <text x="16.0" y="26.0" fill="#f0f6fc" font-size="15" font-weight="700" text-anchor="start">Where each list stands</text>
 <text x="16.0" y="46.0" fill="#9198a1" font-size="12" text-anchor="start">Rows in each list, by audit status. Lists of one volume overlap and are not added together.</text>
@@ -18,61 +18,60 @@
 <text x="82.0" y="149.0" fill="#f0f6fc" font-size="12" text-anchor="start">draft report entries and draft</text>
 <text x="82.0" y="164.0" fill="#f0f6fc" font-size="12" text-anchor="start">additions, checked one by one</text>
 <rect x="330.0" y="136.0" width="480.0" height="18.0" rx="3" fill="#262c36"/>
-<rect x="330.0" y="136.0" width="230.4" height="18.0" rx="3" fill="#9887ef"/>
-<text x="445.2" y="149.0" fill="#0b0b0b" font-size="11" text-anchor="middle">107</text>
-<rect x="562.4" y="136.0" width="11.0" height="18.0" rx="3" fill="#e76624"/>
+<rect x="330.0" y="136.0" width="155.1" height="18.0" rx="3" fill="#9887ef"/>
+<text x="407.5" y="149.0" fill="#0b0b0b" font-size="11" text-anchor="middle">107</text>
+<rect x="487.1" y="136.0" width="6.8" height="18.0" rx="3" fill="#e76624"/>
 <text x="818.0" y="149.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">113</text>
 <text x="82.0" y="191.0" fill="#f0f6fc" font-size="12" text-anchor="start">entries added after the report</text>
 <rect x="330.0" y="178.0" width="480.0" height="18.0" rx="3" fill="#262c36"/>
 <rect x="330.0" y="178.0" width="478.0" height="18.0" rx="3" fill="#8b949e"/>
-<text x="569.0" y="191.0" fill="#0b0b0b" font-size="11" text-anchor="middle">221</text>
-<text x="818.0" y="191.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">221</text>
+<text x="569.0" y="191.0" fill="#0b0b0b" font-size="11" text-anchor="middle">327</text>
+<text x="818.0" y="191.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">327</text>
 <text x="82.0" y="221.0" fill="#f0f6fc" font-size="12" text-anchor="start">body rows</text>
 <rect x="330.0" y="208.0" width="480.0" height="18.0" rx="3" fill="#262c36"/>
-<rect x="330.0" y="208.0" width="465.0" height="18.0" rx="3" fill="#338ced"/>
-<text x="562.5" y="221.0" fill="#0b0b0b" font-size="11" text-anchor="middle">215</text>
+<rect x="330.0" y="208.0" width="313.6" height="18.0" rx="3" fill="#338ced"/>
+<text x="486.8" y="221.0" fill="#0b0b0b" font-size="11" text-anchor="middle">215</text>
 <text x="818.0" y="221.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">215</text>
 <text x="82.0" y="251.0" fill="#f0f6fc" font-size="12" text-anchor="start">Introduction rows</text>
 <rect x="330.0" y="238.0" width="480.0" height="18.0" rx="3" fill="#262c36"/>
-<rect x="330.0" y="238.0" width="113.1" height="18.0" rx="3" fill="#338ced"/>
-<text x="386.6" y="251.0" fill="#0b0b0b" font-size="11" text-anchor="middle">53</text>
+<rect x="330.0" y="238.0" width="75.8" height="18.0" rx="3" fill="#338ced"/>
+<text x="367.9" y="251.0" fill="#0b0b0b" font-size="11" text-anchor="middle">53</text>
 <text x="818.0" y="251.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">53</text>
 <text x="82.0" y="281.0" fill="#f0f6fc" font-size="12" text-anchor="start">tier-2 rows and crop-check</text>
 <text x="82.0" y="296.0" fill="#f0f6fc" font-size="12" text-anchor="start">picks</text>
 <rect x="330.0" y="268.0" width="480.0" height="18.0" rx="3" fill="#262c36"/>
-<rect x="330.0" y="268.0" width="108.8" height="18.0" rx="3" fill="#8b949e"/>
-<text x="384.4" y="281.0" fill="#0b0b0b" font-size="11" text-anchor="middle">51</text>
+<rect x="330.0" y="268.0" width="72.9" height="18.0" rx="3" fill="#8b949e"/>
+<text x="366.4" y="281.0" fill="#0b0b0b" font-size="11" text-anchor="middle">51</text>
 <text x="818.0" y="281.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">51</text>
 <line x1="16.0" y1="306.0" x2="864.0" y2="306.0" stroke="#262c36" stroke-width="1"/>
 <text x="16.0" y="329.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">Vol II</text>
 <text x="82.0" y="329.0" fill="#f0f6fc" font-size="12" text-anchor="start">candidates</text>
 <rect x="330.0" y="316.0" width="480.0" height="18.0" rx="3" fill="#262c36"/>
-<rect x="330.0" y="316.0" width="317.3" height="18.0" rx="3" fill="#338ced"/>
-<text x="488.6" y="329.0" fill="#0b0b0b" font-size="11" text-anchor="middle">147</text>
-<rect x="649.3" y="316.0" width="17.5" height="18.0" rx="3" fill="#8b949e"/>
-<text x="658.0" y="329.0" fill="#0b0b0b" font-size="11" text-anchor="middle">9</text>
+<rect x="330.0" y="316.0" width="213.8" height="18.0" rx="3" fill="#338ced"/>
+<text x="436.9" y="329.0" fill="#0b0b0b" font-size="11" text-anchor="middle">147</text>
+<rect x="545.8" y="316.0" width="11.2" height="18.0" rx="3" fill="#8b949e"/>
 <text x="818.0" y="329.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">156</text>
 <text x="82.0" y="359.0" fill="#f0f6fc" font-size="12" text-anchor="start">published errata that appear</text>
 <text x="82.0" y="374.0" fill="#f0f6fc" font-size="12" text-anchor="start">not to have been applied</text>
 <rect x="330.0" y="346.0" width="480.0" height="18.0" rx="3" fill="#262c36"/>
-<rect x="330.0" y="346.0" width="4.5" height="18.0" rx="3" fill="#8b949e"/>
+<rect x="330.0" y="346.0" width="2.4" height="18.0" rx="3" fill="#8b949e"/>
 <text x="818.0" y="359.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">3</text>
 <text x="82.0" y="401.0" fill="#f0f6fc" font-size="12" text-anchor="start">set aside</text>
 <rect x="330.0" y="388.0" width="480.0" height="18.0" rx="3" fill="#262c36"/>
-<rect x="330.0" y="388.0" width="156.6" height="18.0" rx="3" fill="#484f58"/>
-<text x="408.3" y="401.0" fill="#ffffff" font-size="11" text-anchor="middle">73</text>
+<rect x="330.0" y="388.0" width="105.2" height="18.0" rx="3" fill="#484f58"/>
+<text x="382.6" y="401.0" fill="#ffffff" font-size="11" text-anchor="middle">73</text>
 <text x="818.0" y="401.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">73</text>
 <line x1="16.0" y1="414.0" x2="864.0" y2="414.0" stroke="#262c36" stroke-width="1"/>
 <text x="16.0" y="437.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">Vol III</text>
 <text x="82.0" y="437.0" fill="#f0f6fc" font-size="12" text-anchor="start">candidates</text>
 <rect x="330.0" y="424.0" width="480.0" height="18.0" rx="3" fill="#262c36"/>
-<rect x="330.0" y="424.0" width="343.3" height="18.0" rx="3" fill="#338ced"/>
-<text x="501.7" y="437.0" fill="#0b0b0b" font-size="11" text-anchor="middle">159</text>
-<rect x="675.3" y="424.0" width="2.3" height="18.0" rx="3" fill="#8b949e"/>
+<rect x="330.0" y="424.0" width="231.4" height="18.0" rx="3" fill="#338ced"/>
+<text x="445.7" y="437.0" fill="#0b0b0b" font-size="11" text-anchor="middle">159</text>
+<rect x="563.4" y="424.0" width="1.0" height="18.0" rx="3" fill="#8b949e"/>
 <text x="818.0" y="437.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">161</text>
 <text x="82.0" y="467.0" fill="#f0f6fc" font-size="12" text-anchor="start">set aside</text>
 <rect x="330.0" y="454.0" width="480.0" height="18.0" rx="3" fill="#262c36"/>
-<rect x="330.0" y="454.0" width="69.7" height="18.0" rx="3" fill="#484f58"/>
-<text x="364.8" y="467.0" fill="#ffffff" font-size="11" text-anchor="middle">33</text>
+<rect x="330.0" y="454.0" width="46.4" height="18.0" rx="3" fill="#484f58"/>
+<text x="353.2" y="467.0" fill="#ffffff" font-size="11" text-anchor="middle">33</text>
 <text x="818.0" y="467.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">33</text>
 </svg>

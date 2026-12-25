@@ -1,21 +1,21 @@
-# Volume I: 221 entries added after the report
+# Volume I: 327 entries added after the report
 
-**These 221 entries have not been sent to Project Gutenberg. As entries, all of them are
+**These 327 entries have not been sent to Project Gutenberg. As entries, all of them are
 ["awaiting human check"](../../docs/GLOSSARY.md).** Project
 Gutenberg received the [107-entry report](../vol1.md#2-the-final-report-107-entries), the
 [corrected source file](../vol1-corrected-source/README.md) and the
-[diff against the original](../vol1-source-changes.diff). None of them includes these 221 changes.
+[diff against the original](../vol1-source-changes.diff). None of them includes these 327 changes.
 
-The entries continue the report's numbering, 108 to 328, and use its format: a context line that occurs exactly once
+The entries continue the report's numbering, 108 to 434, and use its format: a context line that occurs exactly once
 in 78050-src.htm, then "old ==> new", the change to make inside that line. Claude put them together and read each
 one on the page images. They are of two kinds:
 
 - **8 entries (108 to 114 and 124) are Whitehead and Russell's own published corrections**, which the ebook lacks or
   has only in part. They come from 7 published errata; entries 110 and 111 belong to the same one.
-- **213 entries (115 to 123 and 125 to 328) are transcription differences**, like those of the report: the ebook differs
+- **319 entries (115 to 123 and 125 to 434) are transcription differences**, like those of the report: the ebook differs
   from the 1910 print, and no published erratum covers the difference.
 
-[`changes.diff`](changes.diff) has the 219 lines they change. It applies on top of the corrected file that was sent
+[`changes.diff`](changes.diff) has the 324 lines they change. It applies on top of the corrected file that was sent
 ([below](#applying-them)).
 
 ## The published errata and the ebook
@@ -108,12 +108,12 @@ xR_ ==> xP_
 | 114 | R, p. 614 (DjVu page 636) | P, p. 586 |
 | 124 | R with a right arrow, p. 522 (DjVu page 544) | R without an arrow, p. 499 |
 
-The scan of the 1910 print is the one the report names. For all 221 entries the second edition was read in two scans:
+The scan of the 1910 print is the one the report names. For all 327 entries the second edition was read in two scans:
 one of a copy whose title page is dated 1925 ([Internet Archive](https://archive.org/details/dli.ernet.247278)) and
 one of the 1963 impression. Both have the readings given here, except that at entry 214 both have round brackets, not
 curly ones. Volume I is reset in that edition, so its page numbers differ.
 
-## Transcription differences (entries 115 to 123 and 125 to 328)
+## Transcription differences (entries 115 to 123 and 125 to 434)
 
 ### Beside the published corrections (entries 115 to 123 and 125)
 
@@ -1518,6 +1518,632 @@ part to "α ↑ γ" in the "Additional Errata to Volume I" (p. 289, 1st line; on
 was sent. One of the 47 tier-2 rows is this difference in the statement. The line of entry 328 is not among the 215 body
 rows or the 47 tier-2 rows, and it was not in the human check. The entry is awaiting human check.
 
+### In ✱9 to ✱24, ✱81 to ✱88 and ✱90 to ✱97 (entries 329 to 434)
+
+Of these 106 places, 103 were not new. Earlier comparisons of the ebook with the print had found them, 75 of them by the
+program that found entries 194 to 199. An AI model then read the demonstrations of ✱9 to ✱25, ✱80 to ✱88 and ✱90 to ✱97 for
+lines that are false, for the most part in the ebook's text. It named 87 of the 106 places: some have false lines, the
+others are slips it noted on the way. Claude read each line it named on the page image, to see whether the slip is
+the print's or the ebook's. Three of the 87 were on none of our earlier lists: entry 405, and entries 389 and 390, where
+the ebook has the sign for a converse in place of a circumflex. The other 19 places (335, 339 to 342, 360, 362, 365, 400, 401,
+404, 419, 420, 425, 427 and 429 to 432) were not named. They are on the same pages and were on the earlier lists.
+
+Fifteen of the entries are in the statement of a proposition and one is in the hint after a statement, five are in
+definitions, 65 are in demonstrations, and 20 are in paragraphs, remarks and displayed lines between the propositions.
+Claude read each line on the 1910 page image. The second edition agrees with the 1910 print at all 106.
+
+These pages were not read line by line. For these entries the ebook was compared with the page images only at the places
+named here, and the same holds for all the pages from p. 519 on. The full-page pass covered them by machine readings.
+
+```text
+329. *9·5, p. 141, images/1230.svg
+p\lor \phi x.\supset .q\lor \phi y &\qquad \text{(1)}\\
+\text{(1)} ==> \text{(2)}
+(2nd line of Dem., the number of the line; the next line cites it as (2))
+
+330. *11·32 in the Summary of *11, p. 158, HTML text (no image)
+analogue of <a href="#*10·21">*10·21</a>. *11·33·34·341
+<a href="#*10·21">*10·21</a> ==> <a href="#*10·27">*10·27</a>
+(the reference in the remark after it)
+
+331. *11·11, p. 159, images/1408.svg
+<b>*11·11.</b> If \(\phi(x,y)\) is true whatever
+\phi(x,y) ==> \phi(z,w)
+(the statement; as the ebook has it, z and w do not occur in the function)
+
+332. *14·131, p. 187, images/1671.svg
+[\text{*4·3.*13·6.*11·11·341}]
+*13·6 ==> *13·16
+(2nd line of the second proof, the reference; there is no *13·6)
+
+333. *14·142, p. 187, images/1674.svg
+[\text{*3·27.*13·195}] &\supset\colon\ldotp a=({℩}x)(\phi x)
+\phi x ==> \psi x
+(last line of Dem.)
+
+334. *14·15, p. 188, images/1680.svg
+\phi x . \equiv_{x} . x \equiv b &&\qquad \text{(1)}
+x \equiv b ==> x = b
+(line (1) of Dem.)
+
+335. *21·3 in the Summary of *21, p. 213, images/1906.svg
+\(\vdash:x{\hat{x}\hat{y}\psi(x,y)}y.\equiv.\psi(x,y)\)
+x{\hat{x}\hat{y}\psi(x,y)}y ==> x\{\hat{x}\hat{y}\psi(x,y)\}y
+(the print has curly brackets here; unescaped, they do not show)
+
+336. Summary of *22, list of the ten postulates, p. 218, images/2006.svg
+\(\vdash . a \cap \text{V} = \alpha\)
+. a \cap ==> . \alpha \cap
+(II b; the print has a Greek α)
+
+337. Summary of *22, list of the ten postulates, p. 218, images/2007.svg
+\(\vdash . a \cup \beta = \beta \cup \alpha\)
+. a \cup ==> . \alpha \cup
+(III a; the print has a Greek α)
+
+338. *24·21·22 in the Summary of *24, p. 230, images/2219.svg
+(\(\alpha\cap - \alpha = \text{V})\)
+\alpha\cap ==> \alpha\cup
+(the law of excluded middle. The ebook has the sign right in *24·22 on p. 232)
+
+339. *24·23·24·26·27 in the Summary of *24, p. 230, images/304.svg
+give the properties of \(\text{V}\) and
+\text{V} ==> \Lambda
+(the print has "of Λ and V"; the next entry is the other half)
+
+340. *24·23·24·26·27 in the Summary of *24, p. 230, images/34.svg
+\(\Lambda\) with respect to addition and multiplication
+\Lambda ==> \text{V}
+(the same)
+
+341. *24·03, p. 231, images/2230.svg
+\quad\text{Df} \quad\text{Df}\)
+\text{Df} \quad\text{Df} ==> \text{Df}
+(the print has "Df" once)
+
+342. *24·102, p. 231, images/2234.svg
+&[\text{*24·01)}] &\equiv\colon\hat{z}(\phi z)=\text{V}
+\text{*24·01)} ==> \text{(*24·01)}
+(4th line of Dem.; the ebook leaves out the opening bracket)
+
+343. *24·105, p. 231, images/2240.svg
+\supset\vdash\colon x{\sim}\in\text{V}.\equiv.x\in\text{V}
+{\sim}\in\text{V} ==> {\sim}\in\Lambda
+(line (1) of Dem.; as the ebook has it, the line is false)
+
+344. *24·3, p. 232, images/2261.svg
+(x \in \alpha.x{\sim}\beta)\colon
+x{\sim}\beta ==> x{\sim}\in\beta
+(2nd line of Dem.; the ebook leaves out the sign of membership)
+
+345. *24·42, p. 235, images/2294.svg
+[\text{*24·411}]  \equiv.\alpha\subset\gamma
+*24·411 ==> *24·41
+(2nd line of Dem., the reference; *24·411 needs β ⊂ α)
+
+346. *24·431, p. 235, images/2298.svg
+[\text{*22·68}] &=(\alpha\cap\gamma)\cup(\gamma\cap\beta)\cup(\alpha - \gamma)\cup(\gamma - \gamma)
+\alpha\cap\gamma ==> \alpha\cap\beta
+(2nd line of Dem.; as the ebook has it, the line is false)
+
+347. *24·431, p. 235, images/2298.svg
+[\text{*24·21}] &=(\alpha\cap\gamma)\cup(\gamma\cap\beta)
+\alpha\cap\gamma ==> \alpha\cap\beta
+(3rd line of Dem.; the same)
+
+348. *24·431, p. 235, images/2298.svg
+=(\alpha\cap\gamma)\cup(\gamma\cap\beta)\cup(\alpha - \gamma)\\
+\alpha\cap\gamma ==> \alpha\cap\beta
+(4th line of Dem.; the same)
+
+349. *24·431, p. 235, images/2298.svg
+&=(\alpha\cap\gamma)\cup(\alpha - \gamma)\cup(\beta\cap - \gamma)
+(\alpha\cap\gamma)\cup(\alpha - \gamma)\cup(\beta\cap - \gamma) ==> (\alpha\cap\beta)\cup(\alpha - \gamma)\cup(\beta\cap\gamma)
+(last line of Dem., the first and the last term)
+
+350. *24·48, p. 237, images/2309.svg
+.\xi\cap\alpha=\xi.xi'\cap\alpha=\xi'
+.xi' ==> .\xi'
+(line (3) of Dem.; the ebook has the letters xi')
+
+351. *24·48, p. 237, images/2309.svg
+\eta\subset\beta.\supset.\eta\cap\alpha\supset\alpha\cap\beta
+\alpha\supset\alpha ==> \alpha\subset\alpha
+(the line of Dem. citing *22·48)
+
+352. *24·48, p. 237, images/2309.svg
+\eta\subset\beta.\alpha\cap\beta=\lor.\supset
+\lor ==> \Lambda
+(the line of Dem. citing *22·55)
+
+353. *24·48, p. 237, images/2309.svg
+\text{Hp}\colon\xi\cup\eta=\xi'\cup\eta'.\supset.\xi=\xi'
+\text{Hp}\colon ==> \text{Hp}.\supset\colon
+(line (8) of Dem.; the ebook leaves out the first ⊃)
+
+354. *24·493, p. 238, images/2320.svg
+.- \beta\cup - \gamma=\lor.
+\lor ==> \text{V}
+(1st line of Dem.)
+
+355. *24·6, p. 240, images/2340.svg
+\supset.{\sim}(\beta\supset\alpha)
+\beta\supset ==> \beta\subset
+(1st line of Dem.)
+
+356. *81·11, p. 520, images/5970.svg
+[\text{*30·32.*3·11}] &\supset.xR
+*3·11 ==> *31·11
+(2nd line of Dem., the reference)
+
+357. *81·26, p. 523, images/5997.svg
+[\text{*24·41}]  &\qquad\qquad\quad = \mu   &\qquad \text{(2)}\\
+\text{(2)} ==> \text{(3)}
+(Dem., the line citing *24·41, the number of the line; line (5) cites (3))
+
+358. *82·21, p. 525, images/6011.svg
+\vdash.\text{35·441·65}.
+35·441 ==> *35·441
+(4th line of Dem., the star before 35·441)
+
+359. Paragraph before *82·4, p. 528, HTML text (no image)
+are lemmas for <a href="#*82·43">*83·43</a>,
+*83·43 ==> *82·43
+(the reference; the ebook links it to *82·43)
+
+360. Summary of *83, paragraph on *83·5 to *83·58, p. 532, HTML text (no image)
+<a href="#*83·58">*·58</a>) on changing
+*·58 ==> ·58
+(the print has no star before the abbreviated number)
+
+361. *83·42, p. 534, images/6103.svg
+\text{ᗡ}ʻ(\breve{\iota}\upharpoonright ʻʻ\alpha) &\qquad \text{(3)}
+ʻʻ ==> \iotaʻʻ
+(line (3) of Dem.; the ebook leaves out an ι)
+
+362. *83·52, p. 534, images/6112.svg
+.{R\dot{-}(Rʻ\alpha)\downarrow \alpha}\unicode{x228d}x
+{R\dot{-}(Rʻ\alpha)\downarrow \alpha} ==> \{R\dot{-}(Rʻ\alpha)\downarrow \alpha\}
+(the print has curly brackets here; unescaped, they do not show)
+
+363. *83·74, p. 539, images/6148.svg
+\mu\cup sʻ\lambda=u\cup sʻ\lambda
+=u ==> =\nu
+(the line of Dem. citing *24·481; the print has a Greek ν)
+
+364. *83·74, p. 539, images/6148.svg
+(\cup sʻ\lambda)ʻ\mu=(\cup sʻ\lambda)ʻu
+ʻu ==> ʻ\nu
+(line (2) of Dem.; the same)
+
+365. Remark after *83·904, p. 539, HTML text (no image)
+*83·9·904 leads to an inductive
+leads ==> lead
+(the print has "lead")
+
+366. *84·5, p. 546, images/6245.svg
+\text{ᗡ}ʻR\in \text{Cls}^{2}\,\text{excl}\)</p>
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(the statement; the print has "Cls ex² excl", the exclusive classes of existent classes)
+
+367. *84·5, p. 546, images/6246.svg
+\text{Cls}^{2}\,\text{excl}\colon\colon
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(last line of Dem.; the same)
+
+368. Remark after *84·5, p. 546, images/6247.svg
+\text{ᗡ}ʻR\in\text{Cls}^{2}\,\text{excl}
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(the first place in the remark; the same)
+
+369. Remark after *84·5, p. 546, images/6253.svg
+\text{ᗡ}ʻR\in \text{Cls}^{2}\,\text{excl}\).</p>
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(the second place; the same)
+
+370. *84·52, p. 547, images/6256.svg
+\overrightarrow{R}ʻʻ\kappa\in \text{Cls}^{2}\,\text{excl}\)</p>
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(the statement; the print has "Cls ex² excl", the exclusive classes of existent classes)
+
+371. *85·53 in the Summary of *85, p. 551, images/6306.svg
+P_{\Delta}ʻ\alpha=\breve{s}
+\breve{s} ==> \dot{s}
+(the print has the dotted s, the sum of a class of relations; the ebook has it right on p. 557)
+
+372. *85·61 in the Summary of *85, p. 551, images/6309.svg
+{\in}_{\Delta}ʻ\kappa=\breve{s}ʻʻ\text{D}
+\breve{s} ==> \dot{s}
+(the same)
+
+373. *85·245, p. 553, images/6341.svg
+\text{ᗡ}ʻ\dot{s}\text{D}ʻX=sʻ\kappa
+\dot{s}\text{D} ==> \dot{s}ʻ\text{D}
+(last line of Dem.; the ebook leaves out an inverted comma)
+
+374. *85·31, p. 554, images/6353.svg
+&\supset\vdash\colon\ldotp\text{Hp(2)}.\supset:z\in\alpha.\supset_{z}.Nʻz
+&\supset\vdash ==> &\vdash
+(line (4) of Dem.; the print has no ⊃ after "Similarly")
+
+375. *85·33, p. 555, images/6356.svg
+\dot{s}\text{D}ʻ M=\dot{s}ʻ \text{D}ʻ N
+\dot{s}\text{D} ==> \dot{s}ʻ \text{D}
+(the statement; the ebook leaves out an inverted comma)
+
+376. *85·45, p. 556, images/6367.svg
+=(\iotaʻ{\in}_{\Delta}ʻ\kappa\cup
+=(\iota ==> =\iota
+(line (3) of Dem.; the print has no bracket there)
+
+377. *85·51, p. 557, images/6376.svg
+=P \unicode{x21A7} \quad[\text{*80·45.(*85·5)}]
+\unicode{x21A7} ==> \unicode{x21A7} x
+(the statement; the ebook leaves out the x)
+
+378. *85·81, p. 560, images/6403.svg
+(\breve{s}ʻ\text{D}ʻR)\upharpoonright \beta=RʻTʻ\beta
+\breve{s} ==> \dot{s}
+(the statement; the dotted s, as at *85·53)
+
+379. *85·81, p. 560, images/6404.svg
+\beta\in\lambda.\supset.\exists!Tʻ\beta:
+\exists! ==> \text{E}!
+(line (1) of Dem.; the print has E!, as *14·21 gives)
+
+380. *85·81, p. 560, images/6404.svg
+\beta\in\lambda.\supset.\exists!RʻTʻ\beta.
+\exists! ==> \text{E}!
+(the line of Dem. citing *83·22; the same)
+
+381. *85·81, p. 560, images/6404.svg
+RʻTʻ\beta\unicode{x2abd}\breve{s}ʻDʻR.
+\breve{s} ==> \dot{s}
+(the line of Dem. citing *33·43)
+
+382. *85·81, p. 560, images/6404.svg
+\upharpoonright \beta \upharpoonright (\breve{s}ʻDʻR)\upharpoonright \beta
+\beta \upharpoonright (\breve{s} ==> \beta \unicode{x2abd} (\dot{s}
+(the line of Dem. citing *35·461, the sign of inclusion and the s)
+
+383. *85·81, p. 560, images/6404.svg
+RʻTʻ\beta\unicode{x2abd}(\breve{s}ʻ\text{D}ʻR)
+\breve{s} ==> \dot{s}
+(line (4) of Dem.)
+
+384. *85·81, p. 560, images/6404.svg
+DʻR=\breve{M}\{(\exists \gamma)
+\breve{M} ==> \hat{M}
+(the line of Dem. citing *83·23)
+
+385. *85·81, p. 560, images/6404.svg
+\supset:x(\breve{s}ʻ\text{D}ʻR)y
+\breve{s} ==> \dot{s}
+(the line of Dem. citing *41·11)
+
+386. *85·81, p. 560, images/6404.svg
+\supset:x{(\breve{s}ʻ\text{D}ʻR)\upharpoonright \beta}y
+{(\breve{s}ʻ\text{D}ʻR)\upharpoonright \beta} ==> \{(\dot{s}ʻ\text{D}ʻR)\upharpoonright \beta\}
+(line (5) of Dem., the s; and the print has curly brackets here; unescaped, they do not show)
+
+387. *85·81, p. 560, images/6404.svg
+&x{(\breve{s}ʻ\text{D}ʻR)\upharpoonright \beta}y
+{(\breve{s}ʻ\text{D}ʻR)\upharpoonright \beta} ==> \{(\dot{s}ʻ\text{D}ʻR)\upharpoonright \beta\}
+(the line of Dem. after (5) and (6); the same)
+
+388. Summary of *88, 3rd displayed line, p. 561, images/6405.svg
+&(P).\exists!P_{\Delta}ʻ\text{ᗡ}ʻ\\
+ʻ\text{ᗡ}ʻ ==> ʻ\text{ᗡ}ʻP
+(the ebook leaves out the last P)
+
+389. Summary of *88, the definition of Rel Mult, p. 561, images/6408.svg
+\text{Rel Mult}=\breve{P}\{
+\breve{P} ==> \hat{P}
+(the ebook has it right in *88·01)
+
+390. Summary of *88, the definition of Cls² Mult, p. 561, images/6409.svg
+\text{Mult}=\breve{\kappa}\{
+\breve{\kappa} ==> \hat{\kappa}
+(the ebook has it right in *88·02)
+
+391. *88·12, p. 563, images/6426.svg
+\supset _{\lambda }.\supset. \exists !P
+.\supset. \exists ==> . \exists
+(the line of Dem. before (2); the print has ⊃ once)
+
+392. *88·31, p. 564, images/6444.svg
+\colon &\kappa\in \text{Cls}^{2}\,\text{excl}
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(1st line of Dem.; the print has "Cls ex² excl", the exclusive classes of existent classes)
+
+393. *88·31, p. 564, images/6444.svg
+&\kappa\in \text{Cls}^{2}\,\text{excl}.\supset_{\kappa}:(
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(2nd line of Dem.; the same)
+
+394. *88·33, p. 564, images/6448.svg
+\text{Cls}^{2}\,\text{excl}.\supset.\kappa
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(line (2) of Dem.; the same)
+
+395. *88·33, p. 564, images/6448.svg
+\supset\vdash:\kappa\in \text{Cls}^{2}\,\text{excl}.R
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(line (3) of Dem.; the same)
+
+396. *88·33, p. 564, images/6448.svg
+\supset\vdash:\kappa\in \text{Cls}^{2}\,\text{excl}.\exists
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(the line of Dem. citing *10·11·28·35; the same)
+
+397. *88·33, p. 564, images/6448.svg
+\supset:\kappa\in \text{Cls}^{2}\,\text{excl}
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(the line of Dem. citing *10·1; the same)
+
+398. *88·34, p. 565, images/6450.svg
+& \kappa\in \text{Cls}^{2}\,\text{excl}
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(Dem., the line after *84·14; the same)
+
+399. *88·35, p. 565, images/6452.svg
+\in \text{Cls}^{2}\,\text{excl}.\\
+\text{Cls}^{2}\,\text{excl} ==> \text{Cls ex}^{2}\,\text{excl}
+(Dem., the line citing *84·13 and *85·55; the same)
+
+400. *88·46, p. 568, images/6480.svg
+\hat{x}\hat{\alpha}{x\in \text{ᗡ}ʻR.\alpha=\overrightarrow{R}ʻx\cup \iotaʻx}.\supset:\\
+{x\in \text{ᗡ}ʻR.\alpha=\overrightarrow{R}ʻx\cup \iotaʻx} ==> \{x\in \text{ᗡ}ʻR.\alpha=\overrightarrow{R}ʻx\cup \iotaʻx\}
+(1st line of Dem.; the print has curly brackets here; unescaped, they do not show)
+
+401. *88·46, p. 568, images/6480.svg
+\hat{x}\hat{\alpha}{x\in \text{ᗡ}ʻR.\alpha=\overrightarrow{R}ʻx\cup \iotaʻx}\in {\in}
+{x\in \text{ᗡ}ʻR.\alpha=\overrightarrow{R}ʻx\cup \iotaʻx} ==> \{x\in \text{ᗡ}ʻR.\alpha=\overrightarrow{R}ʻx\cup \iotaʻx\}
+(the line of Dem. citing *88·45; the same)
+
+402. *90·163, p. 580, images/6639.svg
+\text{*37·301.·32·19.*90·16}
+·32·19 ==> *32·19
+(the reference; the ebook has a raised point for the star, so that the number would be *37·32)
+
+403. *91·23, p. 589, images/6762.svg
+\vdash. \text{*91·2.(*91·04)}.
+*91·2. ==> *91·22.
+(1st line of Dem., the reference)
+
+404. *91·241, p. 589, images/6768.svg
+for \(\hat{S}{(Q\mid S)R_{\text{ts}}(Q\mid P)},\)
+{(Q\mid S)R_{\text{ts}}(Q\mid P)} ==> \{(Q\mid S)R_{\text{ts}}(Q\mid P)\}
+(the remark after Dem.; the print has curly brackets here; unescaped, they do not show)
+
+405. *91·271, p. 591, images/6785.svg
+\text{(1).(2).*91·17}\, \frac{\text{D}ʻS\subset \text{D}ʻR
+*91·17} ==> *91·171}
+(last line of Dem., the reference; *91·17 is about Potid, *91·171 about Pot)
+
+406. *91·514, p. 595, images/6843.svg
+(\dot{s}ʻ\mid Rʻʻ\text{Potid}ʻR\\
+(\dot{s} ==> \dot{s}
+(2nd line of Dem.; the print has no bracket there)
+
+407. *91·514, p. 595, images/6843.svg
+[\text{(*91·05}] &\unicode{x2abd}R_{\text{po}}
+(*91·05} ==> (*91·05)}
+(last line of Dem.; the bracket is not closed)
+
+408. *91·6, p. 598, images/6874.svg
+S\in \text{Pot}ʻR.\supset_{S}\mid Q\in \text{Pot}ʻR &\qquad \text{(2)}
+\supset_{S}\mid Q ==> \supset_{S}.S\mid Q
+(line (2) of Dem.; the S before the stroke is lost)
+
+409. *92·191, p. 605, images/6961.svg
+\text{ᗡ}ʻR.P\mid Q &\in \text{Potid}ʻR.\supset:\\
+P\mid Q & ==> P,\,Q &
+(the hypothesis. With the stroke the proposition is false)
+
+410. *93·27, p. 613, images/7048.svg
+x\in CʻP.\supset\colon\ldotp x~\in sʻ\text{gen}ʻP
+x~\in ==> x{\sim}\in
+(the line of Dem. citing (1) and (2); in TeX a bare ~ is a space, so the ∼ is not seen)
+
+411. *93·32, p. 614, images/7060.svg
+&\vdash\vdash\colon\ldotp P\in 1\rightarrow \text{Cls}.\supset:\alpha\in \text{gen}
+\vdash\vdash ==> \vdash
+(the statement; the sign ⊢ is there twice)
+
+412. *93·33, p. 614, images/7061.svg
+&\vdash\vdash:P\in 1\rightarrow \text{Cls}.\alpha\in \text{gen}
+\vdash\vdash ==> \vdash
+(the statement; the same)
+
+413. *93·4, p. 615, images/7071.svg
+\supset.\exists !\overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻT\)</p>
+_{p} ==> _{P}
+(the statement, the subscript of min; the print has P, the relation of the hypothesis)
+
+414. *93·4, p. 615, images/7072.svg
+\exists ! \overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻ(I\upharpoonright  CʻP)
+_{p} ==> _{P}
+(line (1) of Dem.; the same)
+
+415. *93·4, p. 615, images/7072.svg
+\text{*93·113 .*33*181}
+*33*181 ==> *33·181
+(2nd line of Dem., the reference; a star for the raised point)
+
+416. *93·4, p. 615, images/7072.svg
+&\supset : \overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻT \subset
+_{p} ==> _{P}
+(2nd line of Dem., the subscript of min)
+
+417. *93·4, p. 615, images/7072.svg
+\exists ! \overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻT .\supset.\exists ! \breve{P}ʻʻ\overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻT.
+\overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻT .\supset.\exists ! \breve{P}ʻʻ\overrightarrow{\text{min}}_{p} ==> \overrightarrow{\text{min}}_{P}ʻ\text{ᗡ}ʻT .\supset.\exists ! \breve{P}ʻʻ\overrightarrow{\text{min}}_{P}
+(3rd line of Dem.; the same, twice)
+
+418. *93·4, p. 615, images/7072.svg
+\exists !\overrightarrow{\text{min}}_{p}ʻ\text{ᗡ}ʻ (T \mid  P)
+_{p} ==> _{P}
+(line (2) of Dem.; the same)
+
+419. Summary of *94, p. 619, images/7121.svg
+\(\text{ᗡ}ʻS \text{ sm } \text{D}ʻS\)
+\text{D}ʻS ==> \text{D}ʻR
+(the paragraph on the Schröder-Bernstein theorem; the step that follows needs D‘R)
+
+420. *95·44, p. 633, images/7263.svg
+\vdash.\text{(3)}.&\supset\colon\ldotp \text{Hp}.\text{Hp(1)}
+\supset\colon\ldotp ==> \supset\vdash\colon\ldotp
+(line (4) of Dem.; the second ⊢ is lost)
+
+421. Summary of *96, p. 638, images/7311.svg
+\text{Put} \quad (I_{R}ʻx =
+(I_{R} ==> I_{R}
+(a bracket that the print does not have)
+
+422. Summary of *96, p. 638, images/7312.svg
+ʻx \cup \hat{z}\{{\sim}(z R_{\text{po}} z)\}
+\cup ==> \cap
+(the definition of J_R‘x. With ∪ it is not the class of *96·02)
+
+423. Summary of *96, p. 638, images/7315.svg
+J_{R}ʻx \supset pʻ\overrightarrow{R}_{\text{po}}ʻʻI_{R}ʻx
+\supset ==> \subset
+(the display after "provided"; the converse inclusion is false)
+
+424. Summary of *96, p. 639, images/7342.svg
+(in which case \(J_{R}ʻx={po})\)
+{po} ==> \Lambda
+(the remark on *96·453)
+
+425. *96·15, p. 642, images/7373.svg
+\text{ᗡ}ʻ{(\overleftarrow{R}_{\unicode{x2217}}ʻx)\upharpoonleft R}=\overleftarrow{R}_{\text{po}}ʻx\)</p>
+{(\overleftarrow{R}_{\unicode{x2217}}ʻx)\upharpoonleft R} ==> \{(\overleftarrow{R}_{\unicode{x2217}}ʻx)\upharpoonleft R\}
+(the statement, 2nd part; the print has curly brackets here; unescaped, they do not show)
+
+426. *96·25, p. 644, images/7401.svg
+xBR.\supset.~(zR_{\text{po}}x)
+~( ==> {\sim}(
+(line (3) of Dem.; a bare ~ is a space, so the ∼ is not seen)
+
+427. *96·48, p. 651, images/7468.svg
+\vdash.\text{(5).(6)}.&\supset\colon\ldotp \text{Hp}.\supset:w=
+\supset\colon\ldotp ==> \supset\vdash\colon\ldotp
+(line (7) of Dem.; the second ⊢ is lost)
+
+428. *96·51, p. 653, images/7485.svg
+x\in {\sim}\overrightarrow{B}ʻR.\supset.\alpha\cap
+\in {\sim}\overrightarrow ==> \in \overrightarrow
+(line (2) of Dem.; the print has no ∼ there)
+
+429. Remark after *96·52, p. 653, HTML text (no image)
+<p>The proposition is used in *122·23.</p>
+The ==> This
+(a word)
+
+430. *97·31, p. 660, images/7565.svg
+\text{D}ʻ{(\overrightarrow{B}ʻR)\upharpoonleft \text{Cnv}ʻ\overleftarrow{R}_{\unicode{x2217}}}=\overrightarrow{B}ʻR
+{(\overrightarrow{B}ʻR)\upharpoonleft \text{Cnv}ʻ\overleftarrow{R}_{\unicode{x2217}}} ==> \{(\overrightarrow{B}ʻR)\upharpoonleft \text{Cnv}ʻ\overleftarrow{R}_{\unicode{x2217}}\}
+(line (3) of Dem.; the print has curly brackets here; unescaped, they do not show)
+
+431. *97·35, p. 661, images/7572.svg
+&\text{Cnv}ʻ{(\overleftarrow{R}_{\unicode{x2217}}\upharpoonright
+ʻ{( ==> ʻ\{(
+(the statement, the first bracket of a pair, to be applied together with the next entry; the print has curly brackets here; unescaped, they do not show)
+
+432. *97·35, p. 661, images/7572.svg
+\overrightarrow{B}ʻR)\mid T}\in {\in}_{\Delta}ʻ
+T} ==> T\}
+(the statement, the second bracket of the same pair)
+
+433. *97·41, p. 663, images/7587.svg
+1.x\in {\sim}\overrightarrow{B}ʻR.T\in
+\in {\sim}\overrightarrow ==> \in \overrightarrow
+(the statement; the print has no ∼ there)
+
+434. *97·43, p. 663, images/7591.svg
+\supset:(\exists S).S\in \text{Potid}ʻR.\breve{S}ʻx
+Potid ==> Pot
+(3rd line of Dem.)
+```
+
+| Entries | 1910 print, page and scan image | Second edition, page |
+|---|---|---|
+| 329 | p. 141 (DjVu page 163) | p. 136 |
+| 330 | p. 158 (DjVu page 180) | p. 152 |
+| 331 | p. 159 (DjVu page 181) | p. 153 |
+| 332 | p. 187 (DjVu page 209) | p. 178 |
+| 333 | p. 187 (DjVu page 209) | p. 179 |
+| 334 | p. 188 (DjVu page 210) | p. 179 |
+| 335 | p. 213 (DjVu page 235) | p. 201 |
+| 336, 337 | p. 218 (DjVu page 240) | p. 206 |
+| 338 to 340 | p. 230 (DjVu page 252) | p. 217 |
+| 341 | p. 231 (DjVu page 253) | p. 217 |
+| 342, 343 | p. 231 (DjVu page 253) | p. 218 |
+| 344 | p. 232 (DjVu page 254) | p. 219 |
+| 345 | p. 235 (DjVu page 257) | p. 221 |
+| 346 to 349 | p. 235 (DjVu page 257) | p. 222 |
+| 350 to 353 | p. 237 (DjVu page 259) | p. 223 |
+| 354 | p. 238 (DjVu page 260) | p. 225 |
+| 355 | p. 240 (DjVu page 262) | p. 226 |
+| 356 | p. 520 (DjVu page 542) | p. 496 |
+| 357 | p. 523 (DjVu page 545) | p. 500 |
+| 358 | p. 525 (DjVu page 547) | p. 501 |
+| 359 | p. 528 (DjVu page 550) | p. 505 |
+| 360 | p. 532 (DjVu page 554) | p. 509 |
+| 361 | p. 534 (DjVu page 556) | p. 510 |
+| 362 | p. 534 (DjVu page 556) | p. 511 |
+| 363, 364 | p. 539 (DjVu page 561) | p. 515 |
+| 365 | p. 539 (DjVu page 561) | p. 516 |
+| 366 | p. 546 (DjVu page 568) | p. 522 |
+| 367 to 369 | p. 546 (DjVu page 568) | p. 523 |
+| 370 | p. 547 (DjVu page 569) | p. 523 |
+| 371 | p. 551 (DjVu page 573) | p. 526 |
+| 372 | p. 551 (DjVu page 573) | p. 527 |
+| 373 | p. 553 (DjVu page 575) | p. 529 |
+| 374 | p. 554 (DjVu page 576) | p. 530 |
+| 375 | p. 555 (DjVu page 577) | p. 530 |
+| 376 | p. 556 (DjVu page 578) | p. 531 |
+| 377 | p. 557 (DjVu page 579) | p. 532 |
+| 378 to 387 | p. 560 (DjVu page 582) | p. 535 |
+| 388 to 390 | p. 561 (DjVu page 583) | p. 536 |
+| 391 | p. 563 (DjVu page 585) | p. 537 |
+| 392 to 397 | p. 564 (DjVu page 586) | p. 539 |
+| 398 | p. 565 (DjVu page 587) | p. 539 |
+| 399 | p. 565 (DjVu page 587) | p. 540 |
+| 400, 401 | p. 568 (DjVu page 590) | p. 542 |
+| 402 | p. 580 (DjVu page 602) | p. 552 |
+| 403 | p. 589 (DjVu page 611) | p. 561 |
+| 404 | p. 589 (DjVu page 611) | p. 562 |
+| 405 | p. 591 (DjVu page 613) | p. 563 |
+| 406, 407 | p. 595 (DjVu page 617) | p. 568 |
+| 408 | p. 598 (DjVu page 620) | p. 570 |
+| 409 | p. 605 (DjVu page 627) | p. 576 |
+| 410 | p. 613 (DjVu page 635) | p. 584 |
+| 411, 412 | p. 614 (DjVu page 636) | p. 585 |
+| 413 to 418 | p. 615 (DjVu page 637) | p. 586 |
+| 419 | p. 619 (DjVu page 641) | p. 590 |
+| 420 | p. 633 (DjVu page 655) | p. 602 |
+| 421 to 423 | p. 638 (DjVu page 660) | p. 607 |
+| 424 | p. 639 (DjVu page 661) | p. 609 |
+| 425 | p. 642 (DjVu page 664) | p. 611 |
+| 426 | p. 644 (DjVu page 666) | p. 613 |
+| 427 | p. 651 (DjVu page 673) | p. 620 |
+| 428, 429 | p. 653 (DjVu page 675) | p. 622 |
+| 430 | p. 660 (DjVu page 682) | p. 629 |
+| 431, 432 | p. 661 (DjVu page 683) | p. 629 |
+| 433, 434 | p. 663 (DjVu page 685) | p. 631 |
+
+Fifty-one of these 106 places are also among the 215 body rows (33 of entries 329 to 401 and 18 of entries 402 to 434),
+and seven (entries 370, 375, 409, 411 to 413 and 433) are among the 47 tier-2 rows, so they do not add to those counts in
+[docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-78050). The human check's sample included two of the
+106 places, those of entries 342 and 374; no individual answers are published for them. As entries, all 106 are awaiting
+human check. Entries 346 to 349 correct the last four lines of the demonstration of ✱24·431. The statement has the same
+letter in the ebook. It is draft entry 15, which the human check could not confirm and which is
+[held](../vol1.md#3-not-in-the-revised-or-final-report-6-entries), so it is not repeated here. In the 13 entries 366 to
+370 and 392 to 399 the ebook leaves out the "ex" of "Cls ex² excl", as at entries 88 to 91 and others of
+[the report](../vol1.md#2-the-final-report-107-entries).
+
 ### Known and not entries here
 
 - **✱40·24 and the statement of ✱40·61.** Entry 134 corrects the bar over R in the demonstration of ✱40·61, and the
@@ -1539,6 +2165,11 @@ rows or the 47 tier-2 rows, and it was not in the human check. The entry is awai
   1910 print has one dot with a speck beside it, and the second edition (p. 458) has one dot.
 - **✱94·63, line (1).** The ebook has nothing between R and S with the subscript "po", where the second edition has
   the sign | for the relative product. In the scan of the 1910 print there is only a faint trace of that sign.
+- **✱82·43, p. 529, line (2).** The ebook has nothing before "(λ ↿ Q̆)“P_Δ‘λ", where the second edition (p. 506, in the
+  1963 impression) has the sign |, which the line needs. In the scan of the 1910 print there is a gap with a faint trace.
+- **✱88·12 and ✱88·14, p. 563.** Both demonstrations end in the ebook with a second last line, "⊢ . (1) . ✱88·2 . ⊃ ⊢ .
+  Prop". The print has that line only at the end of ✱88·22. Both places are among the 215 body rows. They are no entries
+  because the form used here changes something inside one line, and the same line stands three times in the file.
 - **Three slips of the 1910 print that the ebook puts right.** In the demonstration of ✱54·41 (p. 378) the print cites
   "11·11·35" without a star, in that of ✱54·441 (p. 379) it leaves out the bracket after "[✱13·15", and after ✱73·71
   (p. 486) it cites "73·701·04" without a star. The ebook has the stars and the bracket. A change to the print's reading
@@ -1546,9 +2177,10 @@ rows or the 47 tier-2 rows, and it was not in the human check. The entry is awai
 - **A link that leads to another proposition.** In the remark after ✱72·341 (p. 469) the ebook has the number ✱40·38, as
   the print has, but its link leads to ✱40·37. The text agrees with the print, so this is not an entry.
 - **Dots of scope, commas, full stops, typeface and layout.** Differences in these alone are not entries. The entries
-  cover differences in mathematical signs and letters, in brackets, in the numbers of propositions and in the stars of
-  references, and in words (among the transcription differences, so far only "Notice" for "Note" at entry 297 and the
-  missing "a" of entry 274), and also
+  cover differences in mathematical signs and letters, in brackets, in the numbers of propositions and of lines
+  (329 and 357), in the stars of references, and in words (among the transcription differences, so far "Notice" for
+  "Note" at entry 297, the missing "a" of entry 274, "leads" for "lead" at entry 365, "The" for "This" at entry 429 and
+  the second "Df" of entry 341), and also
   the stray "&" of entry 216; some known differences of these kinds are still to be entered. A star missing before a bold proposition number is left out here, although entry 2 of
   the report corrected one, at ✱1·5. A star that stands for the raised point inside a number is an entry (259 and 271 in
   bold numbers), a full stop that stands for it is not. Examples of what is left out:
@@ -1564,7 +2196,9 @@ rows or the 47 tier-2 rows, and it was not in the human check. The entry is awai
     demonstration of ✱64·32, and before the "(1)" in that of ✱64·33. In the demonstration of ✱72·4 (p. 469) the
     ebook has a dot after "≡", in the line citing ✱22·33, that the print does not have. In
     ✱80·291 (p. 508) it has three dots after ⊢, not two, and in line (2) of the demonstration of ✱80·511 (p. 511) a dot
-    after "(1)" that the print does not have.
+    after "(1)" that the print does not have. In the first line of the demonstration of ✱20·63 (p. 207) the ebook has a
+    dot before ∨ that the print does not have, and in the demonstration of ✱14·23 and the remark after it (p. 191) it
+    lacks the dot between the two factors.
   - Raised points in numbers. The print has a raised point where the ebook has a full stop in the bold number of ✱54·41
     (p. 378), in the reference to ✱13·12 in ✱54·43 (p. 379), in the reference to ✱56·1 in the last line of the
     demonstration of ✱56·27 (p. 400), in five bold numbers of the Summary of ✱62 (p. 414), in the fifteen bold numbers
@@ -1581,7 +2215,8 @@ rows or the 47 tier-2 rows, and it was not in the human check. The entry is awai
     ✱65·3 (p. 436). On p. 414 it has two forms of the sign of membership, ∈ and ϵ, where the print has one. It has an
     italic "sg" in the line of entry 262 (p. 443), an upright C in ✱70·57 (p. 444), an italic V in line (1) of the
     demonstration of ✱70·6 (p. 444), an upright s in "Similarly s in ✱72·161" (p. 464) and an italic D in ✱72·931
-    (p. 475), twice in the demonstration of ✱73·13 (p. 479), in ✱73·131 (p. 479), in ✱73·231 (p. 480) and once on p. 503,
+    (p. 475), twice in the demonstration of ✱73·13 (p. 479), in ✱73·131 (p. 479), in ✱73·231 (p. 480), once on p. 503, twice in
+    the demonstration of ✱82·43 (p. 529), in ✱83·81 (p. 539) and three times in the demonstration of ✱85·81 (p. 560),
     and an italic Cl in ✱74·131 (p. 491). The number of ✱71·341 (p. 455) is not bold.
   - Layout. The ebook has fraction bars in the series for the sine (p. 437), where the print has oblique strokes. In
     the table of three definitions on p. 312 it lacks the ditto marks of the second line. Its markers for pp. 247, 262, 268,
@@ -1593,8 +2228,8 @@ other differences in Volume I are known that are not entries yet.
 
 ## Left out: the erratum for ✱14·111
 
-This published correction is not in the ebook and is not proposed here, because applying it as printed does not give
-the formula the proof needs. The last line of the demonstration of ✱14·111 (p. 184, images/1652.svg) has "x = c"
+This published correction is not in the ebook and is not proposed here, because it can be read in two ways, and one of
+them does not give the formula the proof needs. The last line of the demonstration of ✱14·111 (p. 184, images/1652.svg) has "x = c"
 twice in the 1910 print and in the ebook:
 
 `(∃b, c) : φx . ≡ₓ . x = c : ψx . ≡ₓ . x = c : f(b, c)`
@@ -1604,16 +2239,20 @@ The "Additional Errata to Volume I" in Vol. II say, "p. 184, last line of *Dem.*
 statement of ✱14·111 has them the other way round, "x = b" for φ and "x = c" for ψ, and so does the line of the
 demonstration just before. To agree with them it is the first "x = c" of the last line that has to become "x = b".
 
+The demonstration has "x = c" three times: once in the line before the last, and twice in the last line. Counted from the
+beginning of the demonstration, the second is the first of the last line, and the erratum is right. Counted within the
+last line, it is the other one. The second edition changed that one, so its last line is still wrong.
+
 ## Applying them
 
 [`changes.diff`](changes.diff) is made against [the corrected file that was sent](../vol1-corrected-source/78050-src.htm).
-From the root of this repository, this writes a copy with all 328 entries applied:
+From the root of this repository, this writes a copy with all 434 entries applied:
 
 ```sh
 patch -o 78050-src-with-additions.htm errata/vol1-corrected-source/78050-src.htm errata/vol1-additions/changes.diff
 ```
 
 [`scripts/apply_report_to_source.py`](../../scripts/apply_report_to_source.py), run with `--with-additions` on
-Project Gutenberg's original 78050-src.htm, gives the same 2,349,460 bytes, with sha256
-`612b227b358b9295f7a870367988047450054ef396841b93dc21a6c2a4990a10`. That copy is not kept in this repository. None of
-the 219 lines is among the 107 the report changes, so the two sets can be applied in either order.
+Project Gutenberg's original 78050-src.htm, gives the same 2,349,501 bytes, with sha256
+`9636529b27e2164cae212df0b8d27de5c853da72c6f341f69f3efe1e2ced46fb`. That copy is not kept in this repository. None of
+the 324 lines is among the 107 the report changes, so the two sets can be applied in either order.
