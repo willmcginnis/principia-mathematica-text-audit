@@ -1246,13 +1246,12 @@ the demonstration of ✱73·701 has entry 145.
 
 ### In the Summary of ✱30 and in ✱32 to ✱38 (entries 289 to 327)
 
-Most of these did not come from comparing the ebook with the print sign by sign. An AI model read every demonstration in
-✱30 to ✱71 for lines that are false, for the most part in the ebook's text. Claude then read each line it named on the
-page image, to see whether the slip is the print's or the ebook's. Twenty-nine of the 39 entries are at places that
-reading named: some are false lines, the others are slips it noted on the way. The other ten, entries 289 to 295, 297,
-300 and 308, are in the same numbers. They were known from earlier comparisons or were seen on the same pages, and were
-checked together with the rest. The program that found entries 194 to 199 had found 28 of the 39 before, 20 of them among
-the twenty-nine.
+None of these 39 places was new. Earlier comparisons of the ebook with the print had found all of them, 28 of them by the
+program that found entries 194 to 199. An AI model then read every demonstration in ✱30 to ✱71 for lines that are false,
+for the most part in the ebook's text. It named 29 of the 39 places: some have false lines, the others are slips it
+noted on the way. Claude read each line it named on the page image, to see whether the slip is the print's or the
+ebook's. It did not name the places of the other ten, entries 289 to 295, 297, 300 and 308, which are also in ✱30 to
+✱38.
 
 Fourteen of the entries are in the statement of a proposition, two are in definitions, 15 are in demonstrations and
 eight are in paragraphs and remarks between the propositions. Claude read each line on the 1910 page image once in its
@@ -1347,7 +1346,7 @@ P Q ==> P\mid Q
 306. *34·34, p. 273, images/2809.svg
 x(R S)z . \supset . x(P Q)z
 (R S)z . \supset . x(P Q) ==> (R\mid S)z . \supset . x(P\mid Q)
-(line (2) of Dem.; the same, twice)
+(line (2) of Dem.; the same, twice. In the scan of the 1910 print the strokes are broken here; they are whole in the second edition)
 
 307. *34·7, p. 276, images/2847.svg
 \text{Cnv}(S\mid \breve{S})&=(\text{Cnv}\breve{S})\mid
@@ -1559,8 +1558,8 @@ entries 27 to 44 of [the report](../vol1.md#2-the-final-report-107-entries), and
     (p. 475), twice in the demonstration of ✱73·13 (p. 479), in ✱73·131 (p. 479), in ✱73·231 (p. 480) and once on p. 503,
     and an italic Cl in ✱74·131 (p. 491). The number of ✱71·341 (p. 455) is not bold.
   - Layout. The ebook has fraction bars in the series for the sine (p. 437), where the print has oblique strokes. In
-    the table of three definitions on p. 312 it lacks the ditto marks of the second line. Its markers for pp. 268,
-    299, 384, 385, 391, 393, 400, 411, 418, 420, 422, 423, 425, 430, 436, 449, 455, 461, 463, 464, 465, 468,
+    the table of three definitions on p. 312 it lacks the ditto marks of the second line. Its markers for pp. 247, 262, 268,
+    299, 307, 310, 384, 385, 391, 393, 400, 411, 418, 420, 422, 423, 425, 430, 436, 449, 455, 461, 463, 464, 465, 468,
     479, 489, 503 and 507 stand before text that the print has on the page before, and it has no marker for p. 487.
 
 This list is not complete. Not all the propositions named on this page were compared with the print line by line, and

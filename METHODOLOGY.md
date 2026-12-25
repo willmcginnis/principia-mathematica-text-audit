@@ -273,8 +273,8 @@ begins ✱60·31's; its note says so. `pg_errata_render.py` wrote the earlier dr
 read in pg78050-images.html. It cannot regenerate the final report, which a later script, not in this repository, writes.
 
 The 220 entries added after the report ([errata/vol1-additions/](errata/vol1-additions/README.md)) use the same format,
-and each context line occurs exactly once in 78050-src.htm. Most of them did not come from the passes described above:
-that page says of each group how it was found.
+and each context line occurs exactly once in 78050-src.htm. That page says
+of each group of them how it was found.
 
 ## 6. Control group: a regression benchmark
 
