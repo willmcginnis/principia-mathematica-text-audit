@@ -52,6 +52,9 @@ updated; nothing is kept at the old place for older links.
 [`scripts/doc_hygiene.py`](scripts/doc_hygiene.py) checks the pages for notes recording an edit, for dates outside
 those tables and for a principle stated away from its home without a link to it; it runs on every push and pull
 request.
+The status tables, the precision table and the charts are generated from [data/audit.json](data/audit.json) by
+[`tools/render.py`](tools/render.py), whose `--check` also runs on every push and pull request: change a figure
+there, not in the table ([docs/MAINTAINING.md](docs/MAINTAINING.md)).
 
 For the Lean formalization, see the
 [principia-mathematica-lean](https://github.com/willmcginnis/principia-mathematica-lean) repository.

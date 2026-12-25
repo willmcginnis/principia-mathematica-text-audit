@@ -73,12 +73,26 @@ answers were in. The
 the pipeline reports times precision, only for the population the sample covers; the raw candidate counts above
 are unchanged.
 
+<!-- generated:chart-precision:start -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/precision-dark.svg">
+  <img alt="Dot plot of estimated candidate precision. The share of scored candidates for which the reviewer selected the proposed print reading is reweighted to the population each estimate covers. Each dot has a 95% interval. One scored answer followed an unblinded discussion. Vol I 93% (78–98%) from 31 items scored, covering 268 rows; Vol II 94% (80–98%) from 32 items scored, covering 147 rows; Vol III 91% (72–98%) from 23 items scored, covering 159 rows; All three 93% (85–97%) from 86 items scored, covering 574 rows. The figures are also in the table below." src="charts/precision-light.svg" width="880">
+</picture>
+<!-- generated:chart-precision:end -->
+
+<!-- generated:precision-table:start -->
 | Volume | Population the sample covers | Items scored | Precision | 95% interval | Expected real differences |
 |---|---|---|---|---|---|
-| Vol I | the 215 body rows and 53 Introduction rows (268); not the report entries, which were checked one by one | 31 | **93%** | 78–98% | about 249 of 268 (209–263) |
+| Vol I | The 215 body rows and 53 Introduction rows (268). Report entries also received an individual check, including the body row for ✱4·42. | 31 | **93%** | 78–98% | about 249 of 268 (209–263) |
 | Vol II | the 147 spans kept after both artefact splits; not the 2 follow-up spans kept after the draw or the 7 errata-page items | 32 | **94%** | 80–98% | about 138 of 147 (117–144) |
 | Vol III | the 161 rows kept by the artefact review; 2 of them, of a kind with no scored item, are not covered | 23 | **91%** | 72–98% | about 145 of 159 (115–155) |
-| All three | 574 rows | 86 | **93%** | 85–97% | |
+| All three | 574 rows | 86 | **93%** | 85–97% |  |
+
+<sub>Generated from `data/audit.json` by `tools/render.py`.</sub>
+<!-- generated:precision-table:end -->
+
+The chart and the table above are written by `tools/render.py` from [data/audit.json](../data/audit.json)
+([MAINTAINING.md](MAINTAINING.md)).
 
 **Judges' miss rate (rejected stratum).** In the rows where the first judge (Opus) picked the digital text,
 which are not candidates (235, 281 and 595 rows in Vols I, II and III), the reviewer sided with the print on
@@ -110,8 +124,9 @@ any list here yet.
   candidate lists in file order), the kind rule and the allocation code. These are in the private source
   repository and will be published, except for Vol III rows, which contain DP text.
 - **Vol III frame:** the sample was drawn from the 194 spans that passed both judges. After the artefact review,
-  the estimate covers the 161 kept rows: of the 32 pipeline-kept items, 6 were withdrawn and 3 are on set-aside
-  rows and scored outside the estimate, which leaves 23.
+  the estimate covers 159 of the 161 kept rows. The other 2 belong to a kind with no scored item. Of the 32
+  pipeline-kept items, 6 were withdrawn and 3 are on set-aside rows and scored outside the estimate, which
+  leaves 23.
 - **Top-up:** the plan allowed 32 more items for a volume with a borderline result, and promised to define
   "borderline", with the interval method, before any answers were scored. It was never defined, and no
   top-up items were drawn.

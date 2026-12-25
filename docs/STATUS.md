@@ -3,20 +3,71 @@
 The detailed status of the audit. Terms are defined in the
 [glossary](GLOSSARY.md); the human check is described in [HUMAN_REVIEW.md](HUMAN_REVIEW.md).
 
+The figures of the first two sections come from one file, [data/audit.json](../data/audit.json), which says where each
+of them is from ([MAINTAINING.md](MAINTAINING.md)). The details by volume are written by hand.
+
 ## Status at a glance
 
-| | Blind scan reading | Model judging | Published-errata filter | Human review | Reported upstream | Public list here |
+<!-- generated:status-table:start -->
+|  | Blind scan reading | Model judging | Published-errata filter | Human review | Reported upstream | Public list here |
 |---|---|---|---|---|---|---|
-| **Vol I** (Gutenberg #78050), body and drafted report | 🟡 2nd reading missing on 110 of 536 pages (109 of them carry 1,024 hunks); 5 pages not compared | 🟡 215 body rows pass both judges; of the 1,024 single-reading hunks, 155 have been judged by both models: 10 new candidates | 🟡 automatic matcher, with known gaps; PM's 50 published corrections to Vol I also compared with the ebook's source file by Claude: 42 in full, 6 in part, 2 not at all ([list](../errata/vol1-additions/README.md#the-published-errata-and-the-ebook)) | ✅ all 102 report entries and 11 additions checked one by one: 96 entries confirmed, 1 removed, 5 held; the 11 additions confirmed and merged into the final report (107 entries). The precision estimate for the body and Introduction comes from a sample: 93% (78–98%). Report entries, including the body row for ✱4·42, were also checked individually | ✅ final report of 107 entries sent to Project Gutenberg's errata address. Project Gutenberg asked for and received a corrected source file. It has not yet applied the changes to the ebook ([correspondence](../errata/vol1.md#correspondence-with-project-gutenberg)). The 221 entries added later have not been sent | ✅ all 102 report entries with their human-check status, the final report, the 11 confirmed additions, and the 221 entries added later; other candidates counts only |
+| **Vol I** (Gutenberg #78050), body and drafted report | 🟡 2nd reading missing on 110 of 536 pages (109 of them carry 1,024 hunks); 5 pages not compared | 🟡 215 body rows pass both judges; of the 1,024 single-reading hunks, 155 have been judged by both models: 10 new candidates | 🟡 automatic matcher, with known gaps; PM's 50 published corrections to Vol I also compared with the ebook's source file by Claude: 42 in full, 6 in part, 2 not at all ([list](../errata/vol1-additions/README.md#the-published-errata-and-the-ebook)) | ✅ all 102 report entries and 11 additions checked one by one: 96 entries confirmed, 1 removed, 5 held; the 11 additions confirmed and merged into the final report (107 entries). The precision estimate for the body and Introduction comes from a sample: 93% (78–98%). Report entries, including the body row for ✱4·42, were also checked individually. Body and Introduction rows in neither check, and the 221 entries added later, are awaiting human check | ✅ final report of 107 entries sent to Project Gutenberg's errata address. Project Gutenberg asked for and received a corrected source file. It has not yet applied the changes to the ebook ([correspondence](../errata/vol1.md#correspondence-with-project-gutenberg)). The 221 entries added later have not been sent | ✅ all 102 report entries with their human-check status, the final report, the 11 confirmed additions, and the 221 entries added later; other candidates counts only |
 | **Vol I Introduction** (pp. 1–88) | 🟡 2nd reader (Opus) on 44 of 88 pages | 🟡 Opus only (53 rows), no veto | 🟡 automatic matcher, with known gaps; the published corrections were compared here too, and one is only partly applied (p. 14, entry 108) | 🟡 in the Vol I sample (precision above); rows not checked one by one | ⬜ not reported | ⬜ count only, apart from entry 108 |
 | **Vol II** (Gutenberg #78255) | ✅ all 816 pages, both readings | ✅ both judges done, including the 7 follow-up rows (2 kept, 5 set aside) | 🟡 17 rows classified by Claude; 3 apparently unapplied errata, awaiting confirmation | 🟡 sample checked: precision 94% (80–98%); rows not checked one by one | ⬜ not reported (156 candidates, 3 errata) | ✅ full list; rows outside the sample awaiting human check |
 | **Vol III** (DP, in progress) | ✅ all 512 images, both readings | 🟡 194 spans pass both judges; after the artefact review, 161 kept on 111 DP pages and 33 set aside with reasons | 🟡 checked against the Errata to Vol III (pp. ix–x) by Claude, not by a person: none of the rows is an already-printed erratum | 🟡 sample checked: precision 91% (72–98%); rows not checked one by one | ⬜ not yet; will go to DP through their process | — counts only (DP text unpublished) |
 
 ✅ done · 🟡 partial / in progress · ⬜ not started · — not applicable
 
-*Lean formalization:* the companion Lean repository reports its own progress, in
-[docs/PROGRESS.md](https://github.com/willmcginnis/principia-mathematica-lean/blob/63a1f8a/docs/PROGRESS.md) there. What it contributed to the text (✱1·4 and ✱4·42) is in
+<sub>Generated from `data/audit.json` by `tools/render.py`.</sub>
+<!-- generated:status-table:end -->
+
+## Where each list stands
+
+Each bar shows how far the checking of one list has gone. A person checked the violet and orange rows one by one. For
+the blue rows a person checked a sample, whose result is the [precision](HUMAN_REVIEW.md#results). The gray rows were
+read by AI models and are awaiting human check: most of them are the
+[entries added after the report](../errata/vol1-additions/README.md).
+The pale rows were set aside by the pipeline; a few of them also received a human answer.
+
+Lists of one volume overlap and are not added together. The Vol I body row for ✱4·42, for one, is also entry 9 of the
+final report, and many of the entries added after the report are also body rows or tier-2 rows. The sample
+included a few of their places; as entries they are all awaiting human check.
+
+<!-- generated:chart-lists:start -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/lists-dark.svg">
+  <img alt="Bar chart: the audit status of rows in each list; lists of one volume overlap and are not added together. Vol I, draft report entries and draft additions, checked one by one: 113 (107 sent upstream, after a person confirmed each; 6 checked one by one, not confirmed (held or removed)). Vol I, entries added after the report: 221 (221 read by AI models, awaiting human check). Vol I, body rows: 215 (215 covered by the precision sample). Vol I, Introduction rows: 53 (53 covered by the precision sample). Vol I, tier-2 rows and crop-check picks: 51 (51 read by AI models, awaiting human check). Vol II, candidates: 156 (147 covered by the precision sample; 9 read by AI models, awaiting human check). Vol II, published errata that appear not to have been applied: 3 (3 read by AI models, awaiting human check). Vol II, set aside: 73 (73 set aside by the pipeline, with a reason). Vol III, candidates: 161 (159 covered by the precision sample; 2 read by AI models, awaiting human check). Vol III, set aside: 33 (33 set aside by the pipeline, with a reason). The counts are also in the table below." src="charts/lists-light.svg" width="880">
+</picture>
+<!-- generated:chart-lists:end -->
+
+<!-- generated:lists-table:start -->
+| Volume | List | Rows | Sent upstream | Checked one by one, not confirmed | Covered by the precision sample | Read by AI, awaiting human check | Set aside |
+|---|---|---|---|---|---|---|---|
+| Vol I | draft report entries and draft additions, checked one by one | 113 | 107 | 6 | — | — | — |
+| Vol I | entries added after the report | 221 | — | — | — | 221 | — |
+| Vol I | body rows | 215 | — | — | 215 | — | — |
+| Vol I | Introduction rows | 53 | — | — | 53 | — | — |
+| Vol I | tier-2 rows and crop-check picks | 51 | — | — | — | 51 | — |
+| Vol II | candidates | 156 | — | — | 147 | 9 | — |
+| Vol II | published errata that appear not to have been applied | 3 | — | — | — | 3 | — |
+| Vol II | set aside | 73 | — | — | — | — | 73 |
+| Vol III | candidates | 161 | — | — | 159 | 2 | — |
+| Vol III | set aside | 33 | — | — | — | — | 33 |
+
+<sub>Generated from `data/audit.json` by `tools/render.py`.</sub>
+<!-- generated:lists-table:end -->
+
+## Lean formalization
+
+The companion Lean repository reports its own progress. What it proves and from which rules, how closely its
+proofs follow PM's, and a comparison with other formalizations of PM are kept there, in one copy (links at commit
+`63a1f8a`): [docs/PROGRESS.md](https://github.com/willmcginnis/principia-mathematica-lean/blob/63a1f8a/docs/PROGRESS.md), [docs/FIDELITY.md](https://github.com/willmcginnis/principia-mathematica-lean/blob/63a1f8a/docs/FIDELITY.md) and
+[docs/FORMALIZATION_COMPARISON.md](https://github.com/willmcginnis/principia-mathematica-lean/blob/63a1f8a/docs/FORMALIZATION_COMPARISON.md). Its results are reported by the author. What it contributed to the text (✱1·4 and ✱4·42) is in
 [errata/vol1.md](../errata/vol1.md) and in the README's [Lean formalization](../README.md#lean-formalization) section.
+
+Apparent slips in the 1910 print itself, which the ebook follows, are noted in the Lean repository's
+[docs/FIDELITY.md](https://github.com/willmcginnis/principia-mathematica-lean/blob/63a1f8a/docs/FIDELITY.md#what-the-proofs-found-in-the-text) (✱4·32 and ✱4·43, awaiting human check;
+✱10·27, possibly a citation slip).
 
 ## Details by volume
 
@@ -55,7 +106,7 @@ quoted nor redistributed here ([METHODOLOGY §1](../METHODOLOGY.md#1-sources)).
 
 | | |
 |---|---|
-| Candidates | All 512 images of the 1913 print have both blind readings. **161 candidates on 111 DP pages**, not checked one by one: a blind sample gave a precision of 91% (72–98%) on these rows ([Human review](HUMAN_REVIEW.md)); the other rows are awaiting human check. They are what remains of 194 spans on 128 DP pages where Opus and Codex both pick the 1913 print over DP's text (table-of-contents leader dots excluded, because DP's guidelines omit them), after an artefact review like the one for Vol II ([METHODOLOGY §4](../METHODOLOGY.md#4-adjudication)). Earlier sub-count, pages 1–249: the Opus forced choice ran on 139 rows and picked DP's reading on 79, the print on 50 and neither on 8 (plus 1 "both" and 1 malformed answer); the Codex veto kept 31 of the 50. |
+| Candidates | All 512 images of the 1913 print have both blind readings. **161 candidates on 111 DP pages**, not checked one by one: a blind sample gave an estimated precision of 91% (72–98%) for 159 of the 161 candidates ([Human review](HUMAN_REVIEW.md)); the other rows are awaiting human check. They are what remains of 194 spans on 128 DP pages where Opus and Codex both pick the 1913 print over DP's text (table-of-contents leader dots excluded, because DP's guidelines omit them), after an artefact review like the one for Vol II ([METHODOLOGY §4](../METHODOLOGY.md#4-adjudication)). Earlier sub-count, pages 1–249: the Opus forced choice ran on 139 rows and picked DP's reading on 79, the print on 50 and neither on 8 (plus 1 "both" and 1 malformed answer); the Codex veto kept 31 of the 50. |
 | Set aside | 33 of the 194, each with a written reason: 14 notation representation (the same printed sign written two ways), 12 residue of DP's in-round markup that our comparison failed to clean, 4 in set-aside classes, and 3 that a re-run of the current comparison does not reproduce. They are classed as comparison artefacts or as rows in set-aside classes (marks the readers cannot be trusted on), and are not counted as candidates. |
 | Published errata | The Errata to Vol III printed in the volume (pp. ix–x) were transcribed from the scan by Claude; no person has checked the transcript, which marks 3 readings as uncertain. They were then checked, again by Claude, not by a person: the 14 judged rows (10 distinct differences) on the 7 erratum pages that have judged rows were classified, one distinct difference at a time, and none of the rows is an already-printed erratum. |
 | Sample items on set-aside rows | 9 of the 32 sampled Vol III pipeline-kept items turned out to be on rows the artefact review set aside. 6 of them were withdrawn before scoring (our conversion artefacts and DP placeholders, see [Human review](HUMAN_REVIEW.md)); the other 3 were answered and scored, but are kept out of the Vol III estimate. |

@@ -4,7 +4,7 @@
 No row on this page has been checked one by one by a person, and statements below about what the print has
 are the models' readings of the page image. A blind human check of a stratified sample measured
 the precision of the 147 pipeline spans kept after both artefact splits at 94% (80–98%): about 138 of the 147
-(117–144) are expected to be real differences from the print (see the [README](../README.md#human-review)).
+(117–144) are expected to be real differences from the print (see [Human review](../docs/HUMAN_REVIEW.md#results)).
 The sample does not cover the 2 follow-up spans or the 7 errata-page items, and this page does not say which
 sampled rows were confirmed. Expect some rows to be wrong and the list to change.
 

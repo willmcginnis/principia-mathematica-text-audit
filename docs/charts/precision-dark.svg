@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="306" viewBox="0 0 880 306" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Precision in the blind human sample</title>
+<desc>Dot plot of estimated candidate precision. The share of scored candidates for which the reviewer selected the proposed print reading is reweighted to the population each estimate covers. Each dot has a 95% interval. One scored answer followed an unblinded discussion. Vol I 93% (78–98%) from 31 items scored, covering 268 rows; Vol II 94% (80–98%) from 32 items scored, covering 147 rows; Vol III 91% (72–98%) from 23 items scored, covering 159 rows; All three 93% (85–97%) from 86 items scored, covering 574 rows. The figures are also in the table below.</desc>
+<rect x="0.0" y="0.0" width="880.0" height="306.0" rx="0" fill="#0d1117"/>
+<text x="16.0" y="26.0" fill="#f0f6fc" font-size="15" font-weight="700" text-anchor="start">Precision in the blind human sample</text>
+<text x="16.0" y="46.0" fill="#9198a1" font-size="12" text-anchor="start">The share of scored items where the reviewer picked the print reading the pipeline proposed, reweighted to the</text>
+<text x="16.0" y="62.0" fill="#9198a1" font-size="12" text-anchor="start">rows each estimate covers, with its 95% interval (Wilson&#x27;s, at the effective sample size).</text>
+<rect x="16.0" y="79.0" width="10.0" height="10.0" rx="2" fill="#338ced"/>
+<text x="32.0" y="88.0" fill="#9198a1" font-size="12" text-anchor="start">estimate (dot) and 95% interval (line), for the rows the sample covers</text>
+<line x1="250.0" y1="110.0" x2="250.0" y2="276.0" stroke="#262c36" stroke-width="1"/>
+<text x="250.0" y="292.0" fill="#9198a1" font-size="11" text-anchor="middle">50%</text>
+<line x1="328.0" y1="110.0" x2="328.0" y2="276.0" stroke="#262c36" stroke-width="1"/>
+<text x="328.0" y="292.0" fill="#9198a1" font-size="11" text-anchor="middle">60%</text>
+<line x1="406.0" y1="110.0" x2="406.0" y2="276.0" stroke="#262c36" stroke-width="1"/>
+<text x="406.0" y="292.0" fill="#9198a1" font-size="11" text-anchor="middle">70%</text>
+<line x1="484.0" y1="110.0" x2="484.0" y2="276.0" stroke="#262c36" stroke-width="1"/>
+<text x="484.0" y="292.0" fill="#9198a1" font-size="11" text-anchor="middle">80%</text>
+<line x1="562.0" y1="110.0" x2="562.0" y2="276.0" stroke="#262c36" stroke-width="1"/>
+<text x="562.0" y="292.0" fill="#9198a1" font-size="11" text-anchor="middle">90%</text>
+<line x1="640.0" y1="110.0" x2="640.0" y2="276.0" stroke="#262c36" stroke-width="1"/>
+<text x="640.0" y="292.0" fill="#9198a1" font-size="11" text-anchor="middle">100%</text>
+<text x="16.0" y="134.0" fill="#f0f6fc" font-size="12" text-anchor="start">Vol I</text>
+<text x="16.0" y="149.0" fill="#9198a1" font-size="11" text-anchor="start">31 items scored, 268 rows</text>
+<line x1="468.4" y1="136.0" x2="624.4" y2="136.0" stroke="#338ced" stroke-width="2.5"/>
+<line x1="468.4" y1="130.0" x2="468.4" y2="142.0" stroke="#338ced" stroke-width="2"/>
+<line x1="624.4" y1="130.0" x2="624.4" y2="142.0" stroke="#338ced" stroke-width="2"/>
+<circle cx="585.4" cy="136.0" r="5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<text x="664.0" y="140.0" fill="#f0f6fc" font-size="12" text-anchor="start">93% (78–98%)</text>
+<text x="16.0" y="174.0" fill="#f0f6fc" font-size="12" text-anchor="start">Vol II</text>
+<text x="16.0" y="189.0" fill="#9198a1" font-size="11" text-anchor="start">32 items scored, 147 rows</text>
+<line x1="484.0" y1="176.0" x2="624.4" y2="176.0" stroke="#338ced" stroke-width="2.5"/>
+<line x1="484.0" y1="170.0" x2="484.0" y2="182.0" stroke="#338ced" stroke-width="2"/>
+<line x1="624.4" y1="170.0" x2="624.4" y2="182.0" stroke="#338ced" stroke-width="2"/>
+<circle cx="593.2" cy="176.0" r="5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<text x="664.0" y="180.0" fill="#f0f6fc" font-size="12" text-anchor="start">94% (80–98%)</text>
+<text x="16.0" y="214.0" fill="#f0f6fc" font-size="12" text-anchor="start">Vol III</text>
+<text x="16.0" y="229.0" fill="#9198a1" font-size="11" text-anchor="start">23 items scored, 159 rows</text>
+<line x1="421.6" y1="216.0" x2="624.4" y2="216.0" stroke="#338ced" stroke-width="2.5"/>
+<line x1="421.6" y1="210.0" x2="421.6" y2="222.0" stroke="#338ced" stroke-width="2"/>
+<line x1="624.4" y1="210.0" x2="624.4" y2="222.0" stroke="#338ced" stroke-width="2"/>
+<circle cx="569.8" cy="216.0" r="5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<text x="664.0" y="220.0" fill="#f0f6fc" font-size="12" text-anchor="start">91% (72–98%)</text>
+<text x="16.0" y="254.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">All three</text>
+<text x="16.0" y="269.0" fill="#9198a1" font-size="11" text-anchor="start">86 items scored, 574 rows</text>
+<line x1="523.0" y1="256.0" x2="616.6" y2="256.0" stroke="#338ced" stroke-width="2.5"/>
+<line x1="523.0" y1="250.0" x2="523.0" y2="262.0" stroke="#338ced" stroke-width="2"/>
+<line x1="616.6" y1="250.0" x2="616.6" y2="262.0" stroke="#338ced" stroke-width="2"/>
+<circle cx="585.4" cy="256.0" r="6" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<text x="664.0" y="260.0" fill="#f0f6fc" font-size="12" font-weight="700" text-anchor="start">93% (85–97%)</text>
+<line x1="250.0" y1="276.0" x2="640.0" y2="276.0" stroke="#474747" stroke-width="1"/>
+</svg>
