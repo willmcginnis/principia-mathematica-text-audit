@@ -12,8 +12,9 @@ from (docs/MAINTAINING.md). Every region this script writes is delimited by a pa
 docs/HUMAN_REVIEW.md, and draws each chart of docs/charts/ twice, NAME-light.svg and NAME-dark.svg, shown
 through a <picture> element. Before writing anything it checks the figures themselves: a figure marked
 counted is counted again from the errata list or diff named in its `from`, a sum or difference is
-recomputed, and a figure copied from a page of this repository must stand in that page's hand-written text,
-outside every generated region, so that no figure is its own source; if one disagrees, nothing is written.
+recomputed; if one disagrees, nothing is written. For copied sources written as "PAGE.md, description", the check
+looks for the number anywhere outside generated regions on that page. It does not verify its meaning or the
+cited section. If the number is not there, nothing is written.
 
 `render.py --check` writes nothing and exits 1 if a figure disagrees with what it is counted or summed
 from, or if any generated region or chart on disk is not what the data gives, so a count edited by hand
@@ -69,8 +70,8 @@ STATE_LEGEND = "✅ done · 🟡 partial / in progress · ⬜ not started · —
 PLACEHOLDER = re.compile(r"\{([a-z0-9_]+)\}")
 # A number in a cell's text that is not a figure: not part of a word (vol1), a proposition (✱4·42), an
 # ebook number (#78050) or an ordinal (2nd). Link destinations, code, page references, the number of one entry
-# (entry 108), a number in a name (tier-2) and an edition's year are removed before this is applied. A number
-# after a dash counts: it may be the upper end of an interval.
+# (entry 108), a number in a name (tier-2) and the year after a volume's number, as in **I** (1910), are
+# removed before this is applied. A number after a dash counts: it may be the upper end of an interval.
 BARE_NUMBER = re.compile(r"(?<![\w✱#·.,/])\d+(?!\d|st\b|nd\b|rd\b|th\b)")
 
 
@@ -303,7 +304,7 @@ def lint(where: str, text: str) -> None:
     t = re.sub(r"\bpp?\.\s*[0-9ivxlc]+(?:[–-][0-9ivxlc]+)?", "", t)
     t = re.sub(r"\bentry \d+\b", "", t)
     t = re.sub(r"\b[a-z]+-\d+\b", "", t)
-    t = re.sub(r"\b1[89]\d\d\b", "", t)
+    t = re.sub(r"\*\*(?:I|II|III)\*\* \(1[89]\d\d\)", "", t)
     m = BARE_NUMBER.search(t)
     if m:
         raise DataError(f"{DATA} {where}: the number {m.group()!r} is written into the text; add it to "
@@ -940,6 +941,9 @@ def selftest() -> int:
          one_end_bare("all_precision_high", "all_precision_low"), True, 2),
         ("the lower end written as a number, the upper end left as a figure",
          one_end_bare("all_precision_low", "all_precision_high"), True, 2),
+        ("a number that looks like a year at the end of an interval",
+         lambda root: edit_data(root, lambda d: d["readme_status"]["rows"][0].__setitem__(2, "{vol1_added}–1900")),
+         True, 2),
         ("a second start marker inside its own region", into_status_table(
             f"{START_PREFIX}readme-status{START_SUFFIX}"), marker_refused, 2),
         ("a whole region of another page inside a region", into_status_table(

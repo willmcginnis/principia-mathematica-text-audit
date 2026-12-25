@@ -24,11 +24,10 @@ one on the page images. They are of two kinds:
 
 - **In full, beside the ebook's source:** p. 197, pp. 369 to 375 and pp. 378 to 518 of the 1910 print. Claude read them
   whole, once. It is one reading by one AI model, so small differences may be left there too.
-- **The other pages** were compared with the ebook by machine readings of the page images, a few of them not at all
-  ([METHODOLOGY §2](../../METHODOLOGY.md#2-blind-reading) says which, and how often each was read), and by eye only at the
-  places named on this page and in the report. ✱40 to ✱43 and ✱50 to ✱52 were also read in the print for the Lean formalization,
-  but no full comparison with the ebook's source is recorded for them. More differences are to be expected on all these
-  pages.
+- On the other pages the full-page pass used machine readings, with the gaps described in
+  [METHODOLOGY §2](../../METHODOLOGY.md#2-blind-reading). Claude also compared selected passages with the ebook's source. ✱40 to
+  ✱43 and ✱50 to ✱52 were also read in the print for the Lean formalization, but no full comparison with the ebook's
+  source is recorded for them. More differences are to be expected on all these pages.
 
 ## The published errata and the ebook
 
@@ -335,7 +334,7 @@ members of \(CʻP\), and \(\overrightarrow{F}^{2}ʻP\) is all members of
 
 12 of these 23 places (entries 126 to 128, 130 to 133, 142, 143 and 145 to 147) are also among the 215 body rows
 counted in [docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-78050), and one (entry 144) is among
-the 47 tier-2 rows counted there, so they do not add to those counts. The human check took a sample of those rows,
+the 47 tier-2 rows counted there, so they do not add to those counts. The human check took a sample of the body rows,
 some of these places among them, and publishes no individual answers for these places, so every entry here is awaiting
 human check until it has been checked as an entry.
 
@@ -1270,8 +1269,8 @@ Fourteen of the entries are in the statement of a proposition, two are in defini
 eight are in paragraphs and remarks between the propositions. Claude read each line on the 1910 page image once in its
 place and twice more as a strip by itself. The second edition agrees with the 1910 print at all 39.
 
-These pages, 247 to 313, were [not read in full](#how-much-of-volume-i-was-read): the ebook was compared with the page
-images by eye only at the places named here.
+These pages, 247 to 313, were [not read in full](#how-much-of-volume-i-was-read): Claude compared selected passages
+with the ebook's source.
 
 ```text
 289. Paragraph after *30·37, p. 247, images/2452.svg
@@ -1549,8 +1548,8 @@ Fifteen of the entries are in the statement of a proposition and one is in the h
 definitions, 65 are in demonstrations, and 20 are in paragraphs, remarks and displayed lines between the propositions.
 Claude read each line on the 1910 page image. The second edition agrees with the 1910 print at all 106.
 
-These pages too were [not read in full](#how-much-of-volume-i-was-read): the ebook was compared with the page images by
-eye only at the places named here. The same holds for all the pages from p. 519 on.
+These pages too were [not read in full](#how-much-of-volume-i-was-read), apart from those listed there: Claude
+compared selected passages with the ebook's source. The same holds for all the pages from p. 519 on.
 
 ```text
 329. *9·5, p. 141, images/1230.svg

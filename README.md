@@ -16,7 +16,7 @@ instead of twice, and five were not compared ([which pages](METHODOLOGY.md#2-bli
 
 <!-- generated:readme-summary:start -->
 - **107 entries for Volume I have been checked by a person, one by one, and sent to Project Gutenberg**, with a corrected source file that it asked for. It has not yet applied the changes to the ebook ([correspondence](errata/vol1.md#correspondence-with-project-gutenberg)).
-- **327 more entries for Volume I, added since, were read by AI models only.** They are awaiting human check and have not been sent, and [their list](errata/vol1-additions/README.md) is not complete.
+- **327 more entries for Volume I, added since, were read by AI models and have not been checked individually by a person.** They are awaiting human check and have not been sent, and [their list](errata/vol1-additions/README.md) is not complete.
 - **The candidates in Volumes II and III** were checked by a person in a sample only. None of them has been reported.
 <!-- generated:readme-summary:end -->
 

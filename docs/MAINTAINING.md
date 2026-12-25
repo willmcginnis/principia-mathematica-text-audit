@@ -15,9 +15,10 @@ figure says what it is and where it comes from, by its kind:
   [errata/vol2.md](../errata/vol2.md), and the diff in `errata/vol1-source-changes.diff`);
   `tools/render.py --check` counts it again.
 - **sum** and **difference**: computed from other figures, named in its `of`; checked.
-- **copied**: copied from the source named in its `from`, without being recounted or recomputed. That source is never a
-  table made from this file. It is either the hand-written text of a page, where `tools/render.py --check` looks for the
-  number, or the scoring of the human check in the private source repository, which nothing here can check.
+- **copied**: copied from the source named in its `from`, without being recounted or recomputed. For copied sources
+  written as `PAGE.md, description`, the check looks for the number anywhere outside generated regions on that page.
+  It does not verify its meaning or the cited section. The scoring of the human check is in the private source
+  repository, and nothing here checks it. A table made from the data file is no source for a figure in it.
 
 A figure may also name, in `check_sum_of`, figures whose sum it must equal; that is checked too.
 
@@ -44,8 +45,9 @@ count by hand and are not checked: the additions page itself, the details by vol
 [METHODOLOGY.md](../METHODOLOGY.md), [errata/README.md](../errata/README.md), [errata/vol1.md](../errata/vol1.md), the
 README in `errata/vol1-corrected-source/`, [scripts/README.md](../scripts/README.md) and
 `scripts/apply_report_to_source.py`, which stops if its own count is not the page's.
-`scripts/apply_report_to_source.py --check-diffs` fails if `changes.diff` does not give exactly the entries on the
-page.
+`scripts/apply_report_to_source.py --check-diffs`, for `errata/vol1-source-changes.diff` and that `changes.diff`,
+checks that reversing the first diff's line replacements recovers the original file and that the second diff's
+replacements reproduce entries 108–434. It does not check entries 1–107 against their page or validate hunk lengths.
 
 Before committing, these must pass (the workflow in `.github/workflows/check.yml` runs all five on every push and
 pull request):
@@ -74,19 +76,19 @@ Each region is delimited by `<!-- generated:NAME:start -->` and `<!-- generated:
 | `docs/STATUS.md` | `status-table` (status at a glance), `chart-lists` and `lists-table` (where each list stands) |
 | `docs/HUMAN_REVIEW.md` | `chart-precision` and `precision-table` (the results) |
 
-`tools/render.py --check` fails if any region, or any chart file, differs from what the data gives, so a count
-edited by hand inside a region fails it, and so does a data file nobody re-rendered. It also fails if a counted
-figure differs from what it counts in the errata files, or a sum does not add up; `tools/render.py` then writes
-nothing. The sentences of the README's summary and precision line, the headers, labels and cells of the two status
-tables, the volume names and list names, and two columns of the results table (population and expected real
-differences) are in the data file, with each number written as `{name}`, the name of a figure: a number written straight
-into them is refused, at either end of an interval too. The other headings of the lists and results tables are in
-`tools/render.py`, and the titles, legends and alternative texts of the charts in `tools/charts.py`. A region missing,
-repeated or on another page, a marker inside a region, an unknown or unused figure and a chart file the data does not
-draw stop the run (exit 2, nothing written).
+`tools/render.py --check` fails if any region, or any chart file, differs from what the data gives, so a count edited
+by hand inside a region fails it, and so does a data file nobody re-rendered. It also fails if a counted figure
+differs from what it counts in the errata files, or a sum does not add up; `tools/render.py` then writes nothing. The
+sentences of the README's summary and precision line, the headers, labels and cells of the two status tables, the
+volume names and list names, and two columns of the results table (population and expected real differences) are in
+the data file, with each number written as `{name}`, the name of a figure: a number written straight into them is
+refused, at either end of an interval too. The fixed headings are in `tools/render.py`, except for the lists table's
+status columns, whose headings are in `tools/charts.py`. The titles, legends and alternative texts of the charts are
+there too. A region missing, repeated or on another page, a marker inside a region, an unknown or unused figure and a
+chart file the data does not draw stop the run (exit 2, nothing written).
 
-Text outside the regions is hand-written. Apart from the figures copied from it, it is not checked against the data.
-The details by volume in [STATUS.md](STATUS.md), the prose of [HUMAN_REVIEW.md](HUMAN_REVIEW.md),
+Text outside the regions is hand-written. Beyond looking for each copied number on its page, nothing checks it against
+the data. The details by volume in [STATUS.md](STATUS.md), the prose of [HUMAN_REVIEW.md](HUMAN_REVIEW.md),
 [METHODOLOGY.md](../METHODOLOGY.md), the README's prose and the errata lists still state some of these figures by
 hand: update them with the data file. `tools/render.py` only reads the errata files; it never writes them.
 

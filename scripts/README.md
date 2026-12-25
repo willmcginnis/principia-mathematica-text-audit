@@ -18,12 +18,13 @@ Not part of the pipeline: `apply_report_to_source.py` applies the Vol I final re
 [errata/vol1.md](../errata/vol1.md)) to a downloaded copy of Project Gutenberg's 78050-src.htm and, with
 `--with-additions`, also the 327 entries added after it
 ([errata/vol1-additions/](../errata/vol1-additions/README.md)). It needs only that file and this repository. With
-`--check-diffs` it needs no download: it checks that the two diffs, `errata/vol1-source-changes.diff` and
-`errata/vol1-additions/changes.diff`, give exactly the entries on the pages. `doc_hygiene.py` checks the Markdown
-pages for notes recording when a page was edited, for dates outside the tables that may carry one, and for a principle
-stated away from its home without a link to it ([CONTRIBUTING.md](../CONTRIBUTING.md#code-and-documents));
-`--selftest` checks the checker. The workflow in `.github/workflows/check.yml` runs both, and `--check-diffs`, on
-every push and pull request.
+`--check-diffs` it needs no download. For `errata/vol1-source-changes.diff` and `errata/vol1-additions/changes.diff`,
+it checks that reversing the first diff's line replacements recovers the original file and that the second diff's
+replacements reproduce entries 108–434. It does not check entries 1–107 against their page or validate hunk lengths.
+`doc_hygiene.py` checks the Markdown pages for notes recording when a page was edited, for dates outside the tables
+that may carry one, and for a principle stated away from its home without a link to it
+([CONTRIBUTING.md](../CONTRIBUTING.md#code-and-documents)); `--selftest` checks the checker. The workflow in
+`.github/workflows/check.yml` runs both, and `--check-diffs`, on every push and pull request.
 
 Not included: the Vol III scripts (they read DP's unpublished text); the control-group scoring scripts
 (they read a third-party register that has no licence, see [METHODOLOGY.md §6](../METHODOLOGY.md#6-control-group-a-regression-benchmark));

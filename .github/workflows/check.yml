@@ -35,5 +35,5 @@ jobs:
       - name: Generated tables and charts match data/audit.json
         run: python3 tools/render.py --check
 
-      - name: The Vol I diffs give exactly the entries on the pages
+      - name: The first Vol I diff leads back to the original file, the second reproduces entries 108-434
         run: python3 scripts/apply_report_to_source.py --check-diffs

@@ -17,9 +17,10 @@ With --with-additions, entries 108 to 434 are applied as well. They have not bee
 9636529b27e2164cae212df0b8d27de5c853da72c6f341f69f3efe1e2ced46fb and differs from the file that was sent in 324 lines
 (errata/vol1-additions/changes.diff).
 
---check-diffs needs no download and writes nothing. It takes the corrected file that was sent, which is in this
-repository, and exits 1 unless errata/vol1-source-changes.diff, taken back out of it, gives the original 78050-src.htm
-named above, and errata/vol1-additions/changes.diff, put into it, gives the same file as entries 108 to 434.
+--check-diffs needs no download and writes nothing. Starting from the corrected file that was sent, which is in this
+repository, it checks that reversing the line replacements of errata/vol1-source-changes.diff recovers the original
+file and that the replacements of errata/vol1-additions/changes.diff reproduce entries 108 to 434; if not, it exits 1.
+It does not check entries 1 to 107 against their page or validate hunk lengths.
 
 The report's entries are read from the fenced block in section 2 of errata/vol1.md, and the additions from the fenced
 blocks marked "text" in errata/vol1-additions/README.md:
@@ -119,7 +120,8 @@ def check_diffs():
     if apply_diff(sent, read_text("vol1-additions", "changes.diff")) != text:
         sys.exit("errata/vol1-additions/changes.diff does not give the same file as the entries on "
                  "errata/vol1-additions/README.md")
-    print("errata/vol1-source-changes.diff and errata/vol1-additions/changes.diff give exactly the entries on the pages")
+    print("errata/vol1-source-changes.diff leads back to the original file; errata/vol1-additions/changes.diff "
+          "reproduces entries 108 to 434")
 
 
 def main():

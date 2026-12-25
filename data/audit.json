@@ -6,14 +6,14 @@
       "counted": "counted from a file in this repository, named in its from; tools/render.py --check counts it again and fails if the two differ",
       "sum": "the sum of the figures named in its of; checked",
       "difference": "the first figure named in its of, minus the others; checked",
-      "copied": "copied from the source named in its from, which is never a table made from this file: the hand-written text of a page, where tools/render.py --check looks for the number, or the scoring of the human check in the private source repository, which nothing here can check. The number is not recounted or recomputed."
+      "copied": "copied from the source named in its from, without being recounted or recomputed. For copied sources written as PAGE.md, description, the check looks for the number anywhere outside generated regions on that page. It does not verify its meaning or the cited section. The scoring of the human check is in the private source repository, and nothing here checks it."
     },
     "check_sum_of": "where a figure has check_sum_of, its value must also equal the sum of the figures named there; checked",
     "notes": [
       "Percentages and their 95% intervals are whole percents, as the pages print them; the unrounded estimates are in the private source repository.",
       "The expected real differences are the pipeline's rows times the unrounded precision, so they cannot be recomputed from the rounded percentages here; they are copied.",
       "Lists of one volume overlap and are not added together (docs/STATUS.md): the Vol I body rows include at least one entry of the final report (the row for ✱4·42, entry 9), and many of the entries added after the report are also body rows or tier-2 rows.",
-      "docs/STATUS.md's Details by volume, docs/HUMAN_REVIEW.md's prose, METHODOLOGY.md and the errata lists state some of these figures in hand-written text; apart from the figures copied from it, nothing checks that text against this file (docs/MAINTAINING.md)."
+      "docs/STATUS.md's Details by volume, docs/HUMAN_REVIEW.md's prose, METHODOLOGY.md and the errata lists state some of these figures in hand-written text; nothing checks that text against this file, beyond looking for each copied number on its page (docs/MAINTAINING.md)."
     ]
   },
   "figures": {
@@ -103,7 +103,7 @@
   },
   "readme_summary": [
     "**{vol1_final_report} entries for Volume I have been checked by a person, one by one, and sent to Project Gutenberg**, with a corrected source file that it asked for. It has not yet applied the changes to the ebook ([correspondence](errata/vol1.md#correspondence-with-project-gutenberg)).",
-    "**{vol1_added} more entries for Volume I, added since, were read by AI models only.** They are awaiting human check and have not been sent, and [their list](errata/vol1-additions/README.md) is not complete.",
+    "**{vol1_added} more entries for Volume I, added since, were read by AI models and have not been checked individually by a person.** They are awaiting human check and have not been sent, and [their list](errata/vol1-additions/README.md) is not complete.",
     "**The candidates in Volumes II and III** were checked by a person in a sample only. None of them has been reported."
   ],
   "readme_status": {
