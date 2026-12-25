@@ -1,32 +1,35 @@
 # Principia Mathematica text audit: errata tracker
 
-> **Work in progress.** The first human check is complete: one person checked every Vol I report
-> entry, and a stratified sample of the pipeline's candidates, against the scan, blind (one sample answer was
-> not; see below). Its results are below.
-> Rows that were not in that check are model-pipeline output, awaiting human check. The Vol I report (107
-> entries) has been sent to Project Gutenberg's errata address. Project Gutenberg asked for and received a
-> corrected source file, and has not yet applied the changes to the ebook
-> ([correspondence](errata/vol1.md#correspondence-with-project-gutenberg)). Nothing else has been reported
-> upstream yet.
-
 This project checks the digital texts of Whitehead & Russell's *Principia Mathematica* (first edition,
-1910–1913) against page images of the printed books. Project Gutenberg published Volume I (#78050) and
-Volume II (#78255) in 2026, and Distributed Proofreaders (DP) is still preparing Volume III. They are careful
-LaTeX transcriptions of a very hard typesetting job: dense dot-punctuated logic, arrows over letters, inverted
-glyphs, hand-set subscripts. Small discrepancies can remain despite careful proofreading. This audit tries to
-find them systematically. Each page is read blind by AI models and compared with the digital text, after
-applying the normalization rules described in [METHODOLOGY.md](METHODOLOGY.md). Selected disagreements are
-then judged against the print. What survives, once a person has checked it, goes back to the people who
-maintain the texts. This repository tracks what has been found so far.
+1910–1913) against page images of the printed books, and lists the places where they differ. Project Gutenberg
+published Volume I (#78050) and Volume II (#78255) in 2026, and Distributed Proofreaders (DP) is still preparing
+Volume III. They are careful LaTeX transcriptions of a very hard typesetting job: dense dot-punctuated logic,
+arrows over letters, inverted glyphs, hand-set subscripts. Small discrepancies can remain despite careful
+proofreading.
 
-**Everything here is provisional and will change as the review continues.**
+AI models read the page images without seeing the digital text, and a program compares their readings with it.
+Selected disagreements are then judged against the print. What survives, once a person has checked it, goes back to
+the people who maintain the texts. Not every page has had the same reading: some pages of Volume I were read once
+instead of twice, and five were not compared ([which pages](METHODOLOGY.md#2-blind-reading)).
+
+**This is work in progress, and everything here is provisional.** So far:
+
+<!-- generated:readme-summary:start -->
+- **107 entries for Volume I have been checked by a person, one by one, and sent to Project Gutenberg**, with a corrected source file that it asked for. It has not yet applied the changes to the ebook ([correspondence](errata/vol1.md#correspondence-with-project-gutenberg)).
+- **327 more entries for Volume I, added since, were read by AI models only.** They are awaiting human check and have not been sent, and [their list](errata/vol1-additions/README.md) is not complete.
+- **The candidates in Volumes II and III** were checked by a person in a sample only. None of them has been reported.
+<!-- generated:readme-summary:end -->
 
 ## Status at a glance
+
+In the table, **precision** is the share of the sampled candidates where the reviewer also read the print as the
+pipeline did, weighted by kind of difference, with its 95% interval in brackets
+([how it was measured](docs/HUMAN_REVIEW.md#results)).
 
 <!-- generated:readme-status:start -->
 | Volume | Digital text | Candidates | Checked by a person | Sent upstream | List |
 |---|---|---|---|---|---|
-| **I** (1910) | Gutenberg #78050 | final report of 107 entries (the 96 of the revised draft report and the 11 confirmed additions, merged); [327 entries added later](errata/vol1-additions/README.md), read by AI models, awaiting human check; other candidates counted in [docs/STATUS.md](docs/STATUS.md) | all 102 entries of the earlier draft and the 11 additions, one by one; body and Introduction rows by a sample, precision 93% (78–98%). Body and Introduction rows in neither check, and the 327 entries added later, are awaiting human check | final report sent to Project Gutenberg's errata address, with a corrected source file; not yet applied to the ebook. The entries added later have not been sent | [errata/vol1.md](errata/vol1.md) |
+| **I** (1910) | Gutenberg #78050 | final report of 107 entries; [327 entries added later](errata/vol1-additions/README.md); other candidates counted in [docs/STATUS.md](docs/STATUS.md) | all 102 entries of the earlier draft and the 11 additions, one by one; body and Introduction rows by a sample, precision 93% (78–98%). Body and Introduction rows in neither check, and the 327 entries added later, are awaiting human check | final report sent to Project Gutenberg's errata address, with a corrected source file; not yet applied to the ebook. The entries added later have not been sent | [errata/vol1.md](errata/vol1.md) |
 | **II** (1912) | Gutenberg #78255 | 156 candidates; 3 published errata that appear not to have been applied | sample only, precision 94% (80–98%); the other rows are awaiting human check, and the 3 errata await human confirmation | not reported | [errata/vol2.md](errata/vol2.md) |
 | **III** (1913) | DP, in progress | 161 candidates on 111 DP pages | sample only, precision 91% (72–98%); the other rows are awaiting human check | not yet; will go to DP through their process | counts only (DP text unpublished) |
 
@@ -37,19 +40,20 @@ The full status, stage by stage and with every count and caveat, is in [docs/STA
 
 ## Where to find things
 
-| Page | What it holds | Changes |
-|---|---|---|
-| [errata/vol1.md](errata/vol1.md) | every Vol I report entry with its human-check status, the final report as sent, the confirmed additions, and the correspondence with Project Gutenberg | when an entry's status changes or Project Gutenberg answers |
-| [errata/vol1-additions/](errata/vol1-additions/README.md) | Vol I entries added after the report: read by AI models, awaiting human check, not sent | when an entry is added or checked |
-| [errata/vol2.md](errata/vol2.md) | Vol II candidates, unapplied published errata and set-aside rows | when a row or its status changes |
-| [docs/STATUS.md](docs/STATUS.md) | the detailed status, stage by stage and volume by volume, with every count and caveat | with each routine update |
-| [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md) | the human check: procedure, results by volume, withdrawn items, sample design | when the human check changes |
-| [METHODOLOGY.md](METHODOLOGY.md) | method and limitations; the code is in [scripts/](scripts/) (see [scripts/README.md](scripts/README.md) for what is missing) | when the method changes |
-| [docs/GLOSSARY.md](docs/GLOSSARY.md) | terms used on these pages | rarely |
-| [docs/RELATED_WORK.md](docs/RELATED_WORK.md) | related work and credits | rarely |
-| [docs/MAINTAINING.md](docs/MAINTAINING.md) | what an update touches, and how the generated tables and charts are made | rarely |
-| [data/audit.json](data/audit.json) | every figure the generated tables and charts show, with where each comes from | with each routine update |
-| [CHANGELOG.md](CHANGELOG.md) | what changed | with every change a reader would notice |
+| Page | What it holds |
+|---|---|
+| [errata/vol1.md](errata/vol1.md) | Vol I: every report entry with its human-check status, the final report as sent, the confirmed additions, and the correspondence with Project Gutenberg |
+| [errata/vol1-additions/](errata/vol1-additions/README.md) | Vol I: the entries added after the report, read by AI models, awaiting human check, not sent |
+| [errata/vol2.md](errata/vol2.md) | Vol II: candidates, unapplied published errata and set-aside rows |
+| [errata/README.md](errata/README.md) | what else is in `errata/`: the corrected Vol I source file and the diffs |
+| [docs/STATUS.md](docs/STATUS.md) | the detailed status, stage by stage and volume by volume, with every count and caveat |
+| [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md) | the human check: procedure, results by volume, withdrawn items, sample design |
+| [METHODOLOGY.md](METHODOLOGY.md) | method, parameters, control group and limitations; the code is in [scripts/](scripts/) (see [scripts/README.md](scripts/README.md) for what is missing) |
+| [docs/GLOSSARY.md](docs/GLOSSARY.md) | terms used on these pages |
+| [docs/RELATED_WORK.md](docs/RELATED_WORK.md) | related work and credits |
+| [CHANGELOG.md](CHANGELOG.md) | what changed |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | how to report a discrepancy |
+| [docs/MAINTAINING.md](docs/MAINTAINING.md) | for whoever updates these pages: what an update touches, the data file, the tools and the checks |
 
 The Lean formalization is in the companion repository
 [principia-mathematica-lean](https://github.com/willmcginnis/principia-mathematica-lean).
@@ -73,15 +77,19 @@ pipeline's development, to give a recall estimate. Details and limitations: [MET
 
 ## Human review
 
-**The first human check is complete.** One person answered all 224 active items on a private review page: the 102
-entries of the earlier Vol I draft and its 11 additions, one by one, and a stratified sample of 111 items drawn from
-the pipeline's candidates and from rows the first judge rejected, against the scan. The [entries added after the final report](errata/vol1-additions/README.md) are
-awaiting human check. The check was blind, with one exception: one scored sample answer (✱50·72, p. 355) is not blind. The
-method used to calculate the intervals was chosen when the answers were scored, although
-the published sample plan had promised to state it before any answers were scored. The plan also allowed 32 more items for a volume whose result was
-"borderline" and promised to define that word before scoring; it was never defined, and no items were added on
-that ground. These points are described in full, with the
-procedure, the withdrawn items and the sample design, in [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md).
+**The first human check is complete.** One person compared the 102 entries of the earlier Vol I draft and its 11
+additions with the scan, one by one: 96 of the 102 were confirmed, 1 was removed and 5 are held, because the reviewer
+could not confirm them; all 11 additions were confirmed. The same person answered a stratified sample of 111 items
+drawn from the pipeline's candidates and from rows the first judge rejected. That makes 224 items, all answered on a
+private review page. The [entries added after the final report](errata/vol1-additions/README.md) were not in it and
+are awaiting human check.
+
+The check was blind, with one exception: one scored sample answer (✱50·72, p. 355) is not blind. The method used to
+calculate the intervals was chosen when the answers were scored, although the published sample plan had promised to
+state it before any answers were scored. The plan also allowed 32 more items for a volume whose result was
+"borderline" and promised to define that word before scoring; it was never defined, and no items were added on that
+ground. These points are described in full, with the procedure, the withdrawn items and the sample design, in
+[docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md).
 
 <!-- generated:readme-precision:start -->
 All three volumes together: precision **93%** (85–97%) from 86 scored items, on the 574 rows the sample covers. By volume, with the population each estimate covers: [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md#results).
@@ -116,9 +124,12 @@ Will McGinnis set the goals, made the judgement calls, and reviews what goes out
 transcription, comparison, adjudication and most of the code were done by AI models working
 under that direction:
 
-- **Claude (Anthropic)**, Opus 5.5: orchestration, code, the forced-choice image checks, the readings of the
-  earlier Vol I proposition pass, and these documents. Claude Sonnet 5.5 was a judge in that earlier pass.
-- **OpenAI Codex**: the blind page readings and the independent veto judge.
+- **Claude (Anthropic)**, first Opus 5.5, now Opus 5.6: orchestration, code, the forced-choice image checks, the
+  readings of the earlier Vol I proposition pass, the entries added after the Vol I report, each read on the page
+  image, and these documents. Claude Sonnet 5.5 was a judge in the earlier proposition pass.
+- **OpenAI's models**: with Codex, the blind page readings and the independent veto judge. An OpenAI model also read
+  the demonstrations in large parts of Volume I for lines that are false, which led to some of the later entries
+  ([which](errata/vol1-additions/README.md#in-the-summary-of-30-and-in-32-to-38-entries-289-to-327)).
 
 The methodology was also checked by an external model review. Model output is treated as evidence, not as truth
 ([METHODOLOGY.md](METHODOLOGY.md)).
@@ -138,34 +149,6 @@ Mathematics Collection via HathiTrust (Vol III). The full list, with links, is i
 To report a discrepancy against the scans, see [CONTRIBUTING.md](CONTRIBUTING.md). Every errata entry is checked
 by a person against the scan before it is submitted, and please do not paste unposted Distributed Proofreaders
 text into issues.
-
-## Repository layout
-
-```
-README.md             this file: what the audit is, status, links
-CHANGELOG.md          dated changes
-CONTRIBUTING.md       how to report a discrepancy
-CITATION.cff          how to cite
-METHODOLOGY.md        the pipeline, its parameters, the control group, and the limitations
-docs/STATUS.md        the detailed status, volume by volume
-docs/HUMAN_REVIEW.md  the human check: procedure, results, withdrawn items, sample design
-docs/MAINTAINING.md   what an update touches, and how the generated tables and charts are made
-docs/charts/          the two charts, each as a light and a dark SVG, drawn by tools/render.py
-docs/GLOSSARY.md      terms used on these pages
-docs/RELATED_WORK.md  related work and credits
-errata/README.md      what is in errata/, with links
-errata/vol1.md        Vol I: all 102 drafted entries with their human-check status, the final report (107 entries: the 96 of the revised draft report and the 11 confirmed additions, merged), the 6 not in it, and the 11 additions (1 body row re-found by the Lean replay, 10 new candidates), and the correspondence with Project Gutenberg
-errata/vol1-source-changes.diff  Vol I: diff between Project Gutenberg's original 78050-src.htm and the corrected file written by scripts/apply_report_to_source.py (107 changed lines)
-errata/vol1-corrected-source/    Vol I: Project Gutenberg's 78050-src.htm with the 107 entries applied (a snapshot made for Project Gutenberg's errata process), and a note on what it is
-errata/vol1-additions/           Vol I: the entries added after the report (published corrections the ebook lacks or has only in part, and transcription differences), awaiting human check and not sent, with a diff that applies on top of the corrected file
-errata/vol2.md        Vol II: published errata apparently not applied, the 156 candidates, and the 73 set-aside rows; sample-checked, rows awaiting human check
-scripts/              the code for the Vol I and Vol II pipeline (see scripts/README.md for what is missing)
-scripts/doc_hygiene.py           the documentation check: notes recording an edit, dates outside the tables that may carry one, and principles stated away from their home without a link
-.github/workflows/check.yml      runs both checks on every push and pull request
-data/audit.json       every figure the generated tables and charts show, with where each comes from
-tools/render.py       writes the generated tables and the charts from data/audit.json; --check checks them
-tools/charts.py       draws the charts
-```
 
 ## How to cite
 

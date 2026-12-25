@@ -1,5 +1,7 @@
 # Volume I: 327 entries added after the report
 
+**The list is not complete** ([how much of the volume was read](#how-much-of-volume-i-was-read)).
+
 **These 327 entries have not been sent to Project Gutenberg. As entries, all of them are
 ["awaiting human check"](../../docs/GLOSSARY.md).** Project
 Gutenberg received the [107-entry report](../vol1.md#2-the-final-report-107-entries), the
@@ -17,6 +19,16 @@ one on the page images. They are of two kinds:
 
 [`changes.diff`](changes.diff) has the 324 lines they change. It applies on top of the corrected file that was sent
 ([below](#applying-them)).
+
+## How much of Volume I was read
+
+- **In full, beside the ebook's source:** p. 197, pp. 369 to 375 and pp. 378 to 518 of the 1910 print. Claude read them
+  whole, once. It is one reading by one AI model, so small differences may be left there too.
+- **The other pages** were compared with the ebook by machine readings of the page images, a few of them not at all
+  ([METHODOLOGY §2](../../METHODOLOGY.md#2-blind-reading) says which, and how often each was read), and by eye only at the
+  places named on this page and in the report. ✱40 to ✱43 and ✱50 to ✱52 were also read in the print for the Lean formalization,
+  but no full comparison with the ebook's source is recorded for them. More differences are to be expected on all these
+  pages.
 
 ## The published errata and the ebook
 
@@ -322,9 +334,10 @@ members of \(CʻP\), and \(\overrightarrow{F}^{2}ʻP\) is all members of
 | 148 | p. 625 (DjVu page 647) | p. 595 |
 
 12 of these 23 places (entries 126 to 128, 130 to 133, 142, 143 and 145 to 147) are also among the 215 body rows
-counted in [docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-78050), so they do not add to that
-count. The human check took a sample of those rows, some of these places among them, and publishes no individual
-answers for these places, so every entry here is awaiting human check until it has been checked as an entry.
+counted in [docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-78050), and one (entry 144) is among
+the 47 tier-2 rows counted there, so they do not add to those counts. The human check took a sample of those rows,
+some of these places among them, and publishes no individual answers for these places, so every entry here is awaiting
+human check until it has been checked as an entry.
 
 ### In ✱50 to ✱52 (entries 149 to 170)
 
@@ -1246,16 +1259,19 @@ the demonstration of ✱73·701 has entry 145.
 
 ### In the Summary of ✱30 and in ✱32 to ✱38 (entries 289 to 327)
 
-None of these 39 places was new. Earlier comparisons of the ebook with the print had found all of them, 28 of them by the
-program that found entries 194 to 199. An AI model then read every demonstration in ✱30 to ✱71 for lines that are false,
-for the most part in the ebook's text. It named 29 of the 39 places: some have false lines, the others are slips it
-noted on the way. Claude read each line it named on the page image, to see whether the slip is the print's or the
-ebook's. The model did not name the places of the other ten, entries 289 to 295, 297, 300 and 308, which are also in
-✱30 to ✱38.
+None of these 39 places was new. Earlier comparisons of the ebook with the print had found all of them, 28 of them by
+the program that found entries 194 to 199. An OpenAI model then read every demonstration in ✱30 to ✱71 for lines that
+are false, for the most part in the ebook's text. It named 29 of the 39 places: some have false lines, the others are
+slips it noted on the way. Claude read each line it named on the page image, to see whether the slip is the print's or
+the ebook's. The model did not name the places of the other ten, entries 289 to 295, 297, 300 and 308, which are also
+in ✱30 to ✱38.
 
 Fourteen of the entries are in the statement of a proposition, two are in definitions, 15 are in demonstrations and
 eight are in paragraphs and remarks between the propositions. Claude read each line on the 1910 page image once in its
 place and twice more as a strip by itself. The second edition agrees with the 1910 print at all 39.
+
+These pages, 247 to 313, were [not read in full](#how-much-of-volume-i-was-read): the ebook was compared with the page
+images by eye only at the places named here.
 
 ```text
 289. Paragraph after *30·37, p. 247, images/2452.svg
@@ -1513,27 +1529,28 @@ change the meaning. Claude read the line on the 1910 page image on three occasio
 
 **The entry is not about the statement of ✱35·89, which is wrong in the 1910 print and right in the ebook.** The print
 has "(α ↑ β) | (β ↑ γ) = (β ↑ γ)", which is false when α is empty and β and γ are not. The authors corrected the last
-part to "α ↑ γ" in the "Additional Errata to Volume I" (p. 289, 1st line; one of
-[the 42 above](#the-published-errata-and-the-ebook)). The ebook has that correction, and so has the corrected file that
-was sent. One of the 47 tier-2 rows is this difference in the statement. The line of entry 328 is not among the 215 body
-rows or the 47 tier-2 rows, and it was not in the human check. The entry is awaiting human check.
+part to "α ↑ γ" in the "Additional Errata to Volume I" (p. 289, 1st line; one of [the 42
+above](#the-published-errata-and-the-ebook)). The ebook has that correction, and so has the corrected file that was
+sent. The line of entry 328 is not among the 215 body rows or the 47 tier-2 rows, and it was not in the human check.
+The entry is awaiting human check.
 
 ### In ✱9 to ✱24, ✱81 to ✱88 and ✱90 to ✱97 (entries 329 to 434)
 
-Of these 106 places, 103 were not new. Earlier comparisons of the ebook with the print had found them, 75 of them by the
-program that found entries 194 to 199. An AI model then read the demonstrations of ✱9 to ✱25, ✱80 to ✱88 and ✱90 to ✱97 for
-lines that are false, for the most part in the ebook's text. It named 87 of the 106 places: some have false lines, the
-others are slips it noted on the way. Claude read each line it named on the page image, to see whether the slip is
-the print's or the ebook's. Three of the 87 were on none of our earlier lists: entry 405, and entries 389 and 390, where
-the ebook has the sign for a converse in place of a circumflex. The other 19 places (335, 339 to 342, 360, 362, 365, 400, 401,
-404, 419, 420, 425, 427 and 429 to 432) were not named. They are on the same pages and were on the earlier lists.
+Of these 106 places, 103 were not new. Earlier comparisons of the ebook with the print had found them, 75 of them by
+the program that found entries 194 to 199. An OpenAI model then read the demonstrations of ✱9 to ✱25, ✱80 to ✱88 and
+✱90 to ✱97 for lines that are false, for the most part in the ebook's text. It named 87 of the 106 places: some have
+false lines, the others are slips it noted on the way. Claude read each line it named on the page image, to see
+whether the slip is the print's or the ebook's. Three of the 87 were on none of our earlier lists: entry 405, and
+entries 389 and 390, where the ebook has the sign for a converse in place of a circumflex. The other 19 places (335,
+339 to 342, 360, 362, 365, 400, 401, 404, 419, 420, 425, 427 and 429 to 432) came from the earlier lists and were
+checked during the same work.
 
 Fifteen of the entries are in the statement of a proposition and one is in the hint after a statement, five are in
 definitions, 65 are in demonstrations, and 20 are in paragraphs, remarks and displayed lines between the propositions.
 Claude read each line on the 1910 page image. The second edition agrees with the 1910 print at all 106.
 
-These pages were not read line by line. For these entries the ebook was compared with the page images only at the places
-named here, and the same holds for all the pages from p. 519 on. The full-page pass covered them by machine readings.
+These pages too were [not read in full](#how-much-of-volume-i-was-read): the ebook was compared with the page images by
+eye only at the places named here. The same holds for all the pages from p. 519 on.
 
 ```text
 329. *9·5, p. 141, images/1230.svg
@@ -1849,7 +1866,7 @@ DʻR=\breve{M}\{(\exists \gamma)
 391. *88·12, p. 563, images/6426.svg
 \supset _{\lambda }.\supset. \exists !P
 .\supset. \exists ==> . \exists
-(the line of Dem. before (2); the print has ⊃ once)
+(the line of Dem. before (2); the print has only one ⊃ before ∃!P)
 
 392. *88·31, p. 564, images/6444.svg
 \colon &\kappa\in \text{Cls}^{2}\,\text{excl}
@@ -2167,7 +2184,7 @@ letter in the ebook. It is draft entry 15, which the human check could not confi
   the sign | for the relative product. In the scan of the 1910 print there is only a faint trace of that sign.
 - **✱82·43, p. 529, line (2).** The ebook has nothing before "(λ ↿ Q̆)“P_Δ‘λ", where the second edition (p. 506, in the
   1963 impression) has the sign |, which the line needs. In the scan of the 1910 print there is a gap with a faint trace.
-- **✱88·12 and ✱88·14, p. 563.** Both demonstrations end in the ebook with a second last line, "⊢ . (1) . ✱88·2 . ⊃ ⊢ .
+- **✱88·12 and ✱88·14, p. 563.** The ebook appends the same extra line to both demonstrations, "⊢ . (1) . ✱88·2 . ⊃ ⊢ .
   Prop". The print has that line only at the end of ✱88·22. Both places are among the 215 body rows. They are no entries
   because the form used here changes something inside one line, and the same line stands three times in the file.
 - **Three slips of the 1910 print that the ebook puts right.** In the demonstration of ✱54·41 (p. 378) the print cites
@@ -2196,7 +2213,7 @@ letter in the ebook. It is draft entry 15, which the human check could not confi
     demonstration of ✱64·32, and before the "(1)" in that of ✱64·33. In the demonstration of ✱72·4 (p. 469) the
     ebook has a dot after "≡", in the line citing ✱22·33, that the print does not have. In
     ✱80·291 (p. 508) it has three dots after ⊢, not two, and in line (2) of the demonstration of ✱80·511 (p. 511) a dot
-    after "(1)" that the print does not have. In the first line of the demonstration of ✱20·63 (p. 207) the ebook has a
+    after "(1)" that the print does not have. In the second line of the demonstration of ✱20·63 (p. 207) the ebook has a
     dot before ∨ that the print does not have, and in the demonstration of ✱14·23 and the remark after it (p. 191) it
     lacks the dot between the two factors.
   - Raised points in numbers. The print has a raised point where the ebook has a full stop in the bold number of ✱54·41
@@ -2221,16 +2238,16 @@ letter in the ebook. It is draft entry 15, which the human check could not confi
   - Layout. The ebook has fraction bars in the series for the sine (p. 437), where the print has oblique strokes. In
     the table of three definitions on p. 312 it lacks the ditto marks of the second line. Its markers for pp. 247, 262, 268,
     299, 307, 310, 384, 385, 391, 393, 400, 411, 418, 420, 422, 423, 425, 430, 436, 449, 455, 461, 463, 464, 465, 468,
-    479, 489, 503 and 507 stand before text that the print has on the page before, and it has no marker for p. 487.
+    479, 489, 503, 507 and 535 stand before text that the print has on the page before, and it has no marker for p. 487.
 
 This list is not complete. Not all the propositions named on this page were compared with the print line by line, and
 other differences in Volume I are known that are not entries yet.
 
 ## Left out: the erratum for ✱14·111
 
-This published correction is not in the ebook and is not proposed here, because it can be read in two ways, and one of
-them does not give the formula the proof needs. The last line of the demonstration of ✱14·111 (p. 184, images/1652.svg) has "x = c"
-twice in the 1910 print and in the ebook:
+This published correction is not in the ebook and is not proposed here, because its wording can be read in two ways,
+and the second edition took it in the way that does not give the formula the proof needs. The last line of the
+demonstration of ✱14·111 (p. 184, images/1652.svg) has "x = c" twice in the 1910 print and in the ebook:
 
 `(∃b, c) : φx . ≡ₓ . x = c : ψx . ≡ₓ . x = c : f(b, c)`
 
@@ -2242,6 +2259,9 @@ demonstration just before. To agree with them it is the first "x = c" of the las
 The demonstration has "x = c" three times: once in the line before the last, and twice in the last line. Counted from the
 beginning of the demonstration, the second is the first of the last line, and the erratum is right. Counted within the
 last line, it is the other one. The second edition changed that one, so its last line is still wrong.
+
+What the line needs is not in doubt: "x = b" for φ, as in the statement. The correction is left out because the erratum's
+words, as the second edition took them, change the other place.
 
 ## Applying them
 

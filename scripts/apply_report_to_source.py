@@ -3,6 +3,7 @@
 327 entries added after it (errata/vol1-additions/README.md).
 
 Usage: python3 scripts/apply_report_to_source.py [--with-additions] 78050-src.htm OUT.htm
+       python3 scripts/apply_report_to_source.py --check-diffs
 
 78050-src.htm is the MathJax source file of EBook #78050, in the ebook's 78050-src folder under "more files".
 It is not in this repository; download it from Project Gutenberg or a mirror. The copy this was run on is
@@ -15,6 +16,10 @@ errata/vol1-corrected-source/78050-src.htm.
 With --with-additions, entries 108 to 434 are applied as well. They have not been sent. OUT.htm then has sha256
 9636529b27e2164cae212df0b8d27de5c853da72c6f341f69f3efe1e2ced46fb and differs from the file that was sent in 324 lines
 (errata/vol1-additions/changes.diff).
+
+--check-diffs needs no download and writes nothing. It takes the corrected file that was sent, which is in this
+repository, and exits 1 unless errata/vol1-source-changes.diff, taken back out of it, gives the original 78050-src.htm
+named above, and errata/vol1-additions/changes.diff, put into it, gives the same file as entries 108 to 434.
 
 The report's entries are read from the fenced block in section 2 of errata/vol1.md, and the additions from the fenced
 blocks marked "text" in errata/vol1-additions/README.md:
@@ -35,6 +40,7 @@ the one after it, so applied as written the page would show two. For those entri
 bracket after the formula, and stops if the line does not have that shape."""
 import hashlib
 import os
+import re
 import sys
 import tempfile
 
@@ -74,8 +80,52 @@ def added_entries():
         return parse("\n\n".join(text_blocks(page.read())), ENTRIES + 1, ENTRIES + ADDITIONS)
 
 
+def apply_diff(text, diff, back=False):
+    """The text with a diff of whole changed lines, no context (as diff -U0 writes it), put in or taken back out;
+    None if it does not fit."""
+    lines = text.splitlines(keepends=True)
+    hunks = re.split(r"^@@ -(\d+)(?:,\d+)? \+(\d+)(?:,\d+)? @@.*\n", diff, flags=re.M)
+    if len(hunks) < 4:
+        return None
+    for i in range(1, len(hunks), 3):
+        old = [s[1:] for s in hunks[i + 2].splitlines(keepends=True) if s.startswith("-")]
+        new = [s[1:] for s in hunks[i + 2].splitlines(keepends=True) if s.startswith("+")]
+        at = int(hunks[i]) - 1
+        if back:
+            old, new, at = new, old, int(hunks[i + 1]) - 1
+        if len(old) != len(new) or not old or lines[at:at + len(old)] != old:
+            return None
+        lines[at:at + len(old)] = new
+    return "".join(lines)
+
+
+def read_text(*parts):
+    with open(os.path.join(HERE, "errata", *parts), "rb") as page:
+        return page.read().decode("utf-8")
+
+
+def check_diffs():
+    sent = read_text("vol1-corrected-source", "78050-src.htm")
+    if hashlib.sha256(sent.encode("utf-8")).hexdigest() != SENT_SHA256:
+        sys.exit("errata/vol1-corrected-source/78050-src.htm is not the file that was sent")
+    original = apply_diff(sent, read_text("vol1-source-changes.diff"), back=True)
+    if original is None or hashlib.sha256(original.encode("utf-8")).hexdigest() != SOURCE_SHA256:
+        sys.exit("errata/vol1-source-changes.diff does not lead from the original 78050-src.htm to the file that was sent")
+    text = sent
+    for number, _, context, old, new in added_entries():
+        if text.count(context) != 1 or context.count(old) != 1 or old == new:
+            sys.exit(f"entry {number} does not apply exactly once to the file that was sent")
+        text = text.replace(context, context.replace(old, new))
+    if apply_diff(sent, read_text("vol1-additions", "changes.diff")) != text:
+        sys.exit("errata/vol1-additions/changes.diff does not give the same file as the entries on "
+                 "errata/vol1-additions/README.md")
+    print("errata/vol1-source-changes.diff and errata/vol1-additions/changes.diff give exactly the entries on the pages")
+
+
 def main():
     args = sys.argv[1:]
+    if args == ["--check-diffs"]:
+        return check_diffs()
     with_additions = "--with-additions" in args
     if with_additions:
         args.remove("--with-additions")

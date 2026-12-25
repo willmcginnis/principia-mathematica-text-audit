@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="306" viewBox="0 0 880 306" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-<title>Precision in the blind human sample</title>
+<title>Precision in the human sample (blind, but for one answer)</title>
 <desc>Dot plot of estimated candidate precision. The share of scored candidates for which the reviewer selected the proposed print reading is reweighted to the population each estimate covers. Each dot has a 95% interval. One scored answer followed an unblinded discussion. Vol I 93% (78–98%) from 31 items scored, covering 268 rows; Vol II 94% (80–98%) from 32 items scored, covering 147 rows; Vol III 91% (72–98%) from 23 items scored, covering 159 rows; All three 93% (85–97%) from 86 items scored, covering 574 rows. The figures are also in the table below.</desc>
 <rect x="0.0" y="0.0" width="880.0" height="306.0" rx="0" fill="#0d1117"/>
-<text x="16.0" y="26.0" fill="#f0f6fc" font-size="15" font-weight="700" text-anchor="start">Precision in the blind human sample</text>
+<text x="16.0" y="26.0" fill="#f0f6fc" font-size="15" font-weight="700" text-anchor="start">Precision in the human sample (blind, but for one answer)</text>
 <text x="16.0" y="46.0" fill="#9198a1" font-size="12" text-anchor="start">The share of scored items where the reviewer picked the print reading the pipeline proposed, reweighted to the</text>
 <text x="16.0" y="62.0" fill="#9198a1" font-size="12" text-anchor="start">rows each estimate covers, with its 95% interval (Wilson&#x27;s, at the effective sample size).</text>
 <rect x="16.0" y="79.0" width="10.0" height="10.0" rx="2" fill="#338ced"/>

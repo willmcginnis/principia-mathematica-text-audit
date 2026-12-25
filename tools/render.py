@@ -11,8 +11,9 @@ from (docs/MAINTAINING.md). Every region this script writes is delimited by a pa
 `render.py` with no arguments rewrites every such region of README.md, docs/STATUS.md and
 docs/HUMAN_REVIEW.md, and draws each chart of docs/charts/ twice, NAME-light.svg and NAME-dark.svg, shown
 through a <picture> element. Before writing anything it checks the figures themselves: a figure marked
-counted is counted again from the errata list or diff named in its `from`, and a sum or difference is
-recomputed; if one disagrees, nothing is written.
+counted is counted again from the errata list or diff named in its `from`, a sum or difference is
+recomputed, and a figure copied from a page of this repository must stand in that page's hand-written text,
+outside every generated region, so that no figure is its own source; if one disagrees, nothing is written.
 
 `render.py --check` writes nothing and exits 1 if a figure disagrees with what it is counted or summed
 from, or if any generated region or chart on disk is not what the data gives, so a count edited by hand
@@ -20,10 +21,10 @@ inside a generated region, or a data file nobody re-rendered, fails. The workflo
 and pull request.
 
 Prose outside the markers is hand-written and never touched; nothing checks figures written in it. The
-text of a generated cell comes from data/audit.json with each number written as {name}, the name of a
-figure; a number written straight into that text is refused, so every count in a generated table comes
-from the figures. Markers are matched as fixed strings, and a marker that is missing, repeated, unknown or
-on the wrong page stops the run. The errata lists and files are only read, never written. Standard
+sentences, labels and headers taken from data/audit.json have each number written as {name}, the name of a
+figure; a number written straight into them is refused, so every count in a generated table comes
+from the figures. Markers are matched as fixed strings, and a marker that is missing, repeated, unknown, on
+the wrong page or inside another region stops the run. The errata lists and files are only read, never written. Standard
 library only.
 
 Usage: python3 tools/render.py [--check] [--root DIR]
@@ -51,7 +52,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import charts  # noqa: E402
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 
 REPO = Path(__file__).resolve().parent.parent
 DATA = "data/audit.json"
@@ -68,8 +69,9 @@ STATE_LEGEND = "✅ done · 🟡 partial / in progress · ⬜ not started · —
 PLACEHOLDER = re.compile(r"\{([a-z0-9_]+)\}")
 # A number in a cell's text that is not a figure: not part of a word (vol1), a proposition (✱4·42), an
 # ebook number (#78050) or an ordinal (2nd). Link destinations, code, page references, the number of one entry
-# (entry 108) and an edition's year are removed before this is applied.
-BARE_NUMBER = re.compile(r"(?<![\w✱#·.,/\-–])\d+(?!\d|st\b|nd\b|rd\b|th\b)")
+# (entry 108), a number in a name (tier-2) and an edition's year are removed before this is applied. A number
+# after a dash counts: it may be the upper end of an interval.
+BARE_NUMBER = re.compile(r"(?<![\w✱#·.,/])\d+(?!\d|st\b|nd\b|rd\b|th\b)")
 
 
 class DataError(Exception):
@@ -279,6 +281,7 @@ def templates(data: dict) -> list[tuple[str, str]]:
            for header in data[key]["headers"]]
     for i, row in enumerate(data["readme_status"]["rows"]):
         out += [(f"readme_status row {i + 1}", t) for t in row]
+    out += [(f"readme_summary item {i + 1}", t) for i, t in enumerate(data["readme_summary"])]
     out.append(("readme_precision", data["readme_precision"]))
     for i, row in enumerate(data["status_table"]["rows"]):
         out.append((f"status_table row {i + 1} label", row["label"]))
@@ -299,6 +302,7 @@ def lint(where: str, text: str) -> None:
     t = re.sub(r"`[^`]*`", "", t)
     t = re.sub(r"\bpp?\.\s*[0-9ivxlc]+(?:[–-][0-9ivxlc]+)?", "", t)
     t = re.sub(r"\bentry \d+\b", "", t)
+    t = re.sub(r"\b[a-z]+-\d+\b", "", t)
     t = re.sub(r"\b1[89]\d\d\b", "", t)
     m = BARE_NUMBER.search(t)
     if m:
@@ -308,7 +312,7 @@ def lint(where: str, text: str) -> None:
 
 def validate(data: dict) -> dict[str, int]:
     """Check the data file's shape; return the figures' values. Raises DataError."""
-    for key in ("meta", "figures", "readme_status", "readme_precision", "status_table", "precision", "lists"):
+    for key in ("meta", "figures", "readme_summary", "readme_status", "readme_precision", "status_table", "precision", "lists"):
         if key not in data:
             raise DataError(f"{DATA} has no {key!r}")
     figures = data["figures"]
@@ -374,15 +378,35 @@ def validate(data: dict) -> dict[str, int]:
     return vals
 
 
+def hand_written(root: Path, rel: str) -> str:
+    """A page without its generated regions."""
+    out, inside = [], False
+    for s in read(root, rel).split("\n"):
+        if marker_name(s, START_SUFFIX) is not None:
+            inside = True
+        elif marker_name(s, END_SUFFIX) is not None:
+            inside = False
+        elif not inside:
+            out.append(s)
+    return "\n".join(out)
+
+
 def check_figures(root: Path, data: dict, vals: dict[str, int]) -> list[str]:
-    """Each figure against what it is counted or summed from; returns the differences."""
+    """Each figure against what it is counted, summed or copied from; returns the differences."""
     out = []
+    pages = {}
     for name, f in data["figures"].items():
         v = f["value"]
         if f["kind"] == "counted":
             got = COUNTERS[name](root)
             if got != v:
                 out.append(f"{name} is {v} in {DATA}, but {f['from']} gives {got}")
+        elif f["kind"] == "copied" and f["from"].split(", ")[0].endswith(".md"):
+            page = f["from"].split(", ")[0]
+            text = pages.setdefault(page, hand_written(root, page))
+            if not re.search(rf"(?<![\d,.])(?:{v}|{charts.num(v)})(?![\d]|,\d)", text):
+                out.append(f"{name} is {v} in {DATA}, copied from {f['from']}, but the hand-written text of {page} "
+                           "does not have that number")
         elif f["kind"] == "sum":
             got = sum(vals[o] for o in f["of"])
             if got != v:
@@ -427,6 +451,10 @@ def table(headers: list[str], rows: list[list[str]]) -> list[str]:
 
 
 STAMP = ["", "<sub>Generated from `data/audit.json` by `tools/render.py`.</sub>"]
+
+
+def block_readme_summary(data: dict, vals: dict[str, int], depth: int) -> list[str]:
+    return [f"- {fill(t, vals)}" for t in data["readme_summary"]]
 
 
 def block_readme_status(data: dict, vals: dict[str, int], depth: int) -> list[str]:
@@ -494,6 +522,7 @@ def chart_block(name: str):
 
 
 BLOCKS = {
+    "readme-summary": block_readme_summary,
     "readme-status": block_readme_status,
     "readme-precision": block_readme_precision,
     "status-table": block_status_table,
@@ -506,7 +535,7 @@ BLOCKS = {
 # Every file with generated regions, and exactly the blocks it must carry, in order. A marker removed,
 # renamed, moved to another page or repeated stops the run, so a page cannot silently stop being checked.
 TARGETS = {
-    "README.md": ("readme-status", "readme-precision"),
+    "README.md": ("readme-summary", "readme-status", "readme-precision"),
     "docs/STATUS.md": ("status-table", "chart-lists", "lists-table"),
     "docs/HUMAN_REVIEW.md": ("chart-precision", "precision-table"),
 }
@@ -554,6 +583,8 @@ def render_file(root: Path, rel: str, data: dict, vals: dict[str, int]) -> str:
         out.append(line)
         index += 1
         while index < len(lines) and marker_name(lines[index], END_SUFFIX) != name:
+            if lines[index].strip().startswith(START_PREFIX):
+                raise DataError(f"{rel}: a marker inside the generated block {name!r}: {lines[index].strip()!r}")
             index += 1
         if index == len(lines):
             raise DataError(f"{rel}: generated block {name!r} is never closed")
@@ -597,7 +628,7 @@ def run(root: Path, check: bool) -> int:
     for d in differences:
         print(f"render.py: figure: {d}")
     if differences and not check:
-        print(f"render.py: {len(differences)} figure(s) disagree with what they are counted or summed from; "
+        print(f"render.py: {len(differences)} figure(s) disagree with what they are counted, summed or copied from; "
               "nothing written", file=sys.stderr)
         return 1
     if check:
@@ -639,7 +670,7 @@ def run(root: Path, check: bool) -> int:
 # self-test
 # --------------------------------------------------------------------------
 
-COPIED = ("README.md", "docs/STATUS.md", "docs/HUMAN_REVIEW.md", DATA, "errata/vol1.md", "errata/vol2.md",
+COPIED = ("README.md", "METHODOLOGY.md", "docs/STATUS.md", "docs/HUMAN_REVIEW.md", DATA, "errata/vol1.md", "errata/vol2.md",
           "errata/vol1-source-changes.diff", ADDED)
 
 
@@ -740,6 +771,40 @@ def selftest() -> int:
             block = f"\n\n{last + ahead}. *1·1, p. 98, no image\nold line\nold ==> new\n(a planted entry)"
             (root / ADDED).write_text(text[:at] + block + text[at:], encoding="utf-8")
         return mutate
+
+    def marker_refused(root: Path) -> int:
+        """render.py, asked to write, must stop at a marker inside a region and leave every file as it was."""
+        before = generated(root)
+        code = run(root, check=False)
+        return 99 if generated(root) != before else code
+
+    def into_status_table(*lines: str):
+        """The lines put into the README's status-table region, after its first row."""
+        def mutate(root: Path) -> None:
+            before = region(root, "README.md", "readme-status")
+            head, rest = before.split("\n|---", 1)
+            edit(root, "README.md", before, "\n".join([head, *lines]) + "\n|---" + rest)
+        return mutate
+
+    def one_end_bare(end: str, other: str):
+        """One end of the precision line's interval written as its number, the other left as {name}."""
+        def change(d: dict) -> None:
+            value = d["figures"][end]["value"]
+            text = d["readme_precision"]
+            if f"{{{end}}}" not in text or f"{{{other}}}" not in text:
+                raise AssertionError("self-test setup: the precision line has no such interval")
+            d["readme_precision"] = text.replace(f"{{{end}}}", str(value))
+        return lambda root: edit_data(root, change)
+
+    def circular(root: Path) -> None:
+        """A copied figure moved out of the hand-written text, so that only the generated table still has it."""
+        text = (root / "docs/STATUS.md").read_text(encoding="utf-8")
+        head, tail = text.split("## Details by volume", 1)
+        value = charts.num(figure_value(root, "vol2_pages"))
+        if value not in tail or value not in head:
+            raise AssertionError("self-test setup: vol2_pages is not in both parts of docs/STATUS.md")
+        (root / "docs/STATUS.md").write_text(head + "## Details by volume" + tail.replace(value, "all"),
+                                             encoding="utf-8")
 
     def bump(name: str):
         """The figure's current value plus one."""
@@ -871,6 +936,17 @@ def selftest() -> int:
          True, 2),
         ("a number written straight into a volume label of the precision results",
          lambda root: edit_data(root, lambda d: d["precision"][0].update(volume="Vol 1")), True, 2),
+        ("the upper end of an interval written as a number, the lower end left as a figure",
+         one_end_bare("all_precision_high", "all_precision_low"), True, 2),
+        ("the lower end written as a number, the upper end left as a figure",
+         one_end_bare("all_precision_low", "all_precision_high"), True, 2),
+        ("a second start marker inside its own region", into_status_table(
+            f"{START_PREFIX}readme-status{START_SUFFIX}"), marker_refused, 2),
+        ("a whole region of another page inside a region", into_status_table(
+            f"{START_PREFIX}lists-table{START_SUFFIX}", f"{START_PREFIX}lists-table{END_SUFFIX}"), marker_refused, 2),
+        ("a copied figure that the hand-written text of its page does not have", bump("vol2_pages"),
+         write_mode_refuses, 1),
+        ("a copied figure that only a generated table still has", circular, True, 1),
         ("an unknown figure in a cell's text",
          lambda root: edit_data(root, lambda d: d["readme_status"]["rows"][2].__setitem__(2, "{vol9_rows} rows")),
          True, 2),
@@ -906,12 +982,14 @@ def selftest() -> int:
         return 1
     print(f"render.py self-test: ok ({len(cases)} cases: the unchanged repository passes; hand edits inside "
           "generated tables, the precision line and a chart, a missing chart, a counted figure that disagrees with "
-          "the errata lists, a row removed from them, an entry added without the data file, a sum that does not add up on pages written from it and a "
+          "the errata lists, a row removed from them, an entry added without the data file, a sum that does not add up on pages written from it, "
+          "a copied figure that is not in the hand-written text of its page and a "
           "label showing a figure's name in place of its value fail the check, and render.py refuses to write "
           "over such a figure; figure names in a row label, a list's volume and name, the status tables' headers "
           "and a precision volume label are filled in; a pipe in a header renders as one cell; a number written "
-          "into a cell's text, a header or a "
-          "volume label, an unknown or unused figure, removed markers and a stray chart file are errors; "
+          "into a cell's text, a header, a "
+          "volume label or one end of an interval, an unknown or unused figure, removed markers, a marker inside a "
+          "region and a stray chart file are errors; "
           "hand-written text outside the markers passes)")
     return 0
 

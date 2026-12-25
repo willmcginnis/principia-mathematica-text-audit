@@ -1,8 +1,11 @@
 # Human review
 
-**Complete.** One person answered all 224 active items on a private review page. The check was
-blind, with one exception (below): the reviewer was never told which version was the digital edition and
-which the blind readers', and no machine pick or score was shown. Items were asked in one of two ways:
+**The first human check is complete.** The
+[entries added after the Vol I report](../errata/vol1-additions/README.md) were not in it and are awaiting human check.
+
+One person answered all 224 active items on a private review page. The check was blind, with one exception (below):
+the reviewer was never told which version was the digital edition and which the blind readers', and no machine pick or
+score was shown. Items were asked in one of two ways:
 
 - **A/B question (95 answers).** The reviewer saw a crop of the page around the disputed line (the full page
   one click away), about 35 characters of context, and two versions of the span, A and B, in random order: one
@@ -83,7 +86,7 @@ are unchanged.
 <!-- generated:precision-table:start -->
 | Volume | Population the sample covers | Items scored | Precision | 95% interval | Expected real differences |
 |---|---|---|---|---|---|
-| Vol I | The 215 body rows and 53 Introduction rows (268). Report entries also received an individual check, including the body row for ✱4·42. | 31 | **93%** | 78–98% | about 249 of 268 (209–263) |
+| Vol I | The 215 body rows and 53 Introduction rows (268). Some of these rows are also report entries, among them ✱4·42, and were checked one by one as well. | 31 | **93%** | 78–98% | about 249 of 268 (209–263) |
 | Vol II | the 147 spans kept after both artefact splits; not the 2 follow-up spans kept after the draw or the 7 errata-page items | 32 | **94%** | 80–98% | about 138 of 147 (117–144) |
 | Vol III | the 161 rows kept by the artefact review; 2 of them, of a kind with no scored item, are not covered | 23 | **91%** | 72–98% | about 145 of 159 (115–155) |
 | All three | 574 rows | 86 | **93%** | 85–97% |  |

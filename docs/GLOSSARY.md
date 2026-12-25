@@ -5,10 +5,11 @@
   A *DP page* is one page file of Distributed Proofreaders' Vol III project. The offsets between them are in
   [METHODOLOGY §1](../METHODOLOGY.md#1-sources).
 - **Blind reading.** A model transcribes a page image without being shown the digital text.
-- **Proposition pass.** The first Vol I check: blind readings of each page compared with Gutenberg one
-  proposition (formula) at a time. The Vol I report comes from it ([METHODOLOGY §2](../METHODOLOGY.md#2-blind-reading)).
-- **Full-page pass.** The later check of every page in full (prose, formulas, footnotes): two blind readings of
-  the whole page, compared with the digital text of that page.
+- **Proposition pass.** The first check of Vol I, pp. 98 to 666: blind readings of each page compared with Gutenberg
+  one proposition (formula) at a time. The Vol I report comes from it ([METHODOLOGY §2](../METHODOLOGY.md#2-blind-reading)).
+- **Full-page pass.** The later check of whole pages (prose, formulas, footnotes): blind readings compared with the
+  digital text of that page. In Vols II and III every page has two. In Vol I some pages have only one, and five
+  pages were not compared ([METHODOLOGY §2](../METHODOLOGY.md#2-blind-reading)).
 - **Hunk / span / row.** The comparison yields *hunks*: places where a reading and the digital text differ. A
   *span* is the disputed text of one hunk. A *row* is one hunk as it moves through the pipeline (one line in a
   data file or table). Several rows can fall in one proposition, and one proposition can carry several rows.

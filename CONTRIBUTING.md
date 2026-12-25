@@ -19,8 +19,9 @@ please open an issue. It helps if the issue gives:
   [errata/vol1.md](errata/vol1.md) or [errata/vol2.md](errata/vol2.md).
 
 A crop or screenshot of the printed line is welcome. Please judge against the scan, not against what the
-mathematics should say: PM's own slips are part of the print. Where Whitehead and Russell published a correction,
-compare the ebook with that correction too. If the correction itself looks mistaken, say why, as is done for
+mathematics should say: PM's own slips are part of the print. Where Whitehead and Russell published a
+correction, compare the ebook with that correction too. If its wording can be read in two ways, or it
+looks mistaken, say so, as is done for
 [✱14·111](errata/vol1-additions/README.md#left-out-the-erratum-for-14111).
 
 ## How entries are checked
@@ -52,7 +53,7 @@ updated; nothing is kept at the old place for older links.
 [`scripts/doc_hygiene.py`](scripts/doc_hygiene.py) checks the pages for notes recording an edit, for dates outside
 those tables and for a principle stated away from its home without a link to it; it runs on every push and pull
 request.
-The status tables, the precision table and the charts are generated from [data/audit.json](data/audit.json) by
+The README's summary, the status tables, the precision table and the charts are generated from [data/audit.json](data/audit.json) by
 [`tools/render.py`](tools/render.py), whose `--check` also runs on every push and pull request: change a figure
 there, not in the table ([docs/MAINTAINING.md](docs/MAINTAINING.md)).
 

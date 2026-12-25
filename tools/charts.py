@@ -1,5 +1,5 @@
 """The two charts of docs/charts/, drawn as SVG text from data/audit.json: where each list of rows stands
-(lists) and the precision the blind human sample measured (precision).
+(lists) and the precision the human sample measured (precision).
 
 Each chart is drawn twice, once for GitHub's light theme and once for its dark theme (NAME-light.svg,
 NAME-dark.svg); the pages show the pair through a <picture> element whose dark source is chosen by
@@ -18,7 +18,8 @@ Each colour has one meaning in this repository:
     gray         read by AI models, awaiting human check
     pale         set aside by the pipeline, each with a reason
 
-Every chart has a legend, prints its counts where they fit, keeps a fixed order, and every figure in it
+Every chart has a legend, prints each count in its part of the bar or, where it does not fit, after the bar
+beside a square of the part's colour, keeps a fixed order, and every figure in it
 is also in a table beside it on the page that shows it. The alternative text is generated from the same
 data. Standard library only. Text widths are estimated generously, so labels have room to spare.
 """
@@ -28,7 +29,7 @@ from __future__ import annotations
 import xml.dom.minidom
 from html import escape
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 
 WIDTH = 880
 FONT = "system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
@@ -254,18 +255,29 @@ def draw_lists(lists: list[dict], theme: dict) -> str:
         for i, text in enumerate(texts):
             body.append(label(LIST_LABEL_X, y + 13 + 15 * i, text, theme["ink"]))
         x = BAR_X
-        body.append(rect(BAR_X, y, BAR_RIGHT - BAR_X, BAR_H, theme["grid"], radius=3))
+        body.append(f'<rect x="{BAR_X:.1f}" y="{y:.1f}" width="{BAR_RIGHT - BAR_X:.1f}" height="{BAR_H:.1f}" rx="3" '
+                    f'fill="none" stroke="{theme["grid"]}"/>')
+        beside = []
         for key, colour, _, _ in PARTS:
             n = row["parts"].get(key, 0)
             if not n:
                 continue
             w = n * scale
             fill = theme[colour]
-            body.append(rect(x, y, max(w - 2, 1), BAR_H, fill, radius=3))
+            body.append(rect(x, y, max(w - 2, 3), BAR_H, fill, radius=min(3, max(w - 2, 3) / 2)))
             text = num(n)
             if text_width(text, 11) + 6 <= w - 2:
                 body.append(label(x + (w - 2) / 2, y + 13, text, ink_on(fill), size=11, anchor="middle"))
+            else:
+                beside.append((text, fill))
             x += w
+        x += 8
+        for text, fill in beside:
+            if x + 13 + text_width(text, 11) > BAR_RIGHT:
+                raise ChartError(f"no room after the bar of {row['list']!r} for the count {text}")
+            body.append(rect(x, y + 5, 8, 8, fill, radius=2))
+            body.append(label(x + 12, y + 13, text, theme["ink"], size=11))
+            x += 24 + text_width(text, 11)
         body.append(label(BAR_RIGHT + 8, y + 13, num(row["rows"]), theme["ink"], bold=True))
         y += max(BAR_H, 15 * len(texts)) + 12
     return document("Where each list stands", lists_alt(lists), y + 8, body, theme)
@@ -277,6 +289,7 @@ def draw_lists(lists: list[dict], theme: dict) -> str:
 
 AXIS_LO, AXIS_HI = 50, 100
 PX0, PX1 = 250, 640
+PRECISION_TITLE = "Precision in the human sample (blind, but for one answer)"
 
 
 def precision_alt(rows: list[dict]) -> str:
@@ -296,7 +309,7 @@ def draw_precision(rows: list[dict], theme: dict) -> str:
         if not (AXIS_LO <= r["low"] <= r["precision"] <= r["high"] <= AXIS_HI):
             raise ChartError(f"{r['volume']}: {r['low']} <= {r['precision']} <= {r['high']} does not hold "
                              f"within {AXIS_LO}-{AXIS_HI}%")
-    body, y = heading("Precision in the blind human sample",
+    body, y = heading(PRECISION_TITLE,
                       "The share of scored items where the reviewer picked the print reading the pipeline "
                       "proposed, reweighted to the rows each estimate covers, with its 95% interval (Wilson's, "
                       "at the effective sample size).", theme)
@@ -330,4 +343,4 @@ def draw_precision(rows: list[dict], theme: dict) -> str:
                           bold=bold))
         y += row_h
     body.append(line(PX0, bottom, PX1, bottom, theme["axis"]))
-    return document("Precision in the blind human sample", precision_alt(rows), bottom + 30, body, theme)
+    return document(PRECISION_TITLE, precision_alt(rows), bottom + 30, body, theme)

@@ -1,5 +1,6 @@
 # Runs the documentation check (scripts/doc_hygiene.py) and the check of the generated tables and charts
-# (tools/render.py), each after its self-test, on each push and pull request.
+# (tools/render.py), each after its self-test, and the check of the two Vol I diffs
+# (scripts/apply_report_to_source.py --check-diffs), on each push and pull request.
 name: check
 
 on:
@@ -33,3 +34,6 @@ jobs:
 
       - name: Generated tables and charts match data/audit.json
         run: python3 tools/render.py --check
+
+      - name: The Vol I diffs give exactly the entries on the pages
+        run: python3 scripts/apply_report_to_source.py --check-diffs

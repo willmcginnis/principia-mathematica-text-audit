@@ -7,7 +7,7 @@ front page that rarely moves and the pages under `docs/` and `errata/` carry the
 
 ## Where the figures live
 
-[data/audit.json](../data/audit.json) holds every figure that the generated tables and charts show, once. Each
+[data/audit.json](../data/audit.json) holds every figure that the generated texts, tables and charts show, once. Each
 figure says what it is and where it comes from, by its kind:
 
 - **counted**: counted from a file in this repository, named in its `from` (the errata lists in
@@ -15,8 +15,9 @@ figure says what it is and where it comes from, by its kind:
   [errata/vol2.md](../errata/vol2.md), and the diff in `errata/vol1-source-changes.diff`);
   `tools/render.py --check` counts it again.
 - **sum** and **difference**: computed from other figures, named in its `of`; checked.
-- **copied**: copied from the page named in its `from`. The renderer uses the published value without
-  independently recounting or recomputing it.
+- **copied**: copied from the source named in its `from`, without being recounted or recomputed. That source is never a
+  table made from this file. It is either the hand-written text of a page, where `tools/render.py --check` looks for the
+  number, or the scoring of the human check in the private source repository, which nothing here can check.
 
 A figure may also name, in `check_sum_of`, figures whose sum it must equal; that is checked too.
 
@@ -31,21 +32,22 @@ a figure or a detail without being a major milestone (below). It touches:
 - the generated files, by running `python3 tools/render.py` and committing what it writes;
 - [CHANGELOG.md](../CHANGELOG.md).
 
-It does not edit the README's tables by hand. The README's status table and its precision line are generated, so
+It does not edit the README's tables by hand. The README's summary, status table and precision line are generated, so
 a changed figure that they show reaches the README through `tools/render.py`. A few figures in the README's prose
 are written by hand (see [The generated regions](#the-generated-regions)); update those with the data file.
 Otherwise the README changes only at a major milestone.
 
 **An entry added after the Vol I report** goes on [errata/vol1-additions/](../errata/vol1-additions/README.md), with
 its number, and in that folder's `changes.diff`. `tools/render.py --check` fails until `vol1_added` and
-`vol1_added_transcription` (or `vol1_added_published`) in `data/audit.json` have the new count. These places state
-the count by hand and are not checked: the additions page itself, the details by volume in
-[STATUS.md](STATUS.md), [METHODOLOGY.md](../METHODOLOGY.md), [errata/README.md](../errata/README.md),
-[errata/vol1.md](../errata/vol1.md), the README in `errata/vol1-corrected-source/`,
-[scripts/README.md](../scripts/README.md) and `scripts/apply_report_to_source.py`, which stops if its own count is
-not the page's.
+`vol1_added_transcription` (or `vol1_added_published`) in `data/audit.json` have the new count. These places state the
+count by hand and are not checked: the additions page itself, the details by volume in [STATUS.md](STATUS.md),
+[METHODOLOGY.md](../METHODOLOGY.md), [errata/README.md](../errata/README.md), [errata/vol1.md](../errata/vol1.md), the
+README in `errata/vol1-corrected-source/`, [scripts/README.md](../scripts/README.md) and
+`scripts/apply_report_to_source.py`, which stops if its own count is not the page's.
+`scripts/apply_report_to_source.py --check-diffs` fails if `changes.diff` does not give exactly the entries on the
+page.
 
-Before committing, these must pass (the workflow in `.github/workflows/check.yml` runs all four on every push and
+Before committing, these must pass (the workflow in `.github/workflows/check.yml` runs all five on every push and
 pull request):
 
 ```
@@ -53,6 +55,7 @@ python3 tools/render.py --selftest
 python3 tools/render.py --check
 python3 scripts/doc_hygiene.py --selftest
 python3 scripts/doc_hygiene.py
+python3 scripts/apply_report_to_source.py --check-diffs
 ```
 
 ## A major milestone
@@ -67,30 +70,34 @@ Each region is delimited by `<!-- generated:NAME:start -->` and `<!-- generated:
 
 | Page | Regions |
 |---|---|
-| `README.md` | `readme-status` (the status table), `readme-precision` (the all-volumes precision line) |
+| `README.md` | `readme-summary` (what has been sent and what waits), `readme-status` (the status table), `readme-precision` (the all-volumes precision line) |
 | `docs/STATUS.md` | `status-table` (status at a glance), `chart-lists` and `lists-table` (where each list stands) |
 | `docs/HUMAN_REVIEW.md` | `chart-precision` and `precision-table` (the results) |
 
 `tools/render.py --check` fails if any region, or any chart file, differs from what the data gives, so a count
 edited by hand inside a region fails it, and so does a data file nobody re-rendered. It also fails if a counted
 figure differs from what it counts in the errata files, or a sum does not add up; `tools/render.py` then writes
-nothing. The text of each generated cell is in the data file, with each number written as `{name}`, the name of
-a figure: a number written straight into that text is refused. A region missing, repeated or on another page,
-an unknown or unused figure and a chart file the data does not draw stop the run (exit 2).
+nothing. The sentences of the README's summary and precision line, the headers, labels and cells of the two status
+tables, the volume names and list names, and two columns of the results table (population and expected real
+differences) are in the data file, with each number written as `{name}`, the name of a figure: a number written straight
+into them is refused, at either end of an interval too. The other headings of the lists and results tables are in
+`tools/render.py`, and the titles, legends and alternative texts of the charts in `tools/charts.py`. A region missing,
+repeated or on another page, a marker inside a region, an unknown or unused figure and a chart file the data does not
+draw stop the run (exit 2, nothing written).
 
-Text outside the regions is hand-written and not checked against the data. The details by volume in
-[STATUS.md](STATUS.md), the prose of [HUMAN_REVIEW.md](HUMAN_REVIEW.md), [METHODOLOGY.md](../METHODOLOGY.md),
-the README's prose and the errata lists still state some of these figures by hand: update them with the data
-file. `tools/render.py` only reads the errata files; it never writes them.
+Text outside the regions is hand-written. Apart from the figures copied from it, it is not checked against the data.
+The details by volume in [STATUS.md](STATUS.md), the prose of [HUMAN_REVIEW.md](HUMAN_REVIEW.md),
+[METHODOLOGY.md](../METHODOLOGY.md), the README's prose and the errata lists still state some of these figures by
+hand: update them with the data file. `tools/render.py` only reads the errata files; it never writes them.
 
 ## The charts
 
-Two charts, each drawn twice in `docs/charts/` (`NAME-light.svg` and `NAME-dark.svg`) and shown through a
-`<picture>` element, so that each of GitHub's themes gets its own: `lists` (where each list stands, on
-[STATUS.md](STATUS.md)) and `precision` (the precision in the blind human sample, on
-[HUMAN_REVIEW.md](HUMAN_REVIEW.md)). Every figure in a chart is also in the table beside it, and the alternative
-text is generated from the same data. `tools/charts.py` draws them, with the palette of the companion Lean
-repository's charts. Each colour has one meaning:
+Two charts, each drawn twice in `docs/charts/` (`NAME-light.svg` and `NAME-dark.svg`) and shown through a `<picture>`
+element, so that each of GitHub's themes gets its own: `lists` (where each list stands, on [STATUS.md](STATUS.md)) and
+`precision` (the precision in the human sample, on [HUMAN_REVIEW.md](HUMAN_REVIEW.md)). Every figure in a chart is
+also in the table beside it, and the alternative text is generated from the same data. A part too narrow for its
+number has it after the bar, beside a square of its colour. `tools/charts.py` draws them, with the palette of the
+companion Lean repository's charts. Each colour has one meaning:
 
 | Colour | Meaning |
 |---|---|
