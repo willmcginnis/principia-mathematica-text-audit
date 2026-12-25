@@ -45,11 +45,124 @@
 @@ -16370 +16370 @@
 -which depends on <a href="#*23·351">*23·351</a>, which depends on <a href="#*10·251">*10·251</a>, which depends on
 +which depends on *22·351, which depends on <a href="#*10·251">*10·251</a>, which depends on
+@@ -16812,3 +16812,3 @@
+-<p>In the hypothesis, \(\exists!Rʻy\) might be replaced by
+-\(\exists!Rʻz\), but one or other of them is essential. For, by <a href="#*14·21">*14·21</a>,
+-"\(Rʻy=Rʻz\)" implies \(\exists!Rʻy\) and \(\exists!Rʻz\) (these are
++<p>In the hypothesis, \(\text{E}!Rʻy\) might be replaced by
++\(\text{E}!Rʻz\), but one or other of them is essential. For, by <a href="#*14·21">*14·21</a>,
++"\(Rʻy=Rʻz\)" implies \(\text{E}!Rʻy\) and \(\text{E}!Rʻz\) (these are
+@@ -16826 +16826 @@
+-\vdash:\exists!Rʻy.y=Sʻw.\supset.Rʻy=RʻSʻw.
++\vdash:\text{E}!Rʻy.y=Sʻw.\supset.Rʻy=RʻSʻw.
+@@ -16830 +16830 @@
+-\vdash:\exists x!RʻTʻv.Tʻv=Sʻw.\supset.RʻTʻv=RʻSʻw.
++\vdash:\text{E}!RʻTʻv.Tʻv=Sʻw.\supset.RʻTʻv=RʻSʻw.
+@@ -16848,2 +16848,2 @@
+-relations for which \(\exists!Rʻy\) is always true. When \(R\) is such
+-that \(\exists!Rʻy\) is always true, we have, in virtue of <a href="#*30·4">*30·4</a>,
++relations for which \(\text{E}!Rʻy\) is always true. When \(R\) is such
++that \(\text{E}!Rʻy\) is always true, we have, in virtue of <a href="#*30·4">*30·4</a>,
 @@ -17173,2 +17173,2 @@
 -[\text{*31·131}] & \equiv.{\sim}{x(\text{Cnv}ʻP)y}.\\
 -[\text{*21·35}] & \equiv.x{\dot{-}(\text{Cnv}ʻP)}y &\qquad \text{(1)}\\
 +[\text{*31·131}] & \equiv.{\sim}\{x(\text{Cnv}ʻP)y\}.\\
 +[\text{*23·35}] & \equiv.x\{\dot{-}(\text{Cnv}ʻP)\}y &\qquad \text{(1)}\\
+@@ -17527 +17527 @@
+-<p class="nind"><b><a id="*32·3">*32·3</a>.</b> \(\vdash.{\text{sg}ʻ(R\dot{\cap}S)}ʻy=\overrightarrow{R}ʻy\cap \overrightarrow{S}ʻy\)</p>
++<p class="nind"><b><a id="*32·3">*32·3</a>.</b> \(\vdash.\{\text{sg}ʻ(R\dot{\cap}S)\}ʻy=\overrightarrow{R}ʻy\cap \overrightarrow{S}ʻy\)</p>
+@@ -17529 +17529 @@
+-<p>Notice that we do not have
++<p>Note that we do not have
+@@ -17545 +17545 @@
+-<p class="nind"><b>*32·31.</b> \(\vdash.\{\text{gs}ʻ(R\dot{\cap}S)\}ʻx=\overleftarrow{R}ʻx\cap \overleftarrow{R}ʻx\)</p>
++<p class="nind"><b>*32·31.</b> \(\vdash.\{\text{gs}ʻ(R\dot{\cap}S)\}ʻx=\overleftarrow{R}ʻx\cap \overleftarrow{S}ʻx\)</p>
+@@ -17549 +17549 @@
+-<p class="nind"><b>*32·33.</b> \(\vdash.\{\text{gs}ʻ(R\unicode{x228d}S)\}ʻx=\overleftarrow{R}ʻx\cup \overleftarrow{R}ʻx\)</p>
++<p class="nind"><b>*32·33.</b> \(\vdash.\{\text{gs}ʻ(R\unicode{x228d}S)\}ʻx=\overleftarrow{R}ʻx\cup \overleftarrow{S}ʻx\)</p>
+@@ -17730 +17730 @@
+-<p class="nind"><b>*33·02.</b> \(\text{ᗡ}=\hat{\beta}\hat{R}[\hat{\beta}=\hat{y}\{(\exists x).xRy\}] \quad\text{Df}\)</p>
++<p class="nind"><b>*33·02.</b> \(\text{ᗡ}=\hat{\beta}\hat{R}[\beta=\hat{y}\{(\exists x).xRy\}] \quad\text{Df}\)</p>
+@@ -17938 +17938 @@
+-[\text{*10*28*27}] &\supset :(x):(\exists y).xRy.\supset .(\exists y).xSy:\\
++[\text{*10·28·27}] &\supset :(x):(\exists y).xRy.\supset .(\exists y).xSy:\\
+@@ -18149 +18149 @@
+-[\text{*5·32}]  &\supset\colon\ldotp y\in \text{ᗡ}ʻR\cup \text{ᗡ}ʻS.xRy.\equiv.y\in \text{ᗡ}ʻR\subset \text{ᗡ}ʻS.xSy\colon\ldotp \\
++[\text{*5·32}]  &\supset\colon\ldotp y\in \text{ᗡ}ʻR\cup \text{ᗡ}ʻS.xRy.\equiv.y\in \text{ᗡ}ʻR\cup \text{ᗡ}ʻS.xSy\colon\ldotp \\
+@@ -18303 +18303 @@
+-[\text{*34·11}] &\equiv.(\exists y).y\breve{R}z.x\breve{S}y.\\
++[\text{*31·11}] &\equiv.(\exists y).y\breve{R}z.x\breve{S}y.\\
+@@ -18349 +18349 @@
+-\vdash.\text{34·1}.\supset
++\vdash.\text{*34·1}.\supset
+@@ -18496 +18496 @@
+-<p class="nind"><b>*34·34.</b> \(\vdash : R \unicode{x2abd} P . S \unicode{x2abd} Q . \supset . R\mid S \unicode{x2abd} P Q\)</p>
++<p class="nind"><b>*34·34.</b> \(\vdash : R \unicode{x2abd} P . S \unicode{x2abd} Q . \supset . R\mid S \unicode{x2abd} P\mid Q\)</p>
+@@ -18507 +18507 @@
+-[\text{*34·1}]  &\supset : x(R S)z . \supset . x(P Q)z   &\qquad \text{(2)}\\
++[\text{*34·1}]  &\supset : x(R\mid S)z . \supset . x(P\mid Q)z   &\qquad \text{(2)}\\
+@@ -18715 +18715 @@
+-\vdash.\text{*34·2}.\supset\vdash.\text{Cnv}(S\mid \breve{S})&=(\text{Cnv}\breve{S})\mid \breve{S}\\
++\vdash.\text{*34·2}.\supset\vdash.\text{Cnv}ʻ(S\mid \breve{S})&=(\text{Cnv}ʻ\breve{S})\mid \breve{S}\\
+@@ -18865 +18865 @@
+-<p class="nind"><b>*35·01.</b> \(\alpha \upharpoonright R =\hat{x}\hat{y}(x \in \alpha . xRy) \quad \text{Df}\)</p>
++<p class="nind"><b>*35·01.</b> \(\alpha \upharpoonleft R =\hat{x}\hat{y}(x \in \alpha . xRy) \quad \text{Df}\)</p>
+@@ -19116 +19116 @@
+-&=\{(\alpha\upharpoonleft R)\mid S)\}\upharpoonright \beta=\alpha\upharpoonleft \{R\mid (S\upharpoonright \beta)\}\\
++&=\{(\alpha\upharpoonleft R)\mid S\}\upharpoonright \beta=\alpha\upharpoonleft \{R\mid (S\upharpoonright \beta)\}\\
+@@ -19529 +19529 @@
+-\vdash.\text{*23·35}.\supset\vdash\colon\colon x{\dot{-}(\alpha\uparrow \beta)}y.&\equiv\colon\ldotp {\sim}\{x(\alpha\uparrow \beta)y\}\colon\ldotp \\
++\vdash.\text{*23·35}.\supset\vdash\colon\colon x\{\dot{-}(\alpha\uparrow \beta)\}y.&\equiv\colon\ldotp {\sim}\{x(\alpha\uparrow \beta)y\}\colon\ldotp \\
+@@ -19771 +19771 @@
+-<p class="nind"><b>*36·22.</b> \(\vdash.(P\unicode{x0294f}\alpha)\mid (Q\unicode{x0294f}\alpha)\unicode{x0294f}(P\mid Q)\unicode{x0294f}\alpha\)</p>
++<p class="nind"><b>*36·22.</b> \(\vdash.(P\unicode{x0294f}\alpha)\mid (Q\unicode{x0294f}\alpha)\unicode{x2abd}(P\mid Q)\unicode{x0294f}\alpha\)</p>
+@@ -19785 +19785 @@
+-<p class="nind"><b>*36·24.</b>  \(\vdash:\alpha\subset \beta.\supset.P\unicode{x0294f}\alpha\unicode{x0294f}P\unicode{x0294f}\beta \quad[\text{*35·432}]\)</p>
++<p class="nind"><b>*36·24.</b>  \(\vdash:\alpha\subset \beta.\supset.P\unicode{x0294f}\alpha\unicode{x2abd}P\unicode{x0294f}\beta \quad[\text{*35·432}]\)</p>
+@@ -19787 +19787 @@
+-<p class="nind"><b>*36·241.</b> \(\vdash:P\unicode{x0294f}Q.\supset.P\unicode{x0294f}\alpha\unicode{x0294f}Q\unicode{x0294f}\alpha \quad[\text{*35·462}]\)</p>
++<p class="nind"><b>*36·241.</b> \(\vdash:P\unicode{x2abd}Q.\supset.P\unicode{x0294f}\alpha\unicode{x2abd}Q\unicode{x0294f}\alpha \quad[\text{*35·462}]\)</p>
+@@ -19830 +19830 @@
+-<p class="nind"><b>*36·35.</b> \(\vdash.(P\unicode{x0294f}\alpha)^{2}\unicode{x0294f}(P^{2})\unicode{x0294f}\alpha \quad[\text{*36·22}]\)</p>
++<p class="nind"><b>*36·35.</b> \(\vdash.(P\unicode{x0294f}\alpha)^{2}\unicode{x2abd}(P^{2})\unicode{x0294f}\alpha \quad[\text{*36·22}]\)</p>
+@@ -20190 +20190 @@
+-[\text{*37·1}]  &\supset:x\in \alpha Pʻʻ\alpha.\supset.x\in Pʻʻ\beta\colon\ldotp \supset\vdash.\text{Prop}
++[\text{*37·1}]  &\supset:x\in Pʻʻ\alpha.\supset.x\in Pʻʻ\beta\colon\ldotp \supset\vdash.\text{Prop}
+@@ -20203 +20203 @@
+-<p class="nind"><b>*37·202.</b> \(\vdash:a\subset \beta.P\unicode{x2abd}Q.\supset.Pʻʻ\alpha\subset Qʻʻ\beta  \quad[\text{*37·2·201}]\)</p>
++<p class="nind"><b>*37·202.</b> \(\vdash:\alpha\subset \beta.P\unicode{x2abd}Q.\supset.Pʻʻ\alpha\subset Qʻʻ\beta  \quad[\text{*37·2·201}]\)</p>
+@@ -20265 +20265 @@
+-\vdash.\text{*20·2.(*37·01)}. &\supset\vdash:\hat{x}{(\exists y).y\in \hat{z}(\phi!z).xRy}=Rʻʻ\hat{z}(\phi!z):\\
++\vdash.\text{*20·2.(*37·01)}. &\supset\vdash:\hat{x}\{(\exists y).y\in \hat{z}(\phi!z).xRy\}=Rʻʻ\hat{z}(\phi!z):\\
+@@ -20286 +20286 @@
+-[\text{*11·23}] &\qquad\quad\quad\supset_{x}:(\exists x,\beta).y\in \beta.xRy:\\
++[\text{*11·23}] &\qquad\quad\quad\supset_{x}:(\exists y,\beta).y\in \beta.xRy:\\
+@@ -20373 +20373 @@
+-\vdash.\text{(1).Transp.*24·53}.&\supset\vdash.~(\exists y).y\in \Lambda.xRy.\\
++\vdash.\text{(1).Transp.*24·53}.&\supset\vdash.{\sim}(\exists y).y\in \Lambda.xRy.\\
+@@ -20473 +20473 @@
+-<p class="nind"><b>*37·341.</b> \(\vdash.{\text{Cnv}ʻ(P\mid Q)}_{\in}=(\breve{Q})_{\in}\mid (\breve{P})_{\in} \quad[\text{*34·2.*37·34}]\)</p>
++<p class="nind"><b>*37·341.</b> \(\vdash.\{\text{Cnv}ʻ(P\mid Q)\}_{\in}=(\breve{Q})_{\in}\mid (\breve{P})_{\in} \quad[\text{*34·2.*37·34}]\)</p>
+@@ -20660 +20660 @@
+-[\text{*33·131.*37·105}]&\supset:y\in \text{ᗡ}ʻR.\supset.y\in RʻʻRʻʻ\beta &\qquad \text{(1)}\\
++[\text{*33·131.*37·105}]&\supset:y\in \text{ᗡ}ʻR.\supset.y\in \breve{R}ʻʻRʻʻ\beta &\qquad \text{(1)}\\
+@@ -20716 +20716 @@
+-[\text{*37·6}]  &\supset:Rʻʻ\text{V}=\hat{x}{(\exists y).y\in \text{V}.x=Rʻy}  &\qquad \text{(1)}\\
++[\text{*37·6}]  &\supset:Rʻʻ\text{V}=\hat{x}\{(\exists y).y\in \text{V}.x=Rʻy\}  &\qquad \text{(1)}\\
+@@ -20824 +20824 @@
+-[\text{*10·11·23}] &\supset\vdash:(\exists y).\gamma\subset \beta.\alpha=Rʻʻ\gamma.\supset.\alpha\subset Rʻʻ\beta &\qquad \text{(2)}\\
++[\text{*10·11·23}] &\supset\vdash:(\exists \gamma).\gamma\subset \beta.\alpha=Rʻʻ\gamma.\supset.\alpha\subset Rʻʻ\beta &\qquad \text{(2)}\\
+@@ -20968 +20968 @@
+-\vdash.\text{*37·7}.\supset\vdash\colon\ldotp \alpha\in \overrightarrow{R}ʻʻ\beta.&\supset:(\exists y).y\in \beta.a=\overrightarrow{R}ʻy:\\
++\vdash.\text{*37·7}.\supset\vdash\colon\ldotp \alpha\in \overrightarrow{R}ʻʻ\beta.&\supset:(\exists y).y\in \beta.\alpha=\overrightarrow{R}ʻy:\\
+@@ -20990 +20990 @@
+-<p class="nind"><b>*37·79.</b>  \(\vdash. \overrightarrow{R}ʻʻ\text{V}= \hat{\alpha}\{\exists y).\alpha=\overrightarrow{R}ʻy\}    \quad[\text{*37·601.*32·12}]\)</p>
++<p class="nind"><b>*37·79.</b>  \(\vdash. \overrightarrow{R}ʻʻ\text{V}= \hat{\alpha}\{(\exists y).\alpha=\overrightarrow{R}ʻy\}    \quad[\text{*37·601.*32·12}]\)</p>
+@@ -21186,2 +21186,2 @@
+-<p class="nind"><b>*38·3.</b> \[\begin{align}&\vdash.\alpha\unicode{x2640}_{,,}ʻʻ\beta=\hat{\gamma}\{(\exists y).y\in \beta.\gamma=\alpha\unicode{x2640}_{,,}\gamma\}=\hat{\gamma}\{(\exists
+-    y).\gamma\in \beta.\gamma=\unicode{x2640}yʻʻ\alpha\}\\
++<p class="nind"><b>*38·3.</b> \[\begin{align}&\vdash.\alpha\unicode{x2640}_{,,}ʻʻ\beta=\hat{\gamma}\{(\exists y).y\in \beta.\gamma=\alpha\unicode{x2640}_{,,}y\}=\hat{\gamma}\{(\exists
++    y).y\in \beta.\gamma=\unicode{x2640}yʻʻ\alpha\}\\
 @@ -21578 +21578 @@
 -<p class="nind"><b><a id="*40·02">*40·02</a>.</b> \(sʻ\kappa = \hat{x} {(\exists\alpha) . \alpha\in\kappa . x\in\alpha} \quad\text{Df}\)</p>
 +<p class="nind"><b><a id="*40·02">*40·02</a>.</b> \(sʻ\kappa = \hat{x} \{(\exists\alpha) . \alpha\in\kappa . x\in\alpha\} \quad\text{Df}\)</p>

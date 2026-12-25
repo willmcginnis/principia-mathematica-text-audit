@@ -10,9 +10,9 @@ The errata lists of this audit, and the files made for Project Gutenberg's errat
   was made and what rights apply.
 - [vol1-source-changes.diff](vol1-source-changes.diff): the 107 changed lines, as a diff against the original
   78050-src.htm.
-- [vol1-additions/](vol1-additions/README.md): 181 entries added after the report, awaiting human check and not sent to
+- [vol1-additions/](vol1-additions/README.md): 220 entries added after the report, awaiting human check and not sent to
   Project Gutenberg, with a diff that applies on top of the corrected file. 8 cover 7 of Whitehead and
-  Russell's own published corrections, which the ebook lacks or has only in part, and 173 are transcription
+  Russell's own published corrections, which the ebook lacks or has only in part, and 212 are transcription
   differences.
 - [vol2.md](vol2.md): Volume II (Gutenberg #78255). Candidate errors, three of Whitehead and Russell's own
   published errata that the ebook appears not to have applied, and rows set aside, because the difference came
