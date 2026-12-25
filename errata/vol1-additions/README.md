@@ -1250,8 +1250,8 @@ None of these 39 places was new. Earlier comparisons of the ebook with the print
 program that found entries 194 to 199. An AI model then read every demonstration in ✱30 to ✱71 for lines that are false,
 for the most part in the ebook's text. It named 29 of the 39 places: some have false lines, the others are slips it
 noted on the way. Claude read each line it named on the page image, to see whether the slip is the print's or the
-ebook's. It did not name the places of the other ten, entries 289 to 295, 297, 300 and 308, which are also in ✱30 to
-✱38.
+ebook's. The model did not name the places of the other ten, entries 289 to 295, 297, 300 and 308, which are also in
+✱30 to ✱38.
 
 Fourteen of the entries are in the statement of a proposition, two are in definitions, 15 are in demonstrations and
 eight are in paragraphs and remarks between the propositions. Claude read each line on the 1910 page image once in its
