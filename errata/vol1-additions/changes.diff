@@ -113,6 +113,9 @@
 @@ -19529 +19529 @@
 -\vdash.\text{*23·35}.\supset\vdash\colon\colon x{\dot{-}(\alpha\uparrow \beta)}y.&\equiv\colon\ldotp {\sim}\{x(\alpha\uparrow \beta)y\}\colon\ldotp \\
 +\vdash.\text{*23·35}.\supset\vdash\colon\colon x\{\dot{-}(\alpha\uparrow \beta)\}y.&\equiv\colon\ldotp {\sim}\{x(\alpha\uparrow \beta)y\}\colon\ldotp \\
+@@ -19626 +19626 @@
+-\qquad\qquad{\sim}\exists !\beta.\supset:{\sim}[x\{(\alpha\uparrow \beta)\mid (\beta\uparrow \gamma)\}z]\colon\colon \supset\vdash.\text{Prop}
++\qquad\qquad{\sim}(\exists !\beta).\supset:{\sim}[x\{(\alpha\uparrow \beta)\mid (\beta\uparrow \gamma)\}z]\colon\colon \supset\vdash.\text{Prop}
 @@ -19771 +19771 @@
 -<p class="nind"><b>*36·22.</b> \(\vdash.(P\unicode{x0294f}\alpha)\mid (Q\unicode{x0294f}\alpha)\unicode{x0294f}(P\mid Q)\unicode{x0294f}\alpha\)</p>
 +<p class="nind"><b>*36·22.</b> \(\vdash.(P\unicode{x0294f}\alpha)\mid (Q\unicode{x0294f}\alpha)\unicode{x2abd}(P\mid Q)\unicode{x0294f}\alpha\)</p>

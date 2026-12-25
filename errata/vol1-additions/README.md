@@ -1,21 +1,21 @@
-# Volume I: 220 entries added after the report
+# Volume I: 221 entries added after the report
 
-**These 220 entries have not been sent to Project Gutenberg. As entries, all of them are
+**These 221 entries have not been sent to Project Gutenberg. As entries, all of them are
 ["awaiting human check"](../../docs/GLOSSARY.md).** Project
 Gutenberg received the [107-entry report](../vol1.md#2-the-final-report-107-entries), the
 [corrected source file](../vol1-corrected-source/README.md) and the
-[diff against the original](../vol1-source-changes.diff). None of them includes these 220 changes.
+[diff against the original](../vol1-source-changes.diff). None of them includes these 221 changes.
 
-The entries continue the report's numbering, 108 to 327, and use its format: a context line that occurs exactly once
+The entries continue the report's numbering, 108 to 328, and use its format: a context line that occurs exactly once
 in 78050-src.htm, then "old ==> new", the change to make inside that line. Claude put them together and read each
 one on the page images. They are of two kinds:
 
 - **8 entries (108 to 114 and 124) are Whitehead and Russell's own published corrections**, which the ebook lacks or
   has only in part. They come from 7 published errata; entries 110 and 111 belong to the same one.
-- **212 entries (115 to 123 and 125 to 327) are transcription differences**, like those of the report: the ebook differs
+- **213 entries (115 to 123 and 125 to 328) are transcription differences**, like those of the report: the ebook differs
   from the 1910 print, and no published erratum covers the difference.
 
-[`changes.diff`](changes.diff) has the 218 lines they change. It applies on top of the corrected file that was sent
+[`changes.diff`](changes.diff) has the 219 lines they change. It applies on top of the corrected file that was sent
 ([below](#applying-them)).
 
 ## The published errata and the ebook
@@ -108,12 +108,12 @@ xR_ ==> xP_
 | 114 | R, p. 614 (DjVu page 636) | P, p. 586 |
 | 124 | R with a right arrow, p. 522 (DjVu page 544) | R without an arrow, p. 499 |
 
-The scan of the 1910 print is the one the report names. For all 220 entries the second edition was read in two scans:
+The scan of the 1910 print is the one the report names. For all 221 entries the second edition was read in two scans:
 one of a copy whose title page is dated 1925 ([Internet Archive](https://archive.org/details/dli.ernet.247278)) and
 one of the 1963 impression. Both have the readings given here, except that at entry 214 both have round brackets, not
 curly ones. Volume I is reset in that edition, so its page numbers differ.
 
-## Transcription differences (entries 115 to 123 and 125 to 327)
+## Transcription differences (entries 115 to 123 and 125 to 328)
 
 ### Beside the published corrections (entries 115 to 123 and 125)
 
@@ -1492,6 +1492,32 @@ all 39 are awaiting human check. Eighteen more places in ✱30 to ✱38 where th
 entries 27 to 44 of [the report](../vol1.md#2-the-final-report-107-entries), and the demonstration of ✱31·16 has entries
 109, 115 and 116.
 
+### In ✱35·89 (entry 328)
+
+This entry is about brackets in the last line of the demonstration. It came up when the ebook was compared with the
+1910 print at the places that Linsky's *The Evolution of* Principia Mathematica (2011) lists as changed in the second
+edition; the first line of ✱35·89 is one of them, and the demonstration was read along with it. The brackets do not
+change the meaning. Claude read the line on the 1910 page image on three occasions. The second edition agrees with the
+1910 print.
+
+```text
+328. *35·89, p. 289, images/3032.svg
+{\sim}\exists !\beta.\supset:{\sim}[x\{(\alpha\uparrow
+\exists !\beta ==> (\exists !\beta)
+(last line of Dem.; the print has round brackets here)
+```
+
+| Entry | 1910 print, page and scan image | Second edition, page |
+|---|---|---|
+| 328 | p. 289 (DjVu page 311) | p. 275 |
+
+**The entry is not about the statement of ✱35·89, which is wrong in the 1910 print and right in the ebook.** The print
+has "(α ↑ β) | (β ↑ γ) = (β ↑ γ)", which is false when α is empty and β and γ are not. The authors corrected the last
+part to "α ↑ γ" in the "Additional Errata to Volume I" (p. 289, 1st line; one of
+[the 42 above](#the-published-errata-and-the-ebook)). The ebook has that correction, and so has the corrected file that
+was sent. One of the 47 tier-2 rows is this difference in the statement. The line of entry 328 is not among the 215 body
+rows or the 47 tier-2 rows, and it was not in the human check. The entry is awaiting human check.
+
 ### Known and not entries here
 
 - **✱40·24 and the statement of ✱40·61.** Entry 134 corrects the bar over R in the demonstration of ✱40·61, and the
@@ -1581,13 +1607,13 @@ demonstration just before. To agree with them it is the first "x = c" of the las
 ## Applying them
 
 [`changes.diff`](changes.diff) is made against [the corrected file that was sent](../vol1-corrected-source/78050-src.htm).
-From the root of this repository, this writes a copy with all 327 entries applied:
+From the root of this repository, this writes a copy with all 328 entries applied:
 
 ```sh
 patch -o 78050-src-with-additions.htm errata/vol1-corrected-source/78050-src.htm errata/vol1-additions/changes.diff
 ```
 
 [`scripts/apply_report_to_source.py`](../../scripts/apply_report_to_source.py), run with `--with-additions` on
-Project Gutenberg's original 78050-src.htm, gives the same 2,349,458 bytes, with sha256
-`2e7e8cfd8a19d6a1ea150be921b9532f719075c4c0af4dd2231cb50105b6db5c`. That copy is not kept in this repository. None of
-the 218 lines is among the 107 the report changes, so the two sets can be applied in either order.
+Project Gutenberg's original 78050-src.htm, gives the same 2,349,460 bytes, with sha256
+`612b227b358b9295f7a870367988047450054ef396841b93dc21a6c2a4990a10`. That copy is not kept in this repository. None of
+the 219 lines is among the 107 the report changes, so the two sets can be applied in either order.
