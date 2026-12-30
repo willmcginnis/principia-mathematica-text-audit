@@ -1,24 +1,29 @@
 # Volume II (Gutenberg #78255): candidates, sample-checked, rows awaiting human check
 
 **Status: rows awaiting human check. Nothing on this page has been reported to Project Gutenberg.**
-No row on this page has been checked one by one by a person, and statements below about what the print has
-are the models' readings of the page image. A blind human check of a stratified sample measured
-the precision of the 147 pipeline spans kept after both artefact splits at 94% (80–98%): about 138 of the 147
-(117–144) are expected to be real differences from the print (see [Human review](../docs/HUMAN_REVIEW.md#results)).
+The list as a whole has not been checked by a person, and statements below about what the print has
+are the models' readings of the page image. A person answered a blind sample of 32 of the 147 pipeline spans kept after
+both artefact splits, one by one. For 3 of the 32 the picture shown was at another place than the disputed one
+([which](../docs/HUMAN_REVIEW.md#items-shown-at-another-place)). The other 29 give a precision of 96% (82–99%): about 142
+of the 147 (121–146) are expected to be real differences from the print (see
+[Human review](../docs/HUMAN_REVIEW.md#results)).
 The sample does not cover the 2 follow-up spans or the 7 errata-page items, and this page does not say which
 sampled rows were confirmed. Expect some rows to be wrong and the list to change.
 
 Total: **156 candidates** = 149 spans on 125 printed pages from the pipeline (section 3), plus 7 further
 candidate discrepancies on pages that carry a published erratum (section 2). A further 73 judged rows are set
 aside: 68 that the pipeline produced were classified as comparison artefacts (section 4), and 5 follow-up rows
-were rejected by the judges (section 5).
+were rejected by the judges (section 5). 10 rows on pages with a published erratum are set aside too (section 2) and are
+not in the 73.
 
-## 1. Published errata that Gutenberg appears not to have applied (awaiting human review)
+## 1. Published errata that Gutenberg appears not to have applied, or only in part (awaiting human review)
 
-The transcriber's note says the published errata were applied; these three appear to have been missed.
-Two are in the "Additional errata to Volume II" printed in Volume III, so they are easy to overlook. Each
-erratum text was compared with the Gutenberg HTML by Claude. A person still has to confirm each one, and
-none has been reported.
+The transcriber's note says the published errata were applied. Of these five, three (pp. 11, 71 and 82) appear to have
+been missed, one (p. 334) made at another line, and one (p. 606) made in part.
+Four are in the "Additional errata to Volume II" printed in Volume III (p. x), so they are easy to overlook. Each
+erratum text was compared with the Gutenberg HTML by AI models. A person still has to confirm each one, and
+none has been reported. These are the errata on the pages where the pipeline found a difference; the errata lists have
+not been compared with the ebook as a whole for this volume.
 
 1. **p. 11**, line 13 from below: for 'Nc‘α ∩ t₀¹‘α' read 'Nc‘α ∩ t‘t₀¹‘α' (Additional errata, Vol III)  
    Gutenberg has: N₀¹‘α = Nc‘α ∩ t₀¹‘α
@@ -26,6 +31,17 @@ none has been reported.
    Gutenberg has: Nc‘α^{N_c c‘β} = N₀c‘α^{N₀c‘β} Df (the uncorrected definition, with a further difference, row S3 below)
 3. **p. 82**, last line but one: for 'Λ_α' and 'Λ_β' read 'Λ ∩ α' and 'Λ ∩ β' (Vol II's own errata list)  
    Gutenberg has: Λ_β ↓ “ι“α ∪ ↓ Λ_α “ι“β in *110·5 Dem. (the models read the page image as showing this uncorrected form, so the erratum is a correction to the print, not a transcription slip)
+4. **p. 334**, line 10 from below: for '*series*' read '*well-ordered series*' (Additional errata, Vol III) Gutenberg
+   has: "the class of those *series* whose fields have ν terms", uncorrected. It has "well-ordered series" in line 4
+   of the page instead ("the ordinal numbers of well-ordered series of no terms"), where the 1912 print has "series"
+   and no erratum changes it.
+5. **p. 606**, line 24 (✱208·41 in the Summary of ✱208): for 'S, T ε P s̅m̅o̅r̅ Q . ⊃ . S = T' read 'P smor Q . ⊃ . (P
+   s̅m̅o̅r̅ Q) ε 1' (Additional errata, Vol III) Gutenberg has: S, T ε P smor Q . ⊃ . (P s̅m̅o̅r̅ Q) ε 1. The
+   conclusion is corrected, but 'S, T ε', which the erratum takes out, is still there. The proposition itself, on p.
+   609, is as the erratum has it.
+
+One more, for the margin of the figure on p. 152 ('D‘R = D‘M‘z' to be 'D‘R = D‘M‘w'), is not applied in the figure's
+alternative text; whether the picture itself has it was not looked at.
 
 ## 2. Seven additional candidate discrepancies on published-errata pages
 
@@ -35,8 +51,9 @@ section 3 and classified one at a time against the erratum text and the page ima
 was done by Claude, the model that orchestrates the pipeline, not by a person. Claude classified these 7 as
 differences that the erratum does not touch. S3 is the exception to watch: it lies inside the definition that
 the p. 71 erratum replaces, so applying that erratum would probably supersede it (see its note). The other 10
-were classified as 8 errata that Gutenberg correctly applied, 1 page-marker placement and 1 small-capital
-typography difference, and all 10 are set aside.
+were classified as 8 errata that Gutenberg applied, 1 page-marker placement and 1 small-capital
+typography difference, and all 10 are set aside. Of the 8, two were not applied as the erratum says: those of
+pp. 334 and 606 (section 1).
 
 | # | Page | Gutenberg reads | Model-proposed print reading | Note |
 |---|---|---|---|---|
@@ -46,13 +63,14 @@ typography difference, and all 10 are set aside.
 | S4 | 82 | *(nothing)* | `⊢` | The models read the print as ⊃ ⊢ . Prop at the end of *110·41 Dem.; the ebook omits ⊢. Not the line the erratum corrects. |
 | S5 | 101 | *(nothing)* | `)` | *112·22: the models read the print as closing (ε↧“λ) before ∩; the ebook omits ). The erratum concerns *112·23. |
 | S6 | 101 | `.` | `=` | *112·17: the models read the print as ΣNc‘κ = ΣNc‘λ; Gutenberg has a dot. The erratum concerns *112·23. |
-| S7 | 101 | `ᗡ"` | `Rl` | *112·17 Dem.: the models read the print as ∩ Rl‘sm; Gutenberg has ᗡ“‘sm. The erratum concerns *112·23. Same pattern as six section 3 rows (see the note there). |
+| S7 | 101 | `ᗡ"` | `Rl` | *112·231 Dem., the last line: the models read the print as ∩ Rl‘sm; Gutenberg has ᗡ“‘sm. The erratum concerns *112·23. Same pattern as six section 3 rows (see the note there). |
 
 ## 3. Pipeline candidates (149 spans on 125 pages)
 
-Each row here has two blind machine readings of the 1912 page that agree with each other and differ from
-Gutenberg's text. Both model judges (Claude Opus and Codex), shown the page image and the two readings
-unlabelled, picked the readers' version as the print. No row has been checked one by one by a person; a sample of them gave the precision above.
+Each row here has two blind machine readings of the 1912 page that agree with each other and differ from Gutenberg's
+text. Both model judges (Claude Opus and Codex), shown the page image and the two readings unlabelled, picked the
+readers' version as the print. A person has checked a sample of them, which gave the precision above, and not the
+others.
 
 How to read the table:
 
@@ -63,12 +81,14 @@ How to read the table:
 - **Context** is about 20 characters either side of the span on the Gutenberg side, in the same normalized
   form, with the Gutenberg span marked 【like this】.
 
-**One recurring pattern: `ᗡ"` for `Rl`.** Rows 13, 15, 17, 127, 130 and 144 here, and S7 in section 2, are the
-same difference: where the models read the print as Rl‘ (e.g. Rl‘sm, Rl‘J), Gutenberg has the inverted D with
-a double inverted comma, `\text{ᗡ}ʻʻʻ` in its LaTeX. They can be checked, and if confirmed fixed, together.
-Across the whole file, Gutenberg writes `\text{Rl}` in 131 formulas and `\text{ᗡ}ʻʻʻ` in 17 (23 occurrences). The
-`\text{ᗡ}ʻʻʻ` occurrences outside these 7 rows have not been flagged either way: some may be the same slip and
-some may be correct as they stand.
+**One recurring pattern: `ᗡ"` for `Rl`.** Rows 13, 15, 17, 127, 130 and 144 here, and S7 in section 2, are the same
+difference: where the models read the print as Rl‘ (e.g. Rl‘sm, Rl‘J), Gutenberg has the inverted D with a double
+inverted comma, `\text{ᗡ}ʻʻʻ` in its LaTeX, or with a space between the commas, `\text{ᗡ}ʻʻ ʻ` (S7). They can be
+checked, and if confirmed fixed, together. Three more are on p. 101, by our AI-assisted reading: in *112·22, in line
+(2) of the *Dem.* of *112·23 and in the statement of *112·231 the print has Rl‘sm and Gutenberg the same ᗡ“‘sm. Across
+the whole file, Gutenberg writes `\text{Rl}` in 131 formulas and `\text{ᗡ}ʻʻʻ` in 17 (23 occurrences); with the spaced
+form it is 21 formulas (27 occurrences). The occurrences other than these 10 have not been flagged either way: some
+may be the same slip and some may be correct as they stand.
 
 | # | Page | Gutenberg reads | Model-proposed print reading | Context (Gutenberg) |
 |---|---|---|---|---|
@@ -223,7 +243,7 @@ some may be correct as they stand.
 **Follow-up rows.** Comparing the 17 pages affected by the renderer fix again (section 4)
 exposed 6 reader-agreed hunks that had never been judged, and the set-aside p. 497 row hid a seventh possible
 slip. Both judges ran on all 7. They both picked the print on these 2, which are kept and numbered after the
-others; the other 5 are in section 5. Like every row here, both await human review.
+others; the other 5 are in section 5. Both await human review.
 
 | # | Page | Gutenberg reads | Model-proposed print reading | Context (Gutenberg) |
 |---|---|---|---|---|
@@ -232,18 +252,19 @@ others; the other 5 are in section 5. Like every row here, both await human revi
 
 ## 4. Set aside: classified as comparison artefacts (68 rows)
 
-These rows passed both judges but were classified as artefacts of the comparison, not differences in the
-text. They are listed so that the split can be checked, and like every row here they await human review. The
-rules are in [`scripts/vol2_split_artefacts.py`](../scripts/vol2_split_artefacts.py), and each row in the
-private data carries its own reason. Two classes rest on a deterministic check rather than a model's
-judgement. The LaTeX rows are set aside because the difference disappears when the page is compared again
-with the fixed renderer. The notation rows are set aside because the two spans are known spellings of the
-same glyph. The page-marker rule is a text-similarity test, and 3 page-marker rows were decided from the
-page images by Claude.
+These rows passed both judges but were classified as artefacts of the comparison, not differences in the text. Inside
+some of the moved passages there is a real difference that the similarity test passed over ([section
+6](#6-differences-inside-set-aside-rows)). The rows are listed so that the split can be checked, and they await human
+review. The rules are in [`scripts/vol2_split_artefacts.py`](../scripts/vol2_split_artefacts.py), and each row in the
+private data carries its own reason. Two classes rest on a deterministic check rather than a model's judgement. The
+LaTeX rows are set aside because the difference disappears when the page is compared again with the fixed renderer.
+The notation rows are set aside because the rule takes the two spans for spellings of the same glyph; for two of the
+six that is not what they are (below). The page-marker rule is a text-similarity test, and 3 page-marker rows were
+decided from the page images by Claude.
 
 - **Page-marker placement (51 rows).** The comparison works page by page, using Gutenberg's `[Pg N]` markers.
-  Where a marker sits one line or proposition early or late, the same text shows up as "missing" on one page
-  and "extra" on the next. Rule: whole text present on one side only, at the very start or end of a page,
+  Where a marker sits one line or proposition early, the text shows up as "missing" at the foot of one page
+  and as "extra" at the head of the next. Rule: whole text present on one side only, at the very start or end of a page,
   and found again (similarity ≥ 0.85) at the end of the previous page's reading or the start of the next
   page's Gutenberg text. 48 rows meet this rule. The other 3 (pp. 3, 308, 497) were decided by Claude looking at
   the page images. The p. 497 row also contains Gutenberg's `*183-26` with a hyphen where the readers have
@@ -255,15 +276,18 @@ page images by Claude.
   same artefact class as the two "infty" rows dropped earlier.
 - **Small-capital typography (1 row).** "Vol. IV" printed in small capitals, read as "iv"; the same case on
   p. 753 was already set aside.
-- **Notation representation (6 rows).** The same printed glyph is written two
-  ways, Gutenberg's notation on one side and the readers' Unicode on the other. These are not text
-  differences:
+- **Notation representation (6 rows).** In four of them the same printed glyph is written two
+  ways, Gutenberg's notation on one side and the readers' Unicode on the other. In the other two the readers wrote a
+  mark wrongly and Gutenberg agrees with the print. None is a difference between Gutenberg and the print:
   - pp. 482, 483: Gutenberg's `\unicode{x21f7}` (⇷, a leftward arrow with a stroke), which the normalizer maps
     to ↦, vs the readers' ←+;
-  - pp. 488, 489: Gutenberg's ʻʻ double inverted comma (normalized to `''`) vs the readers' `"`;
-  - p. 429: Gutenberg's `↓_{.,}` subscript dots vs the readers' combining diaeresis below;
-  - p. 458: a dotted operator (Gutenberg `\dot{s}`), where the normalizer strips the dot above but not the
-    readers' diaeresis. Dotted operators are a set-aside class.
+  - pp. 488, 489: a double inverted comma after a sign with a breve, `\breve{\mid}ʻʻ` in Gutenberg's LaTeX. The
+    normalizer turns ʻʻ into `"`, as the readers write it, but here it had moved the breve in between the two commas, and
+    they came out as `''`;
+  - p. 429: the print has a dot and a comma below the arrow, as Gutenberg does (`↓_{.,}`); the readers wrote a
+    diaeresis below;
+  - p. 458: the print has a singly dotted s with a raised semicolon after it, as Gutenberg does (`\dot{s}^{;}`); the
+    readers wrote a diaeresis over the s. The normalizer strips the dot above but not the diaeresis.
 
   The rule is `notation()` in [`scripts/normalize.py`](../scripts/normalize.py). It is not yet part of
   `blind()`, so the Vol I counts are unchanged until that comparison is re-run; the Vol III artefact review
@@ -344,7 +368,7 @@ page images by Claude.
 
 Of the 7 follow-up rows (see the end of section 3), these 5 were set aside because the two judges did not
 both pick the print. Each row in the private data records both picks, the A/B order, the date and a reason.
-Like every row here, they await human review.
+They await human review.
 
 | Page | What differs | Picks | Reason set aside |
 |---|---|---|---|
@@ -353,3 +377,16 @@ Like every row here, they await human review.
 | 275 | a paragraph at the page edge, plus the signature mark `18-2` (print only) | both Gutenberg | Gutenberg places the paragraph at the top of p. 276 |
 | 558 | a `<br>` left in Gutenberg's TeX | Opus print, Codex neither | only one judge picked the print |
 | 497 | Gutenberg's `*183-26` (hyphen) where the readers have ✱183·26 | Opus print, Codex neither | only one judge picked the print (Codex saw the centred dot but did not accept "." for it) |
+
+## 6. Differences inside set-aside rows
+
+These were found by an AI-assisted reading of the scan at the places of the rows set aside in section 4. They passed no
+judge, are in none of the counts above, and are awaiting human check.
+
+- **p. 42, last line, *104·2 in the Summary** (the page-marker row of p. 43). The print has ⊢ . ι“α ε N¹c‘α; Gutenberg
+  has no ι before the inverted commas. Where the proposition itself stands (p. 44), Gutenberg has it.
+- **p. 701, *216·01, *216·02, *216·03, *216·05 and, at the foot of the page, *216·1** (the page-marker row of p. 702).
+  The print has a capital *P* under δ, lt, min and limax; Gutenberg has a small *p*.
+- **pp. 475, 487 to 500 and 505, the sign of *182** (among them the page-marker rows of pp. 489 and 490). The print has
+  an arc open below over the arrow, and the paragraph before *182·05 calls it a circumflex. Gutenberg has a
+  breve, the arc open above, throughout. Our comparison drops both signs, so the pipeline could not see this.

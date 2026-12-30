@@ -23,15 +23,20 @@ it checks that reversing the first diff's line replacements recovers the origina
 replacements reproduce entries 108–434. It does not check entries 1–107 against their page or validate hunk lengths.
 `doc_hygiene.py` checks the Markdown pages for notes recording when a page was edited, for dates outside the tables
 that may carry one, and for a principle stated away from its home without a link to it
-([CONTRIBUTING.md](../CONTRIBUTING.md#code-and-documents)); `--selftest` checks the checker. The workflow in
+([CONTRIBUTING.md](../CONTRIBUTING.md#code-and-documents)); CHANGELOG.md is exempt from the first two, not the third.
+`--selftest` checks the checker. The workflow in
 `.github/workflows/check.yml` runs both, and `--check-diffs`, on every push and pull request.
 
 Not included: the Vol III scripts (they read DP's unpublished text); the control-group scoring scripts
 (they read a third-party register that has no licence, see [METHODOLOGY.md §6](../METHODOLOGY.md#6-control-group-a-regression-benchmark));
-the human-review tooling, which is still in use; and the scripts of the earlier Vol I proposition pass
-(METHODOLOGY §2), whose outputs feed the Vol I report.
+the human-review tooling, which is still in use; and most scripts of the earlier Vol I proposition pass
+(METHODOLOGY §2), whose outputs feed the Vol I report. Of that pass only `compare_scan.py` and `bs_check.py` are here.
 
 ## Known gaps: the scripts do not run end to end from this repository
+
+**Differences the comparison cannot see.** `compare_scan.py` and `fullpage_compare.py` remove curly brackets, take PM's
+accent for its inverted comma, and `compare_scan.py` drops what follows a `\quad` inside a formula
+([METHODOLOGY §3](../METHODOLOGY.md#3-comparison)). The scripts are left as they were run.
 
 **Vol II follow-up step not included yet.** `vol2_split_artefacts.py` has the comparison-artefact rules (the 68
 rows) only. It does not include the follow-up step: the p. 497 row (the script's comments still
@@ -56,14 +61,14 @@ not shipped either:
 | Script | Reads (not included) |
 |---|---|
 | `body_final.py` | `scan/full/body_conf2.cx.json` (the vetoed Vol I body rows), `data/our_errata_scan.tsv` and `scan/pass3/tier2_entries.txt` (the earlier Vol I lists), `data/errata_*.txt` (transcribed published errata) |
-| `fullpage_compare.py` | `data/errata_v1page.txt`, `data/errata_v2page.txt`, `data/errata_010.txt` (transcribed published errata; a missing file silently disables the errata filter) |
+| `fullpage_compare.py` | `data/errata_v1page.txt`, `data/errata_v2page.txt`, `data/errata_010.txt` (transcribed published errata; a missing file is passed over silently, and its corrections with it) |
 | `vol2_build_final.py` | `scan2v/full/*_scanpicks.cx.json`, `fcq2_agree*.fc.json`, `data/errata_vol2_pages.txt` |
 | `vol2_split_artefacts.py` | `data/vol2/v2_final.json` (and `v2_set_aside.json` if present), the blind readings under `scan2v/full/` |
 | `sweep_eval.py` | `scan/full/intro_confirmed.json` |
 | `dots.py` | `data/vol1.jsonl` |
-| `bs_check.py` | `scan/pass3/blindspot_opus.json` (in its self-test) and the row file given on the command line |
+| `bs_check.py` | `scan/pass3/blindspot_opus.json` (in its `test` mode, which prints the answer for one row and compares it with nothing) and the row file given on the command line |
 | `pg_errata_items.py` | `vol1_errata_draft.txt` (the long-form draft) |
-| `pg_errata_render.py` | `data/vol1/pg_report_units.json` (the formatter's output) and `data/vol1/report_provenance.json` |
+| `pg_errata_render.py` | `data/vol1/pg_report_units.json` and `data/vol1/report_provenance.json`. The first is the formatter's output, which `pg_errata_format.py` writes as `vol1_arrow_units.json` in the current directory: copy it there, or name it in `UNITS` |
 
 **Paths.** `body_final.py`, `sweep_eval.py`, `dots.py`, `pg_errata_items.py` and `pg_errata_format.py` ignore
 `PM_WORK` and read paths relative to the current directory. `read_page.sh` expects the prompt at
@@ -96,11 +101,11 @@ The model calls need the `claude` and `codex` command-line clients with a workin
 | `compare_scan.py` | Proposition-level comparison of blind readings with Gutenberg #78050 |
 | `fullpage_compare.py` | Full-page comparison: normalize both sides, diff, label hunks (labels: METHODOLOGY §3) |
 | `normalize.py` | Shared normalizer and set-aside classes (used for Vol II via `POSTNORM`) |
-| `body_triage.py` | Vol I body: drop formatting noise, set aside blind-spot classes, queue the rest |
+| `body_triage.py` | Vol I body: drop formatting noise, set aside blind-spot classes, drop long alignment blocks, queue the rest |
 | `fc_full.py` | Forced choice: Opus (or Codex with `JUDGE=codex`) picks the reading that matches the print |
 | `bs_check.py` | High-resolution crop check for blind-spot rows (renders the Vol I DjVu at native resolution) |
 | `body_final.py` | Vol I body: classify judged rows (substantive, dot-only, number-dot, alignment, TeX residue) |
 | `sweep_eval.py` | Codex effort-setting comparison on the Vol I Introduction (METHODOLOGY §5) |
 | `vol2_build_final.py` | Vol II: merge both judges' picks into the candidate list |
 | `vol2_split_artefacts.py` | Vol II: set aside comparison artefacts, with a reason per row (METHODOLOGY §4.5) |
-| `pg_errata_items.py`, `pg_errata_format.py`, `pg_errata_render.py` | Build the Vol I report in Gutenberg's errata format, with deterministic acceptance checks and the held-back rule |
+| `pg_errata_items.py`, `pg_errata_format.py`, `pg_errata_render.py` | Build the earlier draft of the Vol I report (not the final one) in Gutenberg's errata format, with deterministic acceptance checks and the held-back rule |

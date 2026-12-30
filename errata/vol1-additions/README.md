@@ -1570,7 +1570,7 @@ analogue of <a href="#*10·21">*10·21</a>. *11·33·34·341
 332. *14·131, p. 187, images/1671.svg
 [\text{*4·3.*13·6.*11·11·341}]
 *13·6 ==> *13·16
-(2nd line of the second proof, the reference; there is no *13·6)
+(3rd line of the second proof, the reference; there is no *13·6)
 
 333. *14·142, p. 187, images/1674.svg
 [\text{*3·27.*13·195}] &\supset\colon\ldotp a=({℩}x)(\phi x)
@@ -2163,10 +2163,12 @@ letter in the ebook. It is draft entry 15, which the human check could not confi
 ### Known and not entries here
 
 - **✱40·24 and the statement of ✱40·61.** Entry 134 corrects the bar over R in the demonstration of ✱40·61, and the
-  statement has the same bar. In ✱40·24 Claude reads an s in the last member that the ebook does not have. ✱40·24 is
-  draft entry 48 and the statement of ✱40·61 is draft entry 55. The human check could confirm
-  [neither of them](../vol1.md#3-not-in-the-revised-or-final-report-6-entries), so they are held there and are not
-  repeated here.
+  statement has the same bar. In ✱40·24 the print has an s in the last member that the ebook does not have. ✱40·24 is
+  draft entry 48 and the statement of ✱40·61 is draft entry 55. In the human check both were shown at
+  [another place](../../docs/HUMAN_REVIEW.md#items-shown-at-another-place), so they are
+  [held there](../vol1.md#3-not-in-the-revised-or-final-report-6-entries) and are not repeated here.
+- **✱25·37, p. 242: the dots after ⊢.** The print has four and the ebook three. It is draft entry 20, which was
+  removed from the report after the reviewer had been shown ✱25·39 instead.
 - **✱50·72, p. 355.** The ebook has the double bar ‖ after the first R, where the second edition (p. 339) has the
   single bar |. In the scan of the 1910 print only a trace of the sign is left. It is draft entry 57, which the human
   check could not confirm and which is [held](../vol1.md#3-not-in-the-revised-or-final-report-6-entries).
@@ -2192,7 +2194,8 @@ letter in the ebook. It is draft entry 15, which the human check could not confi
   would bring the slips back, so none of the three is an entry. The first and the third are among the 215 body rows.
 - **A link that leads to another proposition.** In the remark after ✱72·341 (p. 469) the ebook has the number ✱40·38, as
   the print has, but its link leads to ✱40·37. The text agrees with the print, so this is not an entry.
-- **Dots of scope, commas, full stops, typeface and layout.** Differences in these alone are not entries. The entries
+- **Dots of scope, punctuation commas, full stops, typeface and layout.** Differences in these alone are not entries. (The
+  two commas under a sign, as at entry 135, are part of the sign.) The entries
   cover differences in mathematical signs and letters, in brackets, in the numbers of propositions and of lines
   (329 and 357), in the stars of references, and in words (among the transcription differences, so far "Notice" for
   "Note" at entry 297, the missing "a" of entry 274, "leads" for "lead" at entry 365, "The" for "This" at entry 429 and
@@ -2274,4 +2277,6 @@ patch -o 78050-src-with-additions.htm errata/vol1-corrected-source/78050-src.htm
 [`scripts/apply_report_to_source.py`](../../scripts/apply_report_to_source.py), run with `--with-additions` on
 Project Gutenberg's original 78050-src.htm, gives the same 2,349,501 bytes, with sha256
 `9636529b27e2164cae212df0b8d27de5c853da72c6f341f69f3efe1e2ced46fb`. That copy is not kept in this repository. None of
-the 324 lines is among the 107 the report changes, so the two sets can be applied in either order.
+the 324 lines is among the 107 the report changes, so the two diffs can be applied in either order. The numbered
+entries cannot: after entry 230 the context line of the report's entry 71 stands in the file twice, so the report's
+entries come first.

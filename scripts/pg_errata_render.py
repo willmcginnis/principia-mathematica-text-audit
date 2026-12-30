@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Apply hand fixes, re-run the deterministic checks, render Gutenberg's preferred errata format.
 Each entry: locator line, a context line copied verbatim from the .htm file, then "old ==> new".
-Inputs: data/vol1/pg_report_units.json (the formatter's output) and data/vol1/report_provenance.json (how each entry
+Inputs: data/vol1/pg_report_units.json (the formatter's vol1_arrow_units.json, copied there) and data/vol1/report_provenance.json (how each entry
 was found and checked, traced from the pipeline data). Outputs: data/vol1/gutenberg_report_draft.txt and
 data/vol1/report_held_back.json. Entries in a reader-unreliable class (METHODOLOGY §3: dots, E!/∃!, breves and
 arrows, inverted D) are kept only if a later independent check picked the print (both full-page judges, or a

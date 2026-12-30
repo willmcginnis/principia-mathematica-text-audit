@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Triage single-reader (Codex-only) full-page hunks: drop formatting noise, set aside known blind-spot classes,
-queue the rest for forced choice. Usage: body_triage.py CANDIDATES_JSON OUT_QUEUE_JSON"""
+drop long alignment blocks, queue the rest for forced choice. Usage: body_triage.py CANDIDATES_JSON OUT_QUEUE_JSON"""
 import json, re, sys, collections
 SUB = str.maketrans({"ₐ": "a", "ₑ": "e", "ₒ": "o", "ₓ": "x", "ₚ": "p", "ₛ": "s", "ₜ": "t", "ᵣ": "r", "ᵤ": "u", "ᵥ": "v", "ₙ": "n", "ₘ": "m", "ₖ": "k", "ₗ": "l", "ₕ": "h"})
 def fmt(s):

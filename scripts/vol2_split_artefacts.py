@@ -8,13 +8,13 @@ Rules, applied in this order:
    (fullpage_compare.pg_render used to unescape TeX before stripping tags, so a "<" in a formula ate text up to the
    next ">", leaving raw LaTeX such as "[beginalign", "[l", "upharpoonright" and stray brackets in the stream).
  2 small_capital_typography: normalize.blind() now sets the pair aside (case-only roman numerals, e.g. Vol. IV / iv).
- 2b notation_representation: normalize.notation(): the same printed glyph written two ways (⇷/↦ vs ←+, ʻʻ vs ",
-   ↓_{.,} vs a combining diaeresis below, a lone combining mark on a dotted operator).
+ 2b notation_representation: normalize.notation(): the same printed glyph written two ways (⇷/↦ vs ←+, ʻʻ
+   split by a breve vs "), or a mark the readers wrote wrongly (a diaeresis for ↓_{.,} and for a single dot above).
  3 page_marker_placement: whole text present on one side only, touching the page edge, and found on the adjacent page:
    - Gutenberg-only text starting at offset 0 of page p, matching (similarity >= 0.85) a window in the last len+80
      characters of blind reading 1 of page p-1 (the print has it at the foot of p-1; Gutenberg's [Pg p] marker sits early);
    - print-only text ending at the last character of page p, matching (>= 0.85) a window in the first len+80
-     characters of Gutenberg's page p+1 (Gutenberg's marker sits late).
+     characters of Gutenberg's page p+1 (Gutenberg's [Pg p+1] marker sits early).
    The text itself is the same on both sides; only the page marker's position differs.
  4 IMAGE: page-edge rows the rule cannot decide were decided by looking at the page images (listed below).
 """
@@ -96,7 +96,7 @@ for r in rows:
             s = best(T, OLD.get(p + 1, "")[:len(T) + 80])
             if s >= 0.85:
                 why = ("page_marker_placement", f"print-only text at the foot of p. {p}; Gutenberg has it at the top of p. {p + 1} "
-                       f"(similarity {s:.2f}). Gutenberg's [Pg {p + 1}] marker sits late", "rule")
+                       f"(similarity {s:.2f}). Gutenberg's [Pg {p + 1}] marker sits early", "rule")
     if not why:
         k = next((v for (pp, pre), v in IMAGE.items() if pp == p and a.startswith(pre)), None)
         if k: why = (k.split(":", 1)[0], k.split(":", 1)[1].strip(), "page image")

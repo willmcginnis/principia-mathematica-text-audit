@@ -12,7 +12,8 @@ figure says what it is and where it comes from, by its kind:
 
 - **counted**: counted from a file in this repository, named in its `from` (the errata lists in
   [errata/vol1.md](../errata/vol1.md), [errata/vol1-additions/](../errata/vol1-additions/README.md) and
-  [errata/vol2.md](../errata/vol2.md), and the diff in `errata/vol1-source-changes.diff`);
+  [errata/vol2.md](../errata/vol2.md), the table of [items shown at another
+  place](HUMAN_REVIEW.md#items-shown-at-another-place), and the diff in `errata/vol1-source-changes.diff`);
   `tools/render.py --check` counts it again.
 - **sum** and **difference**: computed from other figures, named in its `of`; checked.
 - **copied**: copied from the source named in its `from`, without being recounted or recomputed. For copied sources
@@ -48,6 +49,10 @@ README in `errata/vol1-corrected-source/`, [scripts/README.md](../scripts/README
 `scripts/apply_report_to_source.py --check-diffs`, for `errata/vol1-source-changes.diff` and that `changes.diff`,
 checks that reversing the first diff's line replacements recovers the original file and that the second diff's
 replacements reproduce entries 108–434. It does not check entries 1–107 against their page or validate hunk lengths.
+
+**A new human check.** Before the first question is asked, compare every picture and box with the page and the proposition
+it is for. In the first check 15 of 224 were at another place, and nothing in the programs noticed. `errata/vol1.md` marks
+such an entry with a status that has the words "misplaced picture", which `tools/render.py` counts.
 
 Before committing, these must pass (the workflow in `.github/workflows/check.yml` runs all five on every push and
 pull request):
@@ -104,6 +109,7 @@ companion Lean repository's charts. Each colour has one meaning:
 | Colour | Meaning |
 |---|---|
 | violet | sent upstream, after a person confirmed each row |
+| pink | sent upstream, though the reviewer had been shown another place than the row's |
 | green | confirmed by a person, not sent yet |
 | orange | checked by a person one by one, not confirmed (held or removed) |
 | blue | covered by the blind precision sample; and the precision estimate for those rows |

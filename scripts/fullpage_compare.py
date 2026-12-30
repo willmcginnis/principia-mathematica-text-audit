@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Full-page comparison: blind model transcriptions (scan/full/<model>/<djvu>.txt) vs Gutenberg #78050 page text.
-Prose + inline math + footnotes. Strong candidate = both model families disagree with PG the same way.
+Prose + inline math + footnotes. Strong candidate = both readers disagree with PG the same way.
 Usage: fullpage_compare.py FIRST_PRINTED LAST_PRINTED   -> scan/full/candidates_<a>_<b>.json"""
 import re, sys, json, html, difflib, inspect, unicodedata
 import compare_scan as cs

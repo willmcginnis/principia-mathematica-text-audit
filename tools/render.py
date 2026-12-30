@@ -53,7 +53,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import charts  # noqa: E402
 
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 
 REPO = Path(__file__).resolve().parent.parent
 DATA = "data/audit.json"
@@ -140,18 +140,44 @@ def numbered(found: list[int], what: str) -> int:
 
 
 def vol1_status(root: Path) -> list[tuple[bool, str]]:
-    """(was in the earlier draft report, status word) for each row of errata/vol1.md section 1."""
+    """(was in the earlier draft report, status word) for each row of errata/vol1.md section 1. The word of an entry
+    that was sent although its question showed another place is "misplaced"; of one held or removed after such a
+    picture, "held misplaced" or "removed misplaced"."""
     rel = "errata/vol1.md"
     out = []
     for cells in table_rows(section(read(root, rel), "1", rel)):
         if len(cells) != 6:
             raise DataError(f"{rel} section 1: a row with {len(cells)} cells, want 6: {cells}")
         status = cells[5]
-        word = next((w for w in ("confirmed", "held", "removed") if status.startswith(w)), None)
+        word = next((w for w in ("confirmed", "misplaced", "held", "removed") if status.startswith(w)), None)
         if word is None:
             raise DataError(f"{rel} section 1: a status this script does not know: {status!r}")
+        if "misplaced picture" in status and word != "misplaced":
+            word += " misplaced"
+        if word == "confirmed misplaced":
+            raise DataError(f"{rel} section 1: a status that says both confirmed and misplaced: {status!r}")
         out.append((cells[1] != "—", word))
     return out
+
+
+SHOWN = ("docs/HUMAN_REVIEW.md", "## Items shown at another place")
+SHOWN_HEADER = ["Check", "Place in question", "What the picture showed", "What was answered",
+                "The print, by our AI-assisted reading", "What follows"]
+
+
+def sample_misplaced(root: Path, volume: str) -> int:
+    """The rows for a volume's sample, in the table of items shown at another place, that are left out of the score."""
+    rel, heading = SHOWN
+    lines = read(root, rel).split("\n")
+    starts = [i for i, s in enumerate(lines) if [c.strip() for c in s.strip("|").split("|")] == SHOWN_HEADER]
+    if lines.count(heading) != 1 or len(starts) != 1 or starts[0] < lines.index(heading):
+        raise DataError(f"{rel}: want one section {heading!r} with one table headed {' | '.join(SHOWN_HEADER)}")
+    end = next((i for i in range(starts[0], len(lines)) if not lines[i].startswith("|")), len(lines))
+    rows = table_rows(lines[starts[0]:end])
+    unknown = [c for c in rows if len(c) != 6 or c[0] not in ("report check", "sample, Vol I", "sample, Vol II", "sample, Vol III")]
+    if unknown:
+        raise DataError(f"{rel}: a row of that table this script does not know: {unknown[0]}")
+    return sum(1 for c in rows if c[0] == f"sample, {volume}" and c[5].startswith("left out of the score"))
 
 
 def vol1_report(root: Path) -> int:
@@ -238,8 +264,14 @@ COUNTERS = {
     "vol1_confirmed": lambda r: sum(1 for _, w in vol1_status(r) if w == "confirmed"),
     "vol1_confirmed_from_draft_report": lambda r: sum(1 for was, w in vol1_status(r) if was and w == "confirmed"),
     "vol1_confirmed_from_held_back": lambda r: sum(1 for was, w in vol1_status(r) if not was and w == "confirmed"),
-    "vol1_held": lambda r: sum(1 for _, w in vol1_status(r) if w == "held"),
-    "vol1_removed": lambda r: sum(1 for _, w in vol1_status(r) if w == "removed"),
+    "vol1_sent_misplaced": lambda r: sum(1 for _, w in vol1_status(r) if w == "misplaced"),
+    "vol1_out_misplaced": lambda r: sum(1 for _, w in vol1_status(r) if w.endswith(" misplaced")),
+    "vol1_held": lambda r: sum(1 for _, w in vol1_status(r) if w.startswith("held")),
+    "vol1_held_misplaced": lambda r: sum(1 for _, w in vol1_status(r) if w == "held misplaced"),
+    "vol1_removed": lambda r: sum(1 for _, w in vol1_status(r) if w.startswith("removed")),
+    "vol1_sample_misplaced": lambda r: sample_misplaced(r, "Vol I"),
+    "vol2_sample_misplaced": lambda r: sample_misplaced(r, "Vol II"),
+    "vol3_sample_misplaced": lambda r: sample_misplaced(r, "Vol III"),
     "vol1_lean_replay": vol1_lean_replay,
     "vol1_followup_new": vol1_followup,
     "vol1_final_report": vol1_report,
@@ -355,6 +387,11 @@ def validate(data: dict) -> dict[str, int]:
             if row.get(key) not in vals:
                 raise DataError(f"{DATA} precision {row['volume']}: {key} names no figure ({row.get(key)!r})")
             used.add(row[key])
+        for key in ("scored", "precision", "low", "high"):
+            ref = row.get("counting_all", {}).get(key)
+            if ref not in vals:
+                raise DataError(f"{DATA} precision {row['volume']}: counting_all {key} names no figure ({ref!r})")
+            used.add(ref)
     for row in data["lists"]:
         names = [row["rows"], *row["parts"].values()]
         for ref in names:
@@ -496,11 +533,13 @@ def block_lists_table(data: dict, vals: dict[str, int], depth: int) -> list[str]
 def block_precision_table(data: dict, vals: dict[str, int], depth: int) -> list[str]:
     rows = []
     for r in data["precision"]:
+        every = {key: vals[ref] for key, ref in r["counting_all"].items()}
         rows.append([fill(r["volume"], vals), fill(r["population"], vals), charts.num(vals[r["scored"]]),
                      f"**{vals[r['precision']]}%**", f"{vals[r['low']]}–{vals[r['high']]}%",
-                     fill(r["expected"], vals)])
+                     fill(r["expected"], vals),
+                     f"{every['precision']}% ({every['low']}–{every['high']}%) from {charts.num(every['scored'])}"])
     return table(["Volume", "Population the sample covers", "Items scored", "Precision", "95% interval",
-                  "Expected real differences"], rows) + STAMP
+                  "Expected real differences", "Counting the items shown at another place too"], rows) + STAMP
 
 
 CHARTS = {
@@ -652,8 +691,10 @@ def run(root: Path, check: bool) -> int:
                   f"the data{': ' + ', '.join(drifted) if drifted else ''}; fix {DATA}, run python3 "
                   "tools/render.py and commit the result", file=sys.stderr)
             return 1
-        print(f"render.py: --check: {len(data['figures'])} figures agree; {len(TARGETS)} page(s) and "
-              f"{len(drawn)} chart file(s) match the data")
+        copied = [f["from"].split(", ")[0].endswith(".md") for f in data["figures"].values() if f["kind"] == "copied"]
+        print(f"render.py: --check: {len(data['figures'])} figures: {len(data['figures']) - len(copied)} counted or summed "
+              f"again and agree, {sum(copied)} copied and found on the page they name, {copied.count(False)} copied from "
+              f"the private scoring and not checked; {len(TARGETS)} page(s) and {len(drawn)} chart file(s) match the data")
         return 0
     charts_dir.mkdir(parents=True, exist_ok=True)
     changed = []
@@ -761,6 +802,20 @@ def selftest() -> int:
         if len(rows) != 1:
             raise AssertionError(f"self-test setup: errata/vol2.md has no single row {last}")
         edit(root, "errata/vol2.md", rows[0] + "\n", "")
+
+    def misplaced_as_confirmed(root: Path) -> None:
+        text = (root / "errata/vol1.md").read_text(encoding="utf-8")
+        row = next((s for s in text.split("\n") if "| misplaced picture —" in s), None)
+        if row is None:
+            raise AssertionError("self-test setup: errata/vol1.md has no misplaced entry")
+        edit(root, "errata/vol1.md", row + "\n", row.split("| misplaced picture —")[0] + "| confirmed by the human check |\n")
+
+    def drop_shown_row(root: Path) -> None:
+        text = (root / SHOWN[0]).read_text(encoding="utf-8")
+        row = next((s for s in text.split("\n") if s.startswith("| sample, ") and "| left out of the score" in s), None)
+        if row is None:
+            raise AssertionError(f"self-test setup: {SHOWN[0]} has no such row")
+        edit(root, SHOWN[0], row + "\n", "")
 
     def add_entry(ahead: int):
         """A new entry at the end of the last text block of the additions page, numbered `ahead` after the last
@@ -915,6 +970,8 @@ def selftest() -> int:
         ("a counted figure the pages show that errata/vol2.md does not give, re-rendered: render.py refuses to "
          "write", bump("vol2_unapplied_errata"), write_mode_refuses, 1),
         ("the last row removed from errata/vol2.md section 3", drop_last_span, True, 1),
+        ("a misplaced entry of errata/vol1.md written as confirmed", misplaced_as_confirmed, True, 1),
+        ("a row taken out of the table of items shown at another place", drop_shown_row, True, 1),
         ("an entry added to errata/vol1-additions/README.md without the data file", add_entry(1), True, 1),
         ("an entry added there with a number left out before it", add_entry(2), True, 2),
         ("a sum that does not add up, with the pages and charts written from it", sum_with_pages_current, True, 1),
@@ -986,7 +1043,7 @@ def selftest() -> int:
         return 1
     print(f"render.py self-test: ok ({len(cases)} cases: the unchanged repository passes; hand edits inside "
           "generated tables, the precision line and a chart, a missing chart, a counted figure that disagrees with "
-          "the errata lists, a row removed from them, an entry added without the data file, a sum that does not add up on pages written from it, "
+          "the errata lists, a row removed from them, an entry added without the data file, a misplaced entry written as confirmed, a sum that does not add up on pages written from it, "
           "a copied figure that is not in the hand-written text of its page and a "
           "label showing a figure's name in place of its value fail the check, and render.py refuses to write "
           "over such a figure; figure names in a row label, a list's volume and name, the status tables' headers "

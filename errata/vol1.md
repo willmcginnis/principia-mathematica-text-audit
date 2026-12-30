@@ -1,46 +1,57 @@
-# Volume I (Gutenberg #78050): errata report, checked by a person
+# Volume I (Gutenberg #78050): errata report
 
-Will McGinnis sent the [107-entry report](#2-the-final-report-107-entries) to Project Gutenberg's errata address,
-and Project Gutenberg asked for and received a corrected source file. It has not yet applied the changes to
-the ebook ([correspondence](#correspondence-with-project-gutenberg)). One reviewer checked
-each proposed correction against the 1910 scan without being told which reading came from the ebook. Entries 19,
-20 and 73 of the report are incomplete; [section 2, before the report text](#entries-19-20-and-73), says what they
-are missing.
+Will McGinnis sent the [107-entry report](#2-the-final-report-107-entries) to Project Gutenberg's errata address, and
+Project Gutenberg asked for and received a corrected source file. It has not yet applied the changes to the ebook
+([correspondence](#correspondence-with-project-gutenberg)). One reviewer answered a question about each proposed
+correction, on a picture from the 1910 scan and without being told which reading came from the ebook. For 9 of the 102
+entries of the earlier draft our program showed the reviewer another place than the disputed one, a neighbouring line
+in most cases ([which places](../docs/HUMAN_REVIEW.md#items-shown-at-another-place)). Six of the nine are in the
+report as sent: [entries 1, 34, 35, 90, 94 and 97](#entries-1-34-35-90-94-and-97). Our AI-assisted reading of the scan
+since then bears out all nine corrections; no check by a person at their own places is on record. Entries 19, 20 and
+73 of the report are incomplete; [section 2, before the report text](#entries-19-20-and-73), says what they are
+missing.
 
 327 entries were added after the report. They have [a page of their own](vol1-additions/README.md), have not been sent
 to Project Gutenberg, and are awaiting human check. None of them is in the report, the corrected source file or
 the diff sent to Project Gutenberg.
 
-No machine pick or score was shown in the check. For 49 of the 113 items checked (the 102
-entries of the earlier draft and the 11 additions below), the reviewer saw a crop of the page around the line and
-the two versions of the disputed span in random order, and could pick either one or answer "Both look the same",
-"Neither" or "Can't tell". For the other 64, where the two versions differ at a single spot, the reviewer saw the
-printed line with that spot boxed by our matching software and picked what is printed there from 10 sample marks
-cut from PM's own pages. The ten sample marks appeared in a fixed order. When one reading left the spot blank, the
-reviewer could choose "No mark here." Each pick was then converted to the ebook's version, the correction or
-neither (see the [README](../README.md#human-review)). Of the 107 entries in the final report, 47 were checked the
-first way and 60 the second. The other 2 and 4 are among the 6 items that are not in the report (section 3):
-✱24·431 and ✱50·72 were checked the first way, and ✱25·37, ✱40·24, ✱40·61 and ✱82·52 the second.
+No machine pick or score was shown in the check. For 49 of the 113 items checked (the 102 entries of the earlier draft
+and the 11 additions below), the reviewer saw a crop of the page around the line and the two versions of the disputed
+span in random order, and could pick either one or answer "Both look the same", "Neither" or "Can't tell". For the
+other 64, where the two versions differ at a single spot, the reviewer saw a printed line with a box that our matching
+software had placed, and picked what is printed there from 10 sample marks cut from PM's own pages. The box was meant
+for the disputed spot; for 5 of the 64 (draft entries 20, 31, 32, 48 and 55) it was at another place. So was the box
+in the crop for 3 of the 49 (draft entries 92, 95 and 96), and for one more (draft entry 1) the crop did not have the
+line; the full page was one click away. The ten sample marks appeared in a fixed order. When one reading left the spot
+blank, the reviewer could choose "No mark here." Each pick was then converted to the ebook's version, the correction
+or neither (see the [README](../README.md#human-review)). Of the 107 entries in the final report, 47 were checked the
+first way and 60 the second. The other 2 and 4 are the 6 items that are not in the report (section 3): ✱24·431 and
+✱50·72 were checked the first way, and ✱25·37, ✱40·24, ✱40·61 and ✱82·52 the second.
 
 Section 1 lists all 102 entries of the earlier draft (80 were in the earlier draft report and 22 were held back)
 and what the check found for each:
 
-- 96 entries are in the revised draft report: the 76 of the earlier draft report that the check confirmed, and
-  20 of the 22 held-back entries, which the check confirmed and which were moved in.
-- 1 is removed: the reviewer picked the ebook's text, that is, the reviewer found that the print (in the one
-  scan) agrees with the ebook (draft entry 20, ✱25·37).
-- 5 are held (set aside): the reviewer could not confirm them. They are not in the revised draft report.
+- 96 entries are in the revised draft report: 76 of the earlier draft report, and 20 of the 22 held-back entries, which
+  were moved in. The check confirmed 90 of the 96: 70 of the 76, and all 20. For the other 6 (draft entries 1, 31, 32,
+  92, 95 and 96) it showed another place, so the answer does not confirm the entry. By our AI-assisted reading of the
+  scan, the print has the correction at all six.
+- 1 is removed (draft entry 20, ✱25·37). The box was on ✱25·39, two propositions below, which has three dots after ⊢, as
+  the ebook has at ✱25·37; the answer fitted the box. By our AI-assisted reading, ✱25·37 has four dots, as the entry says.
+- 5 are held (set aside). For draft entries 48 (✱40·24) and 55 (✱40·61) the box was at another place, and by our
+  AI-assisted reading the print has the correction at both. The other three, 15, 57 and 89, the reviewer could not
+  confirm.
 
-The same check also covered the 11 draft additions on this page (✱4·42 in section 4 and the 10 candidates of
-section 5): all 11 were confirmed, and they are now merged in. The final report (section 2) has 107
-entries: the 96 of the revised draft report and the 11 additions, all in page order and renumbered.
+The same check also covered the 11 draft additions on this page (✱4·42 in section 4 and the 10 candidates of section
+5): all 11 were shown at their own places and confirmed, and they are now merged in. The final report (section 2) has
+107 entries: the 96 of the revised draft report and the 11 additions, all in page order and renumbered.
 
-What the check does and does not establish: one reviewer, and one scan. The check compared each entry with the
-same scan the models used. The University of Michigan copy we tried as a second witness turned out to be the
-same scan ([METHODOLOGY §7](../METHODOLOGY.md#7-limitations)), so where a mark is faint or broken, whether the
-defect is in the print or in the scan is open. The report's own introduction below says how each entry was
-checked, and [METHODOLOGY.md](../METHODOLOGY.md) has the details. These entries are separate from the human
-precision sample (see the [README](../README.md#human-review)).
+What the check does and does not establish, besides the 9 entries shown at another place: one reviewer, and one scan.
+The check compared each entry with the same scan the models used. The University of Michigan copy we tried as a second
+witness turned out to be the same scan ([METHODOLOGY §7](../METHODOLOGY.md#7-limitations)), so where a mark is faint
+or broken, whether the defect is in the print or in the scan is open. The report's own introduction below says how
+each entry was checked, and [METHODOLOGY.md](../METHODOLOGY.md) has the details. The answers are separate from those
+of the human precision sample (see the [README](../README.md#human-review)), though a few places, ✱30·12 and ✱30·141
+among them, are in both.
 
 Further Vol I candidates from the full-page pass (Introduction and body) are not on this page. Only a sample of
 them was checked by a person (see the [README](../README.md#human-review)); the others are awaiting human check.
@@ -64,9 +75,14 @@ follow-up of the body pages that had no second reading. They are not among the 1
 number in the final report (section 2), which puts every entry in page order. The 6 entries that are not
 in the revised or final report are listed in full in section 3.
 
+A status that begins "misplaced picture" means that the check showed the reviewer another place, so the answer does not
+confirm the entry; the entry is awaiting human check at its own place. The same words stand in the status of the three
+entries that were removed or held after such a picture
+([what was shown, and what the print has](../docs/HUMAN_REVIEW.md#items-shown-at-another-place)).
+
 | Draft | Earlier report | Revised report | Final report | Proposition, printed page, image | Status |
 |---|---|---|---|---|---|
-| 1 | 1 | 1 | 1 | *1·4, p. 100, images/754.svg | confirmed by the human check — in the revised and final reports |
+| 1 | 1 | 1 | 1 | *1·4, p. 100, images/754.svg | misplaced picture — the crop had the paragraph below ✱1·4, not the line; in the revised and final reports, and the print has the correction by our AI-assisted reading |
 | 2 | 2 | 2 | 7 | *3·01, p. 116, images/935.svg | confirmed by the human check — in the revised and final reports |
 | 3 | — | 3 | 6 | *3·45, p. 116, images/932.svg | confirmed by the human check — moved into the revised and final reports (was held back) |
 | 4 | 3 | 4 | 10 | *9·6, p. 142, images/1238.svg | confirmed by the human check — in the revised and final reports |
@@ -85,7 +101,7 @@ in the revised or final report are listed in full in section 3.
 | 17 | 16 | 16 | 22 | *24·55, p. 240, images/2331.svg | confirmed by the human check — in the revised and final reports |
 | 18 | 17 | 17 | 23 | *24·58, p. 240, images/2338.svg | confirmed by the human check — in the revised and final reports |
 | 19 | 18 | 18 | 24 | *24·6, p. 240, images/2339.svg | confirmed by the human check — in the revised and final reports |
-| 20 | — | — | — | *25·37, p. 242, images/2380.svg | removed — the human check found that the print agrees with the ebook |
+| 20 | — | — | — | *25·37, p. 242, images/2380.svg | removed after a misplaced picture — the box was on ✱25·39; not in the revised or final report, but the print has the correction by our AI-assisted reading |
 | 21 | 19 | 19 | 25 | *25·47, p. 243, images/2396.svg | confirmed by the human check — in the revised and final reports |
 | 22 | — | 20 | 26 | *25·56, p. 243, images/2412.svg | confirmed by the human check — moved into the revised and final reports (was held back) |
 | 23 | — | 21 | 27 | *30·18, p. 247, images/2445.svg | confirmed by the human check — moved into the revised and final reports (was held back) |
@@ -96,8 +112,8 @@ in the revised or final report are listed in full in section 3.
 | 28 | 22 | 26 | 31 | *30·12, p. 248, images/2468.svg | confirmed by the human check — in the revised and final reports |
 | 29 | — | 27 | 32 | *30·13, p. 248, images/2469.svg | confirmed by the human check — moved into the revised and final reports (was held back) |
 | 30 | — | 28 | 33 | *30·14, p. 248, images/2470.svg | confirmed by the human check — moved into the revised and final reports (was held back) |
-| 31 | 23 | 29 | 34 | *30·141, p. 248, images/2471.svg | confirmed by the human check — in the revised and final reports |
-| 32 | 24 | 30 | 35 | *30·142, p. 248, images/2472.svg | confirmed by the human check — in the revised and final reports |
+| 31 | 23 | 29 | 34 | *30·141, p. 248, images/2471.svg | misplaced picture — the box was on ✱30·14; in the revised and final reports, and the print has the correction by our AI-assisted reading |
+| 32 | 24 | 30 | 35 | *30·142, p. 248, images/2472.svg | misplaced picture — the box was on ✱30·14; in the revised and final reports, and the print has the correction by our AI-assisted reading |
 | 33 | — | 31 | 2 | *1·5, p. 101, images/755.svg | confirmed by the human check — moved into the revised and final reports (was held back) |
 | 34 | 25 | 32 | 3 | *2·16, p. 107, images/813.svg | confirmed by the human check — in the revised and final reports |
 | 35 | 26 | 33 | 4 | *2·36, p. 110, images/847.svg | confirmed by the human check — in the revised and final reports |
@@ -113,14 +129,14 @@ in the revised or final report are listed in full in section 3.
 | 45 | 36 | 43 | 44 | *38·131, p. 313, images/3371.svg | confirmed by the human check — in the revised and final reports |
 | 46 | 37 | 44 | 45 | *40·22, p. 323, images/3485.svg | confirmed by the human check — in the revised and final reports |
 | 47 | 38 | 45 | 46 | *40·221, p. 323, images/3487.svg | confirmed by the human check — in the revised and final reports |
-| 48 | 39 | — | — | *40·24, p. 324, images/3496.svg | held — the reviewer could not confirm it; not in the revised or final report |
+| 48 | 39 | — | — | *40·24, p. 324, images/3496.svg | held after a misplaced picture — the box was on *Dem.* line (1); not in the revised or final report, but the print has the correction by our AI-assisted reading |
 | 49 | 40 | 46 | 47 | *40·25, p. 324, images/3498.svg | confirmed by the human check — in the revised and final reports |
 | 50 | — | 47 | 48 | *40·42, p. 326, images/3521.svg | confirmed by the human check — moved into the revised and final reports (was held back) |
 | 51 | — | 48 | 49 | *40·44, p. 326, images/3528.svg | confirmed by the human check — moved into the revised and final reports (was held back) |
 | 52 | — | 49 | 50 | *40·45, p. 326, images/3530.svg | confirmed by the human check — moved into the revised and final reports (was held back) |
 | 53 | — | 50 | 51 | *40·451, p. 326, images/3532.svg | confirmed by the human check — moved into the revised and final reports (was held back) |
 | 54 | — | 51 | 52 | *40·52, p. 327, images/3538.svg | confirmed by the human check — moved into the revised and final reports (was held back) |
-| 55 | — | — | — | *40·61, p. 327, images/3545.svg | held — the reviewer could not confirm it; not in the revised or final report |
+| 55 | — | — | — | *40·61, p. 327, images/3545.svg | held after a misplaced picture — the box was on the first R after ⊂, not the second; not in the revised or final report, but the print has the correction by our AI-assisted reading |
 | 56 | 41 | 52 | 54 | *43·21, p. 341, images/3721.svg | confirmed by the human check — in the revised and final reports |
 | 57 | 42 | — | — | *50·72, p. 355, images/3867.svg | held — the reviewer could not confirm it; not in the revised or final report |
 | 58 | 43 | 53 | 56 | *50·73, p. 355, images/3868.svg | confirmed by the human check — in the revised and final reports |
@@ -157,11 +173,11 @@ in the revised or final report are listed in full in section 3.
 | 89 | 67 | — | — | *82·52, p. 529, images/6053.svg | held — the reviewer could not confirm it; not in the revised or final report |
 | 90 | 68 | 84 | 87 | *83·8, p. 539, images/6149.svg | confirmed by the human check — in the revised and final reports |
 | 91 | 69 | 85 | 89 | *84·03, p. 541, images/6186.svg | confirmed by the human check — in the revised and final reports |
-| 92 | 70 | 86 | 90 | *84·13, p. 542, images/6191.svg | confirmed by the human check — in the revised and final reports |
+| 92 | 70 | 86 | 90 | *84·13, p. 542, images/6191.svg | misplaced picture — the box was on the second line of the proof; in the revised and final reports, and the print has the correction by our AI-assisted reading |
 | 93 | 71 | 87 | 92 | *84·131, p. 542, images/6193.svg | confirmed by the human check — in the revised and final reports |
 | 94 | 72 | 88 | 93 | *84·132, p. 542, images/6194.svg | confirmed by the human check — in the revised and final reports |
-| 95 | 73 | 89 | 94 | *84·133, p. 542, images/6195.svg | confirmed by the human check — in the revised and final reports |
-| 96 | 74 | 90 | 97 | *84·135, p. 542, images/6198.svg | confirmed by the human check — in the revised and final reports |
+| 95 | 73 | 89 | 94 | *84·133, p. 542, images/6195.svg | misplaced picture — the box was on ✱84·132; in the revised and final reports, and the print has the correction by our AI-assisted reading |
+| 96 | 74 | 90 | 97 | *84·135, p. 542, images/6198.svg | misplaced picture — the box was on ✱84·134, and the crop cut the line; in the revised and final reports, and the print has the correction by our AI-assisted reading |
 | 97 | 75 | 91 | 101 | *85·45, p. 556, images/6366.svg | confirmed by the human check — in the revised and final reports |
 | 98 | 76 | 92 | 102 | *88·37, p. 562, images/6417.svg | confirmed by the human check — in the revised and final reports |
 | 99 | 77 | 93 | 103 | *88·3, p. 564, images/6442.svg | confirmed by the human check — in the revised and final reports |
@@ -196,11 +212,25 @@ entries move it into the formula; they do not add a character to the page. The s
 ✱24·431 (held, section 3), ✱64·12 and ✱64·16, and in many places in the running text; none of those is in the
 report. The report's text below is left as it was sent.
 
-[`scripts/apply_report_to_source.py`](../scripts/apply_report_to_source.py) applies the 107 entries to
-78050-src.htm with this correction. It runs only on the copy of 78050-src.htm the report was made against (it
-checks the file's sha256) and stops without writing if an entry does not apply exactly once.
-[`vol1-source-changes.diff`](vol1-source-changes.diff) is the result as a diff: the 107 changed lines of
-78050-src.htm (the file has CRLF line endings, and the diff keeps them on its changed lines).
+### Entries 1, 34, 35, 90, 94 and 97
+
+The text below says that all 107 entries were checked against the scan and that, where a single spot was in question,
+the reviewer was shown the line with that spot boxed. That does not hold for these six (✱1·4, ✱30·141, ✱30·142,
+✱84·13, ✱84·133 and ✱84·135), whose questions were answered on a picture of another place. For entries 34 and 35 the
+box was on ✱30·14. For entries 90, 94 and 97, where the two versions were shown beside a crop, the box in the crop was
+on a neighbouring line, and the crop cut the line of entry 97 at its lower edge. For entry 1 the crop began below the
+line. For these four the full page was one click away; our records do not say whether the reviewer opened it. This was
+found after the report was sent, by comparing every picture of the check with the page it was cut from. Our
+AI-assisted reading of the scan bears out all six corrections, and they stay; no check by a person at their own places
+is on record ([the places](../docs/HUMAN_REVIEW.md#items-shown-at-another-place)). The text is left as it was sent.
+
+### Applying the report
+
+[`scripts/apply_report_to_source.py`](../scripts/apply_report_to_source.py) applies the 107 entries to 78050-src.htm
+with the correction to entries 19, 20 and 73. It runs only on the copy of 78050-src.htm the report was made against
+(it checks the file's sha256) and stops without writing if an entry does not apply exactly once.
+[`vol1-source-changes.diff`](vol1-source-changes.diff) is the result as a diff: the 107 changed lines of 78050-src.htm
+(the file has CRLF line endings, and the diff keeps them on its changed lines).
 [`vol1-corrected-source/78050-src.htm`](vol1-corrected-source/78050-src.htm) is the whole file with the changes
 applied ([what it is](vol1-corrected-source/README.md)).
 
@@ -677,35 +707,43 @@ Thank you to everyone at Distributed Proofreaders and Project Gutenberg for this
 
 ## 3. Not in the revised or final report (6 entries)
 
-These are in the same format. One is removed, because the human check found that the print agrees with the
-ebook. Five are held, because the reviewer could not confirm them. One of the five is ✱50·72 (draft entry 57):
+These are in the same format. Three of the six, draft entries 20, 48 and 55, were removed or held after the reviewer was
+shown another place (each status says which). By our AI-assisted reading of the scan, the print has the correction at all
+three, so the ebook does differ from it there. They have not been sent to Project Gutenberg, and are awaiting human check
+at their own places.
+
+The other three are held because the reviewer could not confirm them; each was shown at its own place. In ✱24·431 (draft
+entry 15) the reviewer answered "can't tell". By our AI-assisted reading the print has α ∩ β there, and the ebook α ∩ γ;
+the replacement below changes that one letter. In ✱82·52 (draft entry 89) the reviewer found the mark garbled: the scan
+has a dark, damaged mark after Q, and the ebook may well be right. In ✱50·72 (draft entry 57)
 the reviewer answered "neither", noting that the mark is very faded and looks more like a single bar than a
 double one. On the sample item for the same line, the reviewer later described the mark explicitly as a misprint:
 all they could make out was a dot, like a ghost image (that answer was not blind; see the
-[README](../README.md#human-review)). Our own follow-up notes describe the mark in the scan as faint and
+[README](../README.md#human-review)), and the answer in the report check came after that discussion. Our own follow-up
+notes describe the mark in the scan as faint and
 broken. Whether that is in the print or only in the scan is open (see the note on the second copy in
 [METHODOLOGY §7](../METHODOLOGY.md#7-limitations)).
 
 ```text
 Draft entry 15 (earlier: draft report entry 14). *24·431, p. 235, images/2297.svg
 =(\alpha\cap\gamma)\cup(\alpha - \gamma)\cup(\beta\cap\gamma\)
-(\alpha\cap\gamma)\cup(\alpha - \gamma)\cup(\beta\cap\gamma\) ==> (\alpha\cap\beta)\cup(\alpha - \gamma)\cup(\beta\cap\gamma)\)
+(\alpha\cap\gamma) ==> (\alpha\cap\beta)
 Status: held: the reviewer could not confirm it
 
 Draft entry 20 (earlier: held back). *25·37, p. 242, images/2380.svg
 \(\vdash\colon\ldotp R\dot{\cap}S=\dot{\Lambda}.\equiv\colon
 \vdash\colon\ldotp ==> \vdash\colon\colon
-Status: removed: the human check found that the print agrees with the ebook
+Status: removed after a misplaced picture (the box was on *25·39, which has three dots); the print has four here, by our AI-assisted reading
 
 Draft entry 48 (earlier: draft report entry 39). *40·24, p. 324, images/3496.svg
 \gamma\in\kappa.\supset_{\gamma}.\beta\subset\gamma\colon\supset.\beta\subsetʻ\kappa
 \beta\subsetʻ\kappa ==> \beta\subset sʻ\kappa
-Status: held: the reviewer could not confirm it
+Status: held after a misplaced picture (the box was on the p of Dem. line (1)); the print has the s here, by our AI-assisted reading
 
 Draft entry 55 (earlier: held back). *40·61, p. 327, images/3545.svg
 pʻ\overleftarrow{R}ʻʻ\beta \subset \overline{R}ʻʻ\beta\)
 \overline{R} ==> \breve{R}
-Status: held: the reviewer could not confirm it
+Status: held after a misplaced picture (the box was on the first R after an inclusion sign); the second has the breve, by our AI-assisted reading
 
 Draft entry 57 (earlier: draft report entry 42). *50·72, p. 355, images/3867.svg
 \vdash.R\Vert ʻ(I\upharpoonright CʻR)=\mid Rʻ
@@ -748,7 +786,7 @@ checked with the report entries, and the human check confirmed all 10. They are 
 final report (section 2); each one's number there is in its status line. They are
 written in the same format as sections 2 and 3, and each context line occurs exactly once in pg78050-images.html.
 Six are the same pattern in ✱84: the print has "Cls ex² excl" where the ebook has "Cls² excl". The ebook's own
-✱84·03 then reads "Cls² excl = Cls² excl − ∈ʻΛ Df", which is circular (that definition is entry 89 of the
+✱84·03 then reads "Cls² excl = Cls² excl − ∈⃖ʻΛ Df", which is circular (that definition is entry 89 of the
 final report). N7 changes only the punctuation of a subscript, a class that machine readers often get wrong.
 
 ```text

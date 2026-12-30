@@ -12,6 +12,7 @@ width 880, the font, the surfaces, the inks, the four state colours and the othe
 Each colour has one meaning in this repository:
 
     violet       sent upstream, after a person confirmed each row
+    pink         sent upstream, though the reviewer had been shown another place than the row's
     green        confirmed by a person, not sent yet
     orange       checked by a person one by one, not confirmed (held or removed)
     blue         covered by the blind precision sample; and the precision estimate for those rows
@@ -29,7 +30,7 @@ from __future__ import annotations
 import xml.dom.minidom
 from html import escape
 
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 
 WIDTH = 880
 FONT = "system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
@@ -39,19 +40,21 @@ THEMES = {
         "surface": "#ffffff", "ink": "#1f2328", "ink2": "#59636e",
         "grid": "#e7e7e7", "axis": "#c2c2c2",
         "done": "#008a17", "in progress": "#257de0", "not started": "#9c9c9c", "superseded": "#c4c4c4",
-        "violet": "#6a4ce2", "orange": "#f47230",
+        "violet": "#6a4ce2", "orange": "#f47230", "pink": "#c2388f",
     },
     "dark": {
         "surface": "#0d1117", "ink": "#f0f6fc", "ink2": "#9198a1",
         "grid": "#262c36", "axis": "#474747",
         "done": "#0aac23", "in progress": "#338ced", "not started": "#8b949e", "superseded": "#484f58",
-        "violet": "#9887ef", "orange": "#e76624",
+        "violet": "#9887ef", "orange": "#e76624", "pink": "#e277b5",
     },
 }
 
 # The parts a list's rows fall into, in bar order: (key in data/audit.json, colour, legend text, table header).
 PARTS = (
     ("sent", "violet", "sent upstream, after a person confirmed each", "Sent upstream"),
+    ("sent_misplaced", "pink", "sent upstream, but the reviewer was shown another place",
+     "Sent, but shown at another place"),
     ("confirmed", "done", "confirmed by a person, not sent yet", "Confirmed by a person, not sent"),
     ("not_confirmed", "orange", "checked one by one, not confirmed (held or removed)",
      "Checked one by one, not confirmed"),
@@ -297,7 +300,8 @@ def precision_alt(rows: list[dict]) -> str:
              f"covering {num(r['rows'])} rows" for r in rows]
     return ("Dot plot of estimated candidate precision. The share of scored candidates for which the reviewer "
             "selected the proposed print reading is reweighted to the population each estimate covers. Each dot has "
-            "a 95% interval. One scored answer followed an unblinded discussion. "
+            "a 95% interval. Items shown at another place are left out. One scored answer followed an unblinded "
+            "discussion. "
             + "; ".join(items) + ". The figures are also in the table below.")
 
 
@@ -312,7 +316,7 @@ def draw_precision(rows: list[dict], theme: dict) -> str:
     body, y = heading(PRECISION_TITLE,
                       "The share of scored items where the reviewer picked the print reading the pipeline "
                       "proposed, reweighted to the rows each estimate covers, with its 95% interval (Wilson's, "
-                      "at the effective sample size).", theme)
+                      "at the effective sample size). Items shown at another place are left out.", theme)
     colour = theme["in progress"]
     entries = [("in progress", "estimate (dot) and 95% interval (line), for the rows the sample covers")]
     parts, y = legend(16, y + 10, entries, theme)

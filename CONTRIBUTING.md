@@ -26,11 +26,12 @@ looks mistaken, say so, as is done for
 
 ## How entries are checked
 
-Model output is treated as evidence, not as truth ([METHODOLOGY.md](METHODOLOGY.md)). Every errata entry is
-checked against the scan by a person before it is submitted upstream, and anything that no person has checked yet
-is labelled ["awaiting human check"](docs/GLOSSARY.md). A report from an issue goes through the same check before it is added to a list or sent anywhere.
-Will McGinnis sends the reports, so please do not send reports to Project Gutenberg or DP on this project's
-behalf.
+Model output is treated as evidence, not as truth ([METHODOLOGY.md](METHODOLOGY.md)). An errata entry is to be checked
+against the scan by a person before it is submitted upstream (in the Vol I report, for six of the 107 the person was
+[shown another place](docs/HUMAN_REVIEW.md#items-shown-at-another-place)), and anything that no person has checked yet
+is labelled ["awaiting human check"](docs/GLOSSARY.md). A report from an issue goes through the same check before it
+is added to a list or sent anywhere. Will McGinnis sends the reports, so please do not send reports to Project
+Gutenberg or DP on this project's behalf.
 
 ## No unposted Distributed Proofreaders text
 

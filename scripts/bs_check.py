@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Blindspot rows: locate the proposition on the page, crop the native-resolution DjVu band (2x upscale),
-ask Opus mark-by-mark which reading matches the print. Usage: bs_check.py [PAR]"""
+"""Blindspot rows: locate the proposition on the page, crop the native-resolution DjVu band (two overlapping
+halves, one above the other), ask Opus mark-by-mark which reading matches the print. Usage: bs_check.py [PAR]"""
 import json, os, re, sys, random, subprocess, tempfile, shutil, concurrent.futures as cf
 from PIL import Image
 H = os.environ.get("PM_WORK", "work"); DJVU = os.environ.get("DJVU", os.path.join(H, "djvu/vol1.djvu"))

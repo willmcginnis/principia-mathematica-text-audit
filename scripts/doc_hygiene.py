@@ -24,7 +24,7 @@
     a count that cannot be a day and month ("12/32/70") are not dates. The marker <!-- dated-fact -->, which once
     exempted a line, exempts nothing and is reported where it is left.
 
-Exempt: the CHANGELOG.md at the root (checks A and C) and fenced code blocks. Every directory is checked except
+Exempt: the CHANGELOG.md at the root (from checks A and C, not from B) and fenced code blocks. Every directory is checked except
 those in SKIP_DIRS, so Markdown under .github/ is checked too.
 
 Usage: python3 scripts/doc_hygiene.py [--root DIR]   exit 0 clean, 1 findings, 2 setup error
@@ -41,7 +41,7 @@ import tempfile
 RETIRED_MARKER = "<!-- dated-fact -->"
 SKIP_DIRS = {".git", "work", "__pycache__", "node_modules", ".venv", "venv", ".tox", ".pytest_cache",
              ".mypy_cache", ".ruff_cache"}
-EXEMPT_FILES = {"CHANGELOG.md"}  # paths from the root
+EXEMPT_FILES = {"CHANGELOG.md"}  # paths from the root, exempt from checks A and C
 
 # Check A: words that say a page was edited. A date within WINDOW words after one of them, in the same sentence,
 # is an edit note ("Fixed on 2026-10-04:"); so is one of them right after a date ("(2026-10-12, moved)",
@@ -102,7 +102,7 @@ def markdown_files(root):
         dirs[:] = sorted(x for x in dirs if x not in SKIP_DIRS)
         for f in sorted(files):
             rel = os.path.relpath(os.path.join(d, f), root)
-            if f.endswith(".md") and rel not in EXEMPT_FILES:
+            if f.endswith(".md"):
                 yield rel
 
 
@@ -353,6 +353,8 @@ def run(root):
     findings = []
     pages = list(markdown_files(root))
     for page in pages:
+        if page in EXEMPT_FILES:
+            continue
         lines = prose_lines(os.path.join(root, page))
         for n, why in check_edit_notes(lines):
             findings.append((page, n, "edit", f"{page}:{n}: edit note ({why}); the commit message is the record"))
@@ -381,7 +383,8 @@ def selftest():
     files = {
         "METHODOLOGY.md": methodology,
         "docs/GLOSSARY.md": "# Glossary\n\n- **Awaiting human check.** No person has checked this row.\n",
-        "CHANGELOG.md": "- 2026-11-30: added by maintainer on 2026-11-30.\n",        # the root changelog: exempt
+        "CHANGELOG.md": ("- 2026-11-30: added by maintainer on 2026-11-30.\n\n"      # the root changelog: exempt
+                         "- 2026-11-29: model output is evidence, not truth.\n"),     # 3: but not from check B
         "docs/CHANGELOG.md": note,                                                   # 1: not the root changelog
         ".github/PULL_REQUEST_TEMPLATE.md": note,                                    # 1: .github is checked
         ".venv/lib/pkg/README.md": note,                                             # a tool's directory: skipped
@@ -505,7 +508,7 @@ def selftest():
     def at(page, kind, *nums):
         return [f"{page}:{n}:{kind}" for n in nums]
 
-    want = sorted(at(".github/PULL_REQUEST_TEMPLATE.md", "edit", 1) + at(".github/PULL_REQUEST_TEMPLATE.md", "date", 1)
+    want = sorted(at("CHANGELOG.md", "restated", 3) + at(".github/PULL_REQUEST_TEMPLATE.md", "edit", 1) + at(".github/PULL_REQUEST_TEMPLATE.md", "date", 1)
                   + at("docs/CHANGELOG.md", "edit", 1) + at("docs/CHANGELOG.md", "date", 1)
                   + at("docs/PAGE.md", "edit", 3, 5, 12, 14, 16, 27)
                   + at("docs/PAGE.md", "date", 3, 6, 8, 10, 12, 14, 16, 18, 22, 25, 27)
