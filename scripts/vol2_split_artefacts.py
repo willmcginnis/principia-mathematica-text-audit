@@ -15,7 +15,7 @@ Rules, applied in this order:
      characters of blind reading 1 of page p-1 (the print has it at the foot of p-1; Gutenberg's [Pg p] marker sits early);
    - print-only text ending at the last character of page p, matching (>= 0.85) a window in the first len+80
      characters of Gutenberg's page p+1 (Gutenberg's [Pg p+1] marker sits early).
-   The text itself is the same on both sides; only the page marker's position differs.
+   The two texts are similar enough to pass the rule; they can still differ (errata/vol2.md, section 6).
  4 IMAGE: page-edge rows the rule cannot decide were decided by looking at the page images (listed below).
 """
 import os, sys, re, json, html, difflib
@@ -83,8 +83,9 @@ for r in rows:
     if not why and s3.blind(a, b):
         why = ("small_capital_typography", "case-only roman numeral: the print sets it in small capitals", "rule")
     if not why and s3.notation(a, b):
-        why = ("notation_representation", "the same printed glyph written two ways (Gutenberg's notation vs the readers' "
-               "Unicode), not a text difference", "rule")
+        misread = {a, b} != {"''", '"'} and {a, b} != {"↦", "←+"}   # a diaeresis for the marks below ↓ or the dot above s
+        why = ("notation_representation", "the readers wrote the mark wrongly; Gutenberg agrees with the print" if misread else
+               "the same printed glyph written two ways (Gutenberg's notation vs the readers' Unicode), not a text difference", "rule")
     if not why and (a == "") != (b == ""):
         T = a or b
         if a and i1 == 0:

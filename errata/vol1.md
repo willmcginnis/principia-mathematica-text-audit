@@ -22,11 +22,11 @@ other 64, where the two versions differ at a single spot, the reviewer saw a pri
 software had placed, and picked what is printed there from 10 sample marks cut from PM's own pages. The box was meant
 for the disputed spot; for 5 of the 64 (draft entries 20, 31, 32, 48 and 55) it was at another place. So was the box
 in the crop for 3 of the 49 (draft entries 92, 95 and 96), and for one more (draft entry 1) the crop did not have the
-line; the full page was one click away. The ten sample marks appeared in a fixed order. When one reading left the spot
-blank, the reviewer could choose "No mark here." Each pick was then converted to the ebook's version, the correction
-or neither (see the [README](../README.md#human-review)). Of the 107 entries in the final report, 47 were checked the
-first way and 60 the second. The other 2 and 4 are the 6 items that are not in the report (section 3): ✱24·431 and
-✱50·72 were checked the first way, and ✱25·37, ✱40·24, ✱40·61 and ✱82·52 the second.
+line. The full page was one click away in both kinds of question. The ten sample marks appeared in a fixed order. When
+one reading left the spot blank, the reviewer could choose "No mark here." Each pick was then converted to the ebook's
+version, the correction or neither (see the [README](../README.md#human-review)). Of the 107 entries in the final
+report, 47 were checked the first way and 60 the second. The other 2 and 4 are the 6 items that are not in the report
+(section 3): ✱24·431 and ✱50·72 were checked the first way, and ✱25·37, ✱40·24, ✱40·61 and ✱82·52 the second.
 
 Section 1 lists all 102 entries of the earlier draft (80 were in the earlier draft report and 22 were held back)
 and what the check found for each:
@@ -219,7 +219,7 @@ the reviewer was shown the line with that spot boxed. That does not hold for the
 ✱84·13, ✱84·133 and ✱84·135), whose questions were answered on a picture of another place. For entries 34 and 35 the
 box was on ✱30·14. For entries 90, 94 and 97, where the two versions were shown beside a crop, the box in the crop was
 on a neighbouring line, and the crop cut the line of entry 97 at its lower edge. For entry 1 the crop began below the
-line. For these four the full page was one click away; our records do not say whether the reviewer opened it. This was
+line. For all six the full page was one click away; our records do not say whether the reviewer opened it. This was
 found after the report was sent, by comparing every picture of the check with the page it was cut from. Our
 AI-assisted reading of the scan bears out all six corrections, and they stay; no check by a person at their own places
 is on record ([the places](../docs/HUMAN_REVIEW.md#items-shown-at-another-place)). The text is left as it was sent.
@@ -717,10 +717,9 @@ entry 15) the reviewer answered "can't tell". By our AI-assisted reading the pri
 the replacement below changes that one letter. In ✱82·52 (draft entry 89) the reviewer found the mark garbled: the scan
 has a dark, damaged mark after Q, and the ebook may well be right. In ✱50·72 (draft entry 57)
 the reviewer answered "neither", noting that the mark is very faded and looks more like a single bar than a
-double one. On the sample item for the same line, the reviewer later described the mark explicitly as a misprint:
-all they could make out was a dot, like a ghost image (that answer was not blind; see the
-[README](../README.md#human-review)), and the answer in the report check came after that discussion. Our own follow-up
-notes describe the mark in the scan as faint and
+double one. Before that, in a discussion after the sample item for the same line, the reviewer had described the mark as a
+misprint: all they could make out was a dot, like a ghost image. So neither the scored sample answer nor this one was
+blind (see the [README](../README.md#human-review)). Our own follow-up notes describe the mark in the scan as faint and
 broken. Whether that is in the print or only in the scan is open (see the note on the second copy in
 [METHODOLOGY §7](../METHODOLOGY.md#7-limitations)).
 

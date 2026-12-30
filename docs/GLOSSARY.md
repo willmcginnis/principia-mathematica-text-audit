@@ -32,8 +32,9 @@
   says so.
 - **Awaiting human review / awaiting human check.** No person has checked this row against the scan. After the
   human check, this applies to every row except the Vol I report entries, the 11 Vol I additions and the
-  sampled items; for the sampled populations a measured precision is given instead. It does apply to the 15 items that
-  the reviewer was [shown at another place](HUMAN_REVIEW.md#items-shown-at-another-place).
+  sampled items; for the sampled populations a measured precision is given instead. It does apply to the
+  places in question of the 15 items [shown at another place](HUMAN_REVIEW.md#items-shown-at-another-place), except
+  ✱30·12, confirmed as report entry 31.
 - **Deep embedding** (Lean section). PM's formulas are represented as a data type inside Lean, and every PM
   proposition counted is derived only from PM's own primitive propositions (the system also has an opt-in
   comprehension rule that no counted proposition uses; footnote 6 of the Lean repository's

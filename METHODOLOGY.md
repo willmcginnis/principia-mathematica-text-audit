@@ -4,14 +4,13 @@ Everything here is provisional and will change as the review continues.
 
 Model output is treated as evidence, not as truth.
 
-Parameters below are those used for the runs reported here. Numbers are labelled **MEASURED** (we ran it)
-or **DOCUMENTED** (taken from someone's documentation and not independently checked). Unless a section says
-otherwise, every count is a pipeline output. The human check took each Vol I report entry one by one and
-measured precision on a blind sample; for 15 of its 224 answers our program had shown the reviewer another place than the
-one in question ([docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md#items-shown-at-another-place)). Rows outside it are awaiting
-human check (§7).
-"Checked by Claude" below means checked by the orchestrating model, not by a person. Terms are defined in
-the [glossary](docs/GLOSSARY.md).
+Parameters below are those used for the runs reported here. Numbers are labelled **MEASURED** (we ran it) or
+**DOCUMENTED** (taken from someone's documentation and not independently checked). Unless a section says otherwise,
+every count is a pipeline output. The human check took each Vol I report entry one by one and measured precision on a
+sample, blind except for one mark (✱50·72); for 15 of its 224 answers our program had shown the reviewer another place
+than the one in question ([docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md#items-shown-at-another-place)). Rows outside it
+are awaiting human check (§7). "Checked by Claude" below means checked by the orchestrating model, not by a person.
+Terms are defined in the [glossary](docs/GLOSSARY.md).
 
 ## 1. Sources
 
@@ -34,7 +33,7 @@ Image resolution differs by volume and stage:
   page thumbnails at 1920 px). The blind readers and both judges saw these images, in both the proposition pass
   and the full-page pass.
 - **Vol I, crop check:** the page is rendered from the DjVu at native resolution (2720 px wide) with `ddjvu`
-  ([`scripts/bs_check.py`](scripts/bs_check.py)), and one line is cut out of it.
+  ([`scripts/bs_check.py`](scripts/bs_check.py)), and a band with the whole proposition is cut out of it.
 - **Vol II:** every page is rendered from the DjVu at native resolution
   ([`scripts/render_djvu.sh`](scripts/render_djvu.sh)); readers and judges saw the same 2720 px image.
 - **Vol III:** IIIF images resampled to 2720 px wide.
@@ -86,16 +85,16 @@ directory; no log shows a reader opening the ebook.
   Gutenberg's) unlabelled, in random order, and picked one, or neither (2 of its 34 answers); so this judge did see
   Gutenberg's version, as one of the two options. Codex read the page independently. Its logs record "reasoning
   effort: none". We have not checked whether that is how the client reports an unset effort (compare §5).
-- **Batch 3 (pp. 251–666, ✱31–✱97).** As batch 2, except that the Codex reading came first and was used as a filter: a
-  row where it agreed with Gutenberg was dropped. A row went on where it agreed with Opus (112 rows) and also where
-  all three readings differed (100 rows). The same Codex reading was then counted as the fourth witness, so it is not
-  an extra check. **Tier 1** is 65 rows where all four agree against Gutenberg (52 were entries 29–80 of the earlier
-  80-entry draft report, and 13 were held back). All four agreed on 74 places; 7 of the other 9 went to tier 2, 2 were
-  taken up in neither (both on p. 540), and the rule that chose the 65 was not recorded. **Tier 2** is the 114 rows
-  sent to the crop check (§4.3), which picked the print on 47: 61 where three of the four agreed against Gutenberg, 22
-  where only the first reading and its re-reading did, 24 left unresolved, and the 7 just named. Rows that differ only
-  in dots over relation signs or in the restriction signs (83 rows) went straight to the crop check, which picked the
-  print on 4.
+- **Batch 3 (pp. 251–666, ✱31–✱97).** As batch 2, except that Codex read the disputed pages after the first Opus
+  reading and before the re-reading, and its reading was used as a filter: a row where it agreed with Gutenberg was
+  dropped. A row went on where it agreed with Opus (112 rows) and also where all three readings differed (100 rows).
+  The same Codex reading was then counted as the fourth witness, so it is not an extra check. **Tier 1** is 65 rows
+  recorded as all four agreeing against Gutenberg (52 were entries 29–80 of the earlier 80-entry draft report, and 13
+  were held back). 74 places have that record; 7 of the other 9 went to tier 2, 2 were taken up in neither (both on p.
+  540), and the rule that chose the 65 was not recorded. **Tier 2** is the 114 rows sent to the crop check (§4.3),
+  which picked the print on 47: 61 where three of the four agreed against Gutenberg, 22 where only the first reading
+  and its re-reading did, 24 left unresolved, and the 7 just named. Rows that differ only in dots over relation signs
+  or in the restriction signs (83 rows) went straight to the crop check, which picked the print on 4.
 - **Proof replay.** Replaying the ✱1–✱5 proofs by machine found 5 further places. Four are proof lines (in ✱2·16, twice in
   ✱2·36, and in ✱3·3), each checked by one Opus reading of the line from the page. The fifth, the star missing from the
   number ✱1·5, had no such reading.
@@ -140,24 +139,24 @@ does not remove.
 
 **What the comparison cannot see.** Some real differences are gone before the two streams are compared:
 
-- *Curly brackets.* Both comparisons delete them, because the readers often left them out. The ebook's formulas
+- *Curly brackets.* Both comparisons delete them, because the readers often left them out (the parser for
+  propositional formulas, `dots.py`, reads them as round brackets). The ebook's formulas
   often have grouping brackets that do not show where the print has curly brackets, and no row could come of it. Many of
   the entries added after the report are such places, found in other ways.
 - *PM's accent and the inverted comma.* x′ and x‘ are one character after normalization. Entries 189 to 193, 281 and 282
   of [the additions](errata/vol1-additions/README.md) are of this kind.
 - *The rest of a formula after a wide space.* The proposition comparison cuts a formula at `\quad` or `\qquad`, meant for
-  the reference at its end. Where the space stands inside the formula, everything after it was left out of the comparison
-  (entry 421 is such a place).
+  the reference at its end. Where the space stands inside the formula, everything after it was left out of the comparison.
 - *Accents and arrows over letters, and dots over signs,* in the normalizer used for Vols II and III (`post()`):
-  breve, circumflex, overline, arrows and dots over letters are removed from both sides.
+  breve, circumflex, overline, single dots and one-headed arrows are removed from both sides. The two-headed arrow is not.
 
 ### Set-aside classes
 
 Some differences are systematic reader blind spots, not evidence. The classes, and the stage at which they were taken out,
 differ by pass:
 
-- In Vols II and III, the pairs listed below were set aside before the judging; on Vol III a few more were taken out after
-  it (§4.6).
+- In Vols II and III, the pairs listed below were set aside before the judging, except the two IV/iv rows of Vol II
+  (pp. 191 and 753), which both judges saw first; on Vol III a few more were taken out after the judging (§4.6).
 - In the Vol I body pass, `body_triage.py` set aside, before the judging, the inverted D, arrows, breves, overlines and
   dots over letters, and pairs of restriction signs, bars, arrows, inverted commas, ! and ℩. Rows that differ in a dot or
   between ∃! and E! were judged. Of those the judges kept, 74 dot-only and 39 number-dot rows were then put in a class of
@@ -196,7 +195,7 @@ revised draft said what machine check each one had had (§5b).
    - rows that disappear when the page is re-compared after the rendering bug described in §3 was fixed (10);
    - small-capital roman numerals (1);
    - notation representation (6): in four, the same printed glyph written two ways: Gutenberg's ⇷ (normalized to ↦) vs the readers' ←+, and a double inverted comma that our normalizer had split (into `''`, by moving a breve in between) vs `"`. In the other two the readers wrote a mark wrongly and Gutenberg agrees with the print: a diaeresis for the dot and comma below an arrow (p. 429), and a diaeresis for the single dot over s (p. 458). The rule is `notation()` in [`scripts/normalize.py`](scripts/normalize.py). It is not yet part of `blind()`, so it has not been applied to the Vol I counts; the Vol III artefact review applies it (§4.6);
-   - page-marker placement (51). This covers whole text on one side only, at the very start or end of a page, that is found again (similarity ≥ 0.85) at the end of the previous page's reading or the start of the next page's Gutenberg text. 48 rows meet the rule; the other 3 were decided by Claude looking at the page images. A similarity of 0.85 lets a small difference inside the moved text pass: three are named in [errata/vol2.md §6](errata/vol2.md#6-differences-inside-set-aside-rows).
+   - page-marker placement (51). This covers whole text on one side only, at the very start or end of a page, that is found again (similarity ≥ 0.85) at the end of the previous page's reading or the start of the next page's Gutenberg text. 48 rows meet the rule; the other 3 were decided by Claude looking at the page images. A similarity of 0.85 lets a small difference inside the moved text pass, and marks that the normalizer removes (§3) are not compared at all: three differences are named in [errata/vol2.md §6](errata/vol2.md#6-differences-inside-set-aside-rows).
 
    Re-comparing the 17 affected pages with the fixed renderer also found 6 reader-agreed hunks, on 6 of those pages, that had never been judged, and the set-aside p. 497 row hid a possible `*183-26` slip. Both models judged these 7 follow-up rows, and each row records both picks, the A/B order and the date. Both judges picked the print on 2 (p. 191: Gutenberg ⊢, print ⊣; p. 225: Gutenberg ✱, print ·), which are kept. The other 5 are set aside as rejected by the judges, each with a reason: two printer's signature marks (pp. 179, 227), a paragraph plus signature mark that Gutenberg places at the top of the next page (p. 275), and two where only Opus picked the print (p. 558 `<br>`, p. 497 `*183-26`).
 
@@ -299,8 +298,8 @@ Of those 102, **22 were held back** from the report until they were checked furt
 - **1** (✱25·56): the Sonnet judge answered "neither", and no later model check picked the print.
 - **1** (✱1·5, a missing ✱ in the label): it had had no dedicated scan check.
 
-The draft report then had 80 entries. One person was then asked about all 102 entries, blind
-([docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md)). The revised draft report has 96 entries: 76 of the 80, and 20
+The draft report then had 80 entries. One person was then asked about all 102 entries, blind except for draft entry 57
+(✱50·72; [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md)). The revised draft report has 96 entries: 76 of the 80, and 20
 held-back entries that were moved in. The check confirmed 90 of them; for the other 6 it had shown another place. 1
 entry was removed and 5 are held, 3 of these 6 after such a picture
 ([which](docs/HUMAN_REVIEW.md#items-shown-at-another-place)). The revised introduction said, entry by entry, which
@@ -339,8 +338,8 @@ against our ✱1–✱5 Lean formalization and are outside the scope of this tex
 
 ## 7. Limitations
 
-- **The human check covers a sample, and one person.** The two-judge filter removes most noise, but artefacts remain: a spot check of Vol I body candidates found bracket, subscript and shifted-line artefacts, 68 of the 215 originally judged Vol II rows were classified as comparison artefacts (§4.5), and on Vol III the same kind of review set aside 33 of 194 (§4.6). The blind human check (see [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md)) measured the precision of the reported differences at 92% for Vol I (76–98%), 96% for Vol II (82–99%) and 91% for Vol III (71–98%), each for the population its sample covers. The 102 Vol I report entries and the 11 Vol I additions were asked about one by one. Every other row is awaiting human check.
-- **15 of the 224 answers were given on a picture of another place** (9 in the report check, 6 in the sample). Our program chose the places. The reviewer marked one misplaced box, on an item answered in the other way after that (p. 73); the errors on these 15 were not noticed before the answers were scored and the report was sent. The 6 are left out of the precision above. The places are listed in [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md#items-shown-at-another-place); an AI-assisted reading found them, and no person's check at the right places is on record.
+- **The human check covers a sample, and one person.** The two-judge filter removes most noise, but artefacts remain: a spot check of Vol I body candidates found bracket, subscript and shifted-line artefacts, 68 of the 215 originally judged Vol II rows were classified as comparison artefacts (§4.5), and on Vol III the same kind of review set aside 33 of 194 (§4.6). The human check, blind except for one mark (see [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md)), measured the precision of the reported differences at 92% for Vol I (76–98%), 96% for Vol II (82–99%) and 91% for Vol III (71–98%), each for the population its sample covers. The 102 Vol I report entries and the 11 Vol I additions were asked about one by one. Rows in neither are awaiting human check.
+- **15 of the 224 answers were given on a picture of another place** (9 in the report check, 6 in the sample). Our program chose the places. The reviewer used the button for a misplaced box once (p. 73; the item was then asked in the other way) and called two more misplaced in comments (p. 197, and ✱33·62, p. 268), which by our reading are on the right line; the errors on these 15 were not noticed before the answers were scored and the report was sent. The 6 are left out of the precision above. The places are listed in [docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md#items-shown-at-another-place); an AI-assisted reading found them, and no person's check at the right places is on record, except of ✱30·12 (entry 31).
 - **Items of our own making.** 6 loaded items were false differences created by our own text conversion (LaTeX command names left as letters); they were found by the reviewer and withdrawn, and a guard now refuses such items.
 - **One scan: print or scan defect.** We tried the University of Michigan scan as a second, independent copy. It is the same scan as our page images: after registering the two, the leftover local shift is about 0.1 px (MEASURED, standard deviation 0.11–0.14 px on four Vol I–II pages), against about 1 px (1.02 px) between two different physical books. So where a mark is faint or broken, whether the defect is in the print or only in the scan is open. This matters for ✱50·72 (Vol I draft entry 57), which is held. For Vols II and III there are first-edition copies from other physical books on Archive.org (§1), not used yet.
 - **Gutenberg's source scan.** Gutenberg's credits say its text was produced from HathiTrust images. Which HathiTrust scan is not yet known; if it is the same scan we read, agreement between Gutenberg and our readings may not be independent evidence. The human check measures the precision of the differences we reported, not errors that both sources share.
@@ -358,7 +357,7 @@ against our ✱1–✱5 Lean formalization and are outside the scope of this tex
 
 In priority order:
 
-1. **Human check.** The first one is complete ([docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md)). The entries added after the Vol I report and the rows outside the sample were not in it and are awaiting human check. Still open from the first: the 15 items shown at another place, among them six entries of the report that was sent and three corrections that were not sent for that reason only; the 3 other held Vol I entries; the 3 rejected-stratum rows where the reviewer sided with the print; a real second copy of the print of Vol I (§7); and the use of the ones we know of for Vols II and III (§1).
+1. **Human check.** The first one is complete ([docs/HUMAN_REVIEW.md](docs/HUMAN_REVIEW.md)). The entries added after the Vol I report, and the rows in neither the report check nor the sample, are awaiting human check. Still open from the first: the items shown at another place, among them six entries of the report that was sent and three corrections left out after such a picture; the 3 other held Vol I entries; the 3 rejected-stratum rows where the reviewer sided with the print; a real second copy of the print of Vol I (§7); and the use of the ones we know of for Vols II and III (§1).
 2. **Vol III review sample.** Applying the current `blind()` to the 139 judged Vol III rows (pp. 1–249) would set aside 45 of them, although all are stored as `agree`; the artefact review now applies one rule to every row (§4.6), and only 3 of those 45 had reached the 194. 9 of the 32 sampled Vol III pipeline-kept items were on rows now set aside: 6 were withdrawn before scoring, and 3 were scored but are kept out of the Vol III estimate.
 3. **Published-errata matching can both miss and over-match.** A change with fewer than two characters on both sides together is never matched, such as one character put in or taken out, and other matches use substring containment without a line or proposition anchor. This can miss "delete π" while accepting an unrelated short change on the same page (§4.4 has four cases). A missing errata file is passed over without a word, and its corrections with it. The Vol II and Vol III errata-page rows were instead each classified by Claude against the erratum text (§4.4). For Vol I, differences found by the full-page comparison still rely on the automatic matcher; Claude also compared the published corrections with the ebook directly (§4.4).
 4. The Vol I body rows with no second reading (triaged and partly judged, §7; 869 have had no judge), and the 5 pages that were not compared (§2).

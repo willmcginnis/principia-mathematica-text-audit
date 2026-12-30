@@ -33,12 +33,12 @@ not been compared with the ebook as a whole for this volume.
    Gutenberg has: Λ_β ↓ “ι“α ∪ ↓ Λ_α “ι“β in *110·5 Dem. (the models read the page image as showing this uncorrected form, so the erratum is a correction to the print, not a transcription slip)
 4. **p. 334**, line 10 from below: for '*series*' read '*well-ordered series*' (Additional errata, Vol III) Gutenberg
    has: "the class of those *series* whose fields have ν terms", uncorrected. It has "well-ordered series" in line 4
-   of the page instead ("the ordinal numbers of well-ordered series of no terms"), where the 1912 print has "series"
+   of the text instead ("the ordinal numbers of well-ordered series of no terms"), where the 1912 print has "series"
    and no erratum changes it.
-5. **p. 606**, line 24 (✱208·41 in the Summary of ✱208): for 'S, T ε P s̅m̅o̅r̅ Q . ⊃ . S = T' read 'P smor Q . ⊃ . (P
-   s̅m̅o̅r̅ Q) ε 1' (Additional errata, Vol III) Gutenberg has: S, T ε P smor Q . ⊃ . (P s̅m̅o̅r̅ Q) ε 1. The
-   conclusion is corrected, but 'S, T ε', which the erratum takes out, is still there. The proposition itself, on p.
-   609, is as the erratum has it.
+5. **p. 606**, line 24 (✱208·41, which the print's Summary of ✱208 numbers ✱208·4): for 'S, T ε P s̅m̅o̅r̅ Q . ⊃ . S =
+   T' read 'P smor Q . ⊃ . (P s̅m̅o̅r̅ Q) ε 1' (Additional errata, Vol III) Gutenberg has: S, T ε P smor Q . ⊃ . (P
+   s̅m̅o̅r̅ Q) ε 1. The conclusion is corrected, but 'S, T ε', which the erratum takes out, is still there. The
+   proposition itself, on p. 609, is as the erratum has it.
 
 One more, for the margin of the figure on p. 152 ('D‘R = D‘M‘z' to be 'D‘R = D‘M‘w'), is not applied in the figure's
 alternative text; whether the picture itself has it was not looked at.
@@ -87,8 +87,8 @@ inverted comma, `\text{ᗡ}ʻʻʻ` in its LaTeX, or with a space between the com
 checked, and if confirmed fixed, together. Three more are on p. 101, by our AI-assisted reading: in *112·22, in line
 (2) of the *Dem.* of *112·23 and in the statement of *112·231 the print has Rl‘sm and Gutenberg the same ᗡ“‘sm. Across
 the whole file, Gutenberg writes `\text{Rl}` in 131 formulas and `\text{ᗡ}ʻʻʻ` in 17 (23 occurrences); with the spaced
-form it is 21 formulas (27 occurrences). The occurrences other than these 10 have not been flagged either way: some
-may be the same slip and some may be correct as they stand.
+form it is 21 formulas (27 occurrences). The other 17 occurrences are not on this list. The comparison flagged some
+of them, but the two judges did not both pick Rl there: some may be the same slip and some may be correct as they stand.
 
 | # | Page | Gutenberg reads | Model-proposed print reading | Context (Gutenberg) |
 |---|---|---|---|---|
@@ -253,7 +253,7 @@ others; the other 5 are in section 5. Both await human review.
 ## 4. Set aside: classified as comparison artefacts (68 rows)
 
 These rows passed both judges but were classified as artefacts of the comparison, not differences in the text. Inside
-some of the moved passages there is a real difference that the similarity test passed over ([section
+some of the moved passages there is a real difference that the rule passed over ([section
 6](#6-differences-inside-set-aside-rows)). The rows are listed so that the split can be checked, and they await human
 review. The rules are in [`scripts/vol2_split_artefacts.py`](../scripts/vol2_split_artefacts.py), and each row in the
 private data carries its own reason. Two classes rest on a deterministic check rather than a model's judgement. The
@@ -276,14 +276,15 @@ decided from the page images by Claude.
   same artefact class as the two "infty" rows dropped earlier.
 - **Small-capital typography (1 row).** "Vol. IV" printed in small capitals, read as "iv"; the same case on
   p. 753 was already set aside.
-- **Notation representation (6 rows).** In four of them the same printed glyph is written two
-  ways, Gutenberg's notation on one side and the readers' Unicode on the other. In the other two the readers wrote a
-  mark wrongly and Gutenberg agrees with the print. None is a difference between Gutenberg and the print:
+- **Notation representation (6 rows).** In four of them the same printed glyph is written two ways, Gutenberg's
+  notation on one side and the readers' Unicode on the other. In the other two the readers wrote a mark wrongly and
+  Gutenberg agrees with the print. In none of them is the listed span a difference between Gutenberg and the print:
   - pp. 482, 483: Gutenberg's `\unicode{x21f7}` (⇷, a leftward arrow with a stroke), which the normalizer maps
     to ↦, vs the readers' ←+;
-  - pp. 488, 489: a double inverted comma after a sign with a breve, `\breve{\mid}ʻʻ` in Gutenberg's LaTeX. The
-    normalizer turns ʻʻ into `"`, as the readers write it, but here it had moved the breve in between the two commas, and
-    they came out as `''`;
+  - pp. 488, 489: a double inverted comma after a sign with an arc over it, `\breve{\mid}ʻʻ` in Gutenberg's LaTeX (the
+    commas are as in the print, the arc is not: [section 6](#6-differences-inside-set-aside-rows)). The normalizer
+    turns ʻʻ into `"`, as the readers write it, but here it had moved the breve in between the two commas, and they
+    came out as `''`;
   - p. 429: the print has a dot and a comma below the arrow, as Gutenberg does (`↓_{.,}`); the readers wrote a
     diaeresis below;
   - p. 458: the print has a singly dotted s with a raised semicolon after it, as Gutenberg does (`\dot{s}^{;}`); the
@@ -387,6 +388,7 @@ judge, are in none of the counts above, and are awaiting human check.
   has no ι before the inverted commas. Where the proposition itself stands (p. 44), Gutenberg has it.
 - **p. 701, *216·01, *216·02, *216·03, *216·05 and, at the foot of the page, *216·1** (the page-marker row of p. 702).
   The print has a capital *P* under δ, lt, min and limax; Gutenberg has a small *p*.
-- **pp. 475, 487 to 500 and 505, the sign of *182** (among them the page-marker rows of pp. 489 and 490). The print has
-  an arc open below over the arrow, and the paragraph before *182·05 calls it a circumflex. Gutenberg has a
-  breve, the arc open above, throughout. Our comparison drops both signs, so the pipeline could not see this.
+- **pp. 475, 487 to 500 and 505, the sign of *182** (among them the page-marker rows of pp. 489 and 490). The print
+  has an arc open below over the arrow (on pp. 487 to 489 also over ♀ and other signs), and the paragraph before
+  *182·05 calls it a circumflex. Gutenberg has a breve, the arc open above, throughout. Our comparison drops both
+  signs, so the pipeline could not see this.

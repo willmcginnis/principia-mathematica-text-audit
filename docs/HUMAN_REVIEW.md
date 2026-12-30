@@ -26,7 +26,7 @@ question** ([the list](#items-shown-at-another-place)). Items were asked in one 
 **An item-level note on 3 items.** Late in the check, a "[sic]" heads-up was added to 3 items (2 report-check
 items and 1 sample item; two on p. 117, one on p. 110). It said that one of the two versions has odd-looking
 characters that really are in its source text, checked by hand, without saying which version. It is not a
-machine pick. It was added 13 minutes after the reviewer, answering the p. 110 item, noted that its
+machine pick. It was added after the reviewer, answering the p. 110 item, noted that its
 options looked like a LaTeX bug. Two of the three items had already been answered when the note was
 added, so the reviewer can have seen it on at most one answer.
 
@@ -34,12 +34,11 @@ added, so the reviewer can have seen it on at most one answer.
 the reviewer's blind answer was "neither". In a discussion afterwards, which was not blind, Claude suggested comparing
 the mark with ✱50·74 and re-answering if it is a single bar, which is the proposed correction (so the suggestion
 pointed toward the proposed reading), and said, wrongly (later retracted), that the Michigan copy independently showed
-the same mark; it is the same scan ([METHODOLOGY §7](../METHODOLOGY.md#7-limitations)). About 22 minutes after the
-blind answer the reviewer described the mark as a misprint (all they could make out was a dot, like a ghost image).
-"Garbled" was then entered at the reviewer's request, 44 minutes after the blind answer. It replaced the blind answer
-and is the one scored. "Neither" and "garbled" both count against precision, so the figures below are the same either
-way. The question about the same mark in the report check came after the discussion; the answer was "neither", and the
-entry (draft entry 57) is held.
+the same mark; it is the same scan ([METHODOLOGY §7](../METHODOLOGY.md#7-limitations)). The reviewer then described
+the mark as a misprint (all they could make out was a dot, like a ghost image), and "garbled" was entered at the
+reviewer's request. It replaced the blind answer and is the one scored. "Neither" and "garbled" both count against
+precision, so the figures below are the same either way. The question about the same mark in the report check came
+after the discussion; the answer was "neither", and the entry (draft entry 57) is held.
 
 Detailed results are in the private source repository; this page gives the summary and, apart from ✱50·72 above and
 the [items shown at another place](#items-shown-at-another-place), no per-item answers. The outcome of each Vol I
@@ -78,10 +77,13 @@ in the sample. The answers to these 15 fit what was shown, or could have been gi
 the place in question. On 2 more items the picker's box was misplaced too, but the answer was given on a crop with the
 right line, and stands.
 
-No person's check of these 15 at their own places is on record. The fifth column is what the scan has there by our
+These 15 answers do not settle the places in question. For one of them, ✱30·12, the report check did (entry 31); for
+the others no person's check at the right place is on record. In comments the reviewer called two more boxes misplaced,
+on p. 197 (sample) and at ✱33·62, p. 268 (report check). By our reading both are on the right line, the first of them
+just beside the disputed gap, so they are not in the list. The fifth column is what the scan has there by our
 AI-assisted reading, not by a person's. By that reading each of the nine corrections of the report check agrees with the
-print, so the six that were sent stay in the report. The other three were removed or held for no other reason than the
-picture, and are awaiting human check at their own places
+print, so the six that were sent stay in the report. The other three were removed or held after the answers to these
+pictures, and are awaiting human check at their own places
 ([errata/vol1.md §3](../errata/vol1.md#3-not-in-the-revised-or-final-report-6-entries)).
 
 | Check | Place in question | What the picture showed | What was answered | The print, by our AI-assisted reading | What follows |
@@ -148,7 +150,7 @@ an overall recall estimate. The three rows are not added to any list here yet.
 
 **What the check does not cover.**
 
-- The places in question of the [15 items shown at another place](#items-shown-at-another-place).
+- The places our program missed: all but ✱30·12 of the [list above](#items-shown-at-another-place).
 - One reviewer, and one scan per volume. The University of Michigan copy we tried as a second witness is the
   same scan as our page images, so where a mark is faint or broken, whether it is in the print or only in the
   scan is open ([METHODOLOGY §7](../METHODOLOGY.md#7-limitations)).
@@ -156,8 +158,8 @@ an overall recall estimate. The three rows are not added to any list here yet.
   that the digital text and our readings share, and our readings agreeing with Gutenberg may not be
   independent evidence: Gutenberg's credits say its text was produced from HathiTrust images, and which
   HathiTrust scan is not yet known ([METHODOLOGY §7](../METHODOLOGY.md#7-limitations)).
-- Rows outside the sample, and the candidates outside the sample's populations (for example the Vol I tier-2
-  rows, three of which were checked as report entries), are still awaiting human check.
+- Candidates in neither the sample nor the report check (most of the Vol I tier-2 rows, for example) are still
+  awaiting human check.
 
 ## Sample design
 

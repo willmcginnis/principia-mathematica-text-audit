@@ -2150,15 +2150,15 @@ Potid ==> Pot
 | 431, 432 | p. 661 (DjVu page 683) | p. 629 |
 | 433, 434 | p. 663 (DjVu page 685) | p. 631 |
 
-Fifty-one of these 106 places are also among the 215 body rows (33 of entries 329 to 401 and 18 of entries 402 to 434),
-and seven (entries 370, 375, 409, 411 to 413 and 433) are among the 47 tier-2 rows, so they do not add to those counts in
-[docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-78050). The human check's sample included two of the
-106 places, those of entries 342 and 374; no individual answers are published for them. As entries, all 106 are awaiting
-human check. Entries 346 to 349 correct the last four lines of the demonstration of ✱24·431. The statement has the same
-letter in the ebook. It is draft entry 15, which the human check could not confirm and which is
-[held](../vol1.md#3-not-in-the-revised-or-final-report-6-entries), so it is not repeated here. In the 13 entries 366 to
-370 and 392 to 399 the ebook leaves out the "ex" of "Cls ex² excl", as at entries 88 to 91 and others of
-[the report](../vol1.md#2-the-final-report-107-entries).
+Fifty-one of these 106 places are also among the 215 body rows (33 of entries 329 to 401 and 18 of entries 402 to
+434), and seven (entries 370, 375, 409, 411 to 413 and 433) are among the 47 tier-2 rows, so they do not add to those
+counts in [docs/STATUS.md](../../docs/STATUS.md#volume-i-1910-print-gutenberg-78050). The human check's sample
+included four of the 106 places, those of entries 342, 374, 403 and 423; no individual answers are published for them.
+As entries, all 106 are awaiting human check. Entries 346 to 349 correct the last four lines of the demonstration of
+✱24·431. The statement has the same letter in the ebook. It is draft entry 15, which the human check could not confirm
+and which is [held](../vol1.md#3-not-in-the-revised-or-final-report-6-entries), so it is not repeated here. In the 13
+entries 366 to 370 and 392 to 399 the ebook leaves out the "ex" of "Cls ex² excl", as at entries 88 to 91 and others
+of [the report](../vol1.md#2-the-final-report-107-entries).
 
 ### Known and not entries here
 

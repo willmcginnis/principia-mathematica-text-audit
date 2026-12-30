@@ -16,7 +16,7 @@ instead of twice, and five were not compared ([which pages](METHODOLOGY.md#2-bli
 
 <!-- generated:readme-summary:start -->
 - **107 entries for Volume I have been sent to Project Gutenberg**, with a corrected source file that it asked for. It has not yet applied the changes to the ebook ([correspondence](errata/vol1.md#correspondence-with-project-gutenberg)). A person confirmed 101 of them one by one. For the other 6 our program showed the reviewer another place on the page; our AI-assisted reading of the scan since then bears them out ([which](errata/vol1.md#entries-1-34-35-90-94-and-97)).
-- **327 more entries for Volume I, added since, were read by AI models and have not been checked individually by a person.** They are awaiting human check and have not been sent, and [their list](errata/vol1-additions/README.md) is not complete.
+- **327 more entries for Volume I, added since, were read by AI models and no person has checked them as entries.** (A few of their places were in the precision sample.) They are awaiting human check and have not been sent, and [their list](errata/vol1-additions/README.md) is not complete.
 - **The candidates in Volumes II and III** were checked by a person in a sample only. None of them has been reported.
 <!-- generated:readme-summary:end -->
 
@@ -83,11 +83,12 @@ drawn from the pipeline's candidates and from rows the first judge rejected. Tha
 private review page. The [entries added after the final report](errata/vol1-additions/README.md) were not in it and
 are awaiting human check.
 
-**For 15 of the 224 our program showed the reviewer another place than the one in question**, a neighbouring line in most
-cases. This was found after the report was sent. 9 of the 15 are among the 102 entries: 6 of these are in the report that
-was sent, and 3 were left out of it for no other reason. By our AI-assisted reading of the scan since then, the print has
-the correction at all 9; no person's check at their own places is on record. The other 6 are in the sample, and are left
-out of the precision below. [The list](docs/HUMAN_REVIEW.md#items-shown-at-another-place) has every one of them.
+**For 15 of the 224 our program showed the reviewer another place than the one in question**, a neighbouring line in
+most cases. This was found after the report was sent. 9 of the 15 are among the 102 entries: 6 of these are in the
+report that was sent, and 3 were left out of it after the answers to such pictures. By our AI-assisted reading of the
+scan since then, the print has the correction at all 9; no person's check at their own places is on record. The other
+6 are in the sample, and are left out of the precision below. [The
+list](docs/HUMAN_REVIEW.md#items-shown-at-another-place) has every one of them.
 
 Of the other 93 draft entries 90 were confirmed and 3 are held, because the reviewer could not confirm them; all 11
 additions were confirmed.
