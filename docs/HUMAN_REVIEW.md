@@ -1,7 +1,8 @@
 # Human review
 
 **The first human check is complete.** The
-[entries added after the Vol I report](../errata/vol1-additions/README.md) were not in it and are awaiting human check.
+[entries added after the Vol I report](../errata/vol1-additions/README.md) are awaiting human check as entries; a few of
+their places were in its sample.
 
 One person answered all 224 active items on a private review page. The check was blind, with an exception for one mark
 (below): the reviewer was never told which version was the digital edition and which the blind readers', and no machine
@@ -150,7 +151,7 @@ an overall recall estimate. The three rows are not added to any list here yet.
 
 **What the check does not cover.**
 
-- The places our program missed: all but ✱30·12 of the [list above](#items-shown-at-another-place).
+- Of the 15 answers given [at another place](#items-shown-at-another-place), all the targets except ✱30·12.
 - One reviewer, and one scan per volume. The University of Michigan copy we tried as a second witness is the
   same scan as our page images, so where a mark is faint or broken, whether it is in the print or only in the
   scan is open ([METHODOLOGY §7](../METHODOLOGY.md#7-limitations)).

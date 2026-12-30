@@ -76,9 +76,9 @@ Apparent slips in the 1910 print itself, which the ebook follows, are noted in t
 Counts are pipeline outputs unless marked otherwise. A **candidate** is a row that passed the automated checks
 described for its volume below. **The human check took each Vol I report entry one by one, 9 of the 102 on a picture
 of [another place](HUMAN_REVIEW.md#items-shown-at-another-place). For the other candidates it measured precision on a
-sample ([Human review](HUMAN_REVIEW.md)); rows in neither are still awaiting human check. The check was blind except
-for one mark (✱50·72).** The pipeline stages overlap, so the counts within a volume are **not** added together. Terms
-are defined in the [glossary](GLOSSARY.md).
+sample ([Human review](HUMAN_REVIEW.md)); rows in neither the report check nor the sample are still awaiting human
+check. The check was blind except for one mark (✱50·72).** The pipeline stages overlap, so the counts within a volume
+are **not** added together. Terms are defined in the [glossary](GLOSSARY.md).
 
 ### Volume I: 1910 print, Gutenberg #78050
 

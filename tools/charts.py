@@ -15,7 +15,7 @@ Each colour has one meaning in this repository:
     pink         sent upstream, though the reviewer had been shown another place than the row's
     green        confirmed by a person, not sent yet
     orange       checked by a person one by one, not confirmed (held or removed)
-    blue         covered by the blind precision sample; and the precision estimate for those rows
+    blue         covered by the precision sample; and the precision estimate for those rows
     gray         read by AI models, awaiting human check
     pale         set aside by the pipeline, each with a reason
 

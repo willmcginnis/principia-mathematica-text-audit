@@ -258,8 +258,9 @@ some of the moved passages there is a real difference that the rule passed over 
 review. The rules are in [`scripts/vol2_split_artefacts.py`](../scripts/vol2_split_artefacts.py), and each row in the
 private data carries its own reason. Two classes rest on a deterministic check rather than a model's judgement. The
 LaTeX rows are set aside because the difference disappears when the page is compared again with the fixed renderer.
-The notation rows are set aside because the rule takes the two spans for spellings of the same glyph; for two of the
-six that is not what they are (below). The page-marker rule is a text-similarity test, and 3 page-marker rows were
+The notation rows are set aside because their difference is of a kind that the rule names. The split first recorded all
+six as spellings of the same glyph; the public script now gives the two mistakes of the readers (below) a reason of their
+own. The page-marker rule is a text-similarity test, and 3 page-marker rows were
 decided from the page images by Claude.
 
 - **Page-marker placement (51 rows).** The comparison works page by page, using Gutenberg's `[Pg N]` markers.
@@ -280,11 +281,11 @@ decided from the page images by Claude.
   notation on one side and the readers' Unicode on the other. In the other two the readers wrote a mark wrongly and
   Gutenberg agrees with the print. In none of them is the listed span a difference between Gutenberg and the print:
   - pp. 482, 483: Gutenberg's `\unicode{x21f7}` (⇷, a leftward arrow with a stroke), which the normalizer maps
-    to ↦, vs the readers' ←+;
+    to ↦, vs the readers' ←∔, which it maps to ←+;
   - pp. 488, 489: a double inverted comma after a sign with an arc over it, `\breve{\mid}ʻʻ` in Gutenberg's LaTeX (the
     commas are as in the print, the arc is not: [section 6](#6-differences-inside-set-aside-rows)). The normalizer
-    turns ʻʻ into `"`, as the readers write it, but here it had moved the breve in between the two commas, and they
-    came out as `''`;
+    turns both ʻʻ and the readers' “ into `"`, but here it had moved the breve in between Gutenberg's two commas, and
+    they came out as `''`;
   - p. 429: the print has a dot and a comma below the arrow, as Gutenberg does (`↓_{.,}`); the readers wrote a
     diaeresis below;
   - p. 458: the print has a singly dotted s with a raised semicolon after it, as Gutenberg does (`\dot{s}^{;}`); the

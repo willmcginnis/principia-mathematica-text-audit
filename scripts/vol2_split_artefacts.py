@@ -8,7 +8,7 @@ Rules, applied in this order:
    (fullpage_compare.pg_render used to unescape TeX before stripping tags, so a "<" in a formula ate text up to the
    next ">", leaving raw LaTeX such as "[beginalign", "[l", "upharpoonright" and stray brackets in the stream).
  2 small_capital_typography: normalize.blind() now sets the pair aside (case-only roman numerals, e.g. Vol. IV / iv).
- 2b notation_representation: normalize.notation(): the same printed glyph written two ways (⇷/↦ vs ←+, ʻʻ
+ 2b notation_representation: normalize.notation(): the same printed glyph written two ways (after post(): ⇷/↦ vs ←+, ʻʻ
    split by a breve vs "), or a mark the readers wrote wrongly (a diaeresis for ↓_{.,} and for a single dot above).
  3 page_marker_placement: whole text present on one side only, touching the page edge, and found on the adjacent page:
    - Gutenberg-only text starting at offset 0 of page p, matching (similarity >= 0.85) a window in the last len+80

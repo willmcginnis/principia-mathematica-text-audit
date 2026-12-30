@@ -69,19 +69,19 @@ differences set aside). Those rules have known gaps. Where both blind readers ag
 the digital text, Claude Opus is shown the page image and the two competing readings in random order. It answers in
 one line which one matches the print (the **forced choice**). A second judge, Codex, then answers the same question
 independently and can **veto** the row. Known systematic blind spots (the inverted D, arrows over letters, capital vs.
-small subscripts, and in Vols II–III PM's dots) are **set aside** rather than guessed at, and curly brackets are not
-compared at all. Coverage gaps, also described there, leave some disagreements unjudged. As an external **regression
-benchmark**, all 14 in-scope Gutenberg items in Luc Pommeret's independently compiled anomaly register for Vol I are
-matched at the error level. The register is too small, and too involved in the pipeline's development, to give a
-recall estimate. Details and limitations: [METHODOLOGY.md](METHODOLOGY.md).
+small subscripts, and in Vols II–III PM's dots) are as a rule **set aside** rather than guessed at, and curly brackets
+are not compared at all. Coverage gaps, also described there, leave some disagreements unjudged. As an external
+**regression benchmark**, all 14 in-scope Gutenberg items in Luc Pommeret's independently compiled anomaly register
+for Vol I are matched at the error level. The register is too small, and too involved in the pipeline's development,
+to give a recall estimate. Details and limitations: [METHODOLOGY.md](METHODOLOGY.md).
 
 ## Human review
 
 **The first human check is complete.** One person was asked about the 102 entries of the earlier Vol I draft and its 11
 additions one by one, each time with a picture from the scan. The same person answered a stratified sample of 111 items
 drawn from the pipeline's candidates and from rows the first judge rejected. That makes 224 items, all answered on a
-private review page. The [entries added after the final report](errata/vol1-additions/README.md) were not in it and
-are awaiting human check.
+private review page. The [entries added after the final report](errata/vol1-additions/README.md) are awaiting
+human check as entries; a few of their places were in the sample.
 
 **For 15 of the 224 our program showed the reviewer another place than the one in question**, a neighbouring line in
 most cases. This was found after the report was sent. 9 of the 15 are among the 102 entries: 6 of these are in the

@@ -48,8 +48,8 @@ def blind(a, b):
     if len(a) > 1 and a != b and a.lower() == b.lower() and set(a.lower()) <= set("ivxlc"): return True   # small-capital roman numerals (Vol. IV / iv)
     return {a, b} == {"E", "∃"}
 # Notation representation: no difference between Gutenberg and the print.
-# ⇷ (Gutenberg's leftward arrow with a stroke) is mapped to ↦ in SETASIDE, and readers write it ←+; a double inverted
-# comma that a breve has split arrives as '' (otherwise ʻʻ arrives as "), and readers write "; Gutenberg's ↓_{.,}, as
+# ⇷ (Gutenberg's leftward arrow with a stroke) is mapped to ↦ in SETASIDE, and the readers' ←∔ arrives as ←+; a double
+# inverted comma that a breve has split arrives as '' (otherwise ʻʻ arrives as "), and the readers' “ as "; Gutenberg's ↓_{.,}, as
 # printed, vs the diaeresis below that readers wrote; a lone combining mark (dotted operators: SUB strips U+0307 but not
 # U+0308, which readers wrote for a single dot). Used by vol2_split_artefacts.py;
 # not yet part of blind(), so the Vol I counts are unchanged until that comparison is re-run; the Vol III artefact
